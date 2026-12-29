@@ -1,0 +1,191 @@
+{
+  "experiment": "resnet18_lr1e-3",
+  "model": "resnet18",
+  "pretrained": true,
+  "best_epoch": 11,
+  "best_val_acc": 0.841584,
+  "epochs_run": 12,
+  "epochs_configured": 12,
+  "train_time_sec": 414.39,
+  "avg_epoch_sec": 34.532,
+  "history": [
+    {
+      "epoch": 1,
+      "lr": 0.001,
+      "train_loss": 1.639603,
+      "train_acc": 0.510408,
+      "val_loss": 2.770793,
+      "val_acc": 0.497525,
+      "epoch_time": 127.344
+    },
+    {
+      "epoch": 2,
+      "lr": 0.001,
+      "train_loss": 1.237893,
+      "train_acc": 0.626978,
+      "val_loss": 1.394831,
+      "val_acc": 0.55198,
+      "epoch_time": 25.019
+    },
+    {
+      "epoch": 3,
+      "lr": 0.001,
+      "train_loss": 0.9142,
+      "train_acc": 0.716903,
+      "val_loss": 1.984902,
+      "val_acc": 0.556931,
+      "epoch_time": 24.985
+    },
+    {
+      "epoch": 4,
+      "lr": 0.001,
+      "train_loss": 0.884431,
+      "train_acc": 0.727727,
+      "val_loss": 0.864578,
+      "val_acc": 0.75,
+      "epoch_time": 25.712
+    },
+    {
+      "epoch": 5,
+      "lr": 0.001,
+      "train_loss": 0.746056,
+      "train_acc": 0.746878,
+      "val_loss": 1.223703,
+      "val_acc": 0.683168,
+      "epoch_time": 25.83
+    },
+    {
+      "epoch": 6,
+      "lr": 0.001,
+      "train_loss": 0.784322,
+      "train_acc": 0.745212,
+      "val_loss": 1.229905,
+      "val_acc": 0.675743,
+      "epoch_time": 26.114
+    },
+    {
+      "epoch": 7,
+      "lr": 0.001,
+      "train_loss": 0.609325,
+      "train_acc": 0.810158,
+      "val_loss": 0.768604,
+      "val_acc": 0.759901,
+      "epoch_time": 26.305
+    },
+    {
+      "epoch": 8,
+      "lr": 0.001,
+      "train_loss": 0.464082,
+      "train_acc": 0.842631,
+      "val_loss": 0.950513,
+      "val_acc": 0.732673,
+      "epoch_time": 26.005
+    },
+    {
+      "epoch": 9,
+      "lr": 0.001,
+      "train_loss": 0.541123,
+      "train_acc": 0.828476,
+      "val_loss": 1.350391,
+      "val_acc": 0.64604,
+      "epoch_time": 27.078
+    },
+    {
+      "epoch": 10,
+      "lr": 0.001,
+      "train_loss": 0.604994,
+      "train_acc": 0.805162,
+      "val_loss": 1.14856,
+      "val_acc": 0.678218,
+      "epoch_time": 26.814
+    },
+    {
+      "epoch": 11,
+      "lr": 0.0003,
+      "train_loss": 0.390305,
+      "train_acc": 0.875937,
+      "val_loss": 0.566393,
+      "val_acc": 0.841584,
+      "epoch_time": 26.2
+    },
+    {
+      "epoch": 12,
+      "lr": 0.0003,
+      "train_loss": 0.24304,
+      "train_acc": 0.921732,
+      "val_loss": 0.59261,
+      "val_acc": 0.839109,
+      "epoch_time": 26.758
+    }
+  ],
+  "train_size": 1201,
+  "val_size": 404,
+  "hyperparams": {
+    "optimizer": "adamw",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "scheduler": "plateau",
+    "epochs": 12,
+    "label_smoothing": 0.0,
+    "early_stop_patience": 4
+  },
+  "batch_size": 32,
+  "image_size": 160,
+  "augmentation": {
+    "rotation_degrees": 15,
+    "crop_padding": 0,
+    "hflip_prob": 0.5,
+    "color_jitter": [
+      0.3,
+      0.3,
+      0.3,
+      0.05
+    ]
+  },
+  "env": {
+    "python": "3.11.9",
+    "torch": "2.16.0+cpu",
+    "torchvision": "0.29.2+cpu",
+    "cuda_available": false,
+    "cuda_version": null,
+    "gpu": null,
+    "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "os": "Windows 10",
+    "cudnn_benchmark": true
+  },
+  "device": "cpu",
+  "model_stats": {
+    "total_params": 11184207,
+    "trainable_params": 11184207,
+    "total_macs": 925294080,
+    "gflops": 1.8506
+  },
+  "pretrained_info": {
+    "missing_keys": [
+      "fc.weight",
+      "fc.bias"
+    ],
+    "unexpected_keys": [],
+    "skipped_shape_mismatch": [
+      "fc.weight",
+      "fc.bias"
+    ]
+  },
+  "class_names": [
+    "apple - green",
+    "apple - red",
+    "banana",
+    "cherry",
+    "grapefruit",
+    "kiwi fruit",
+    "lemon",
+    "mango",
+    "navel orange",
+    "pear",
+    "red grape",
+    "strawberry",
+    "sugar mandarin",
+    "watermelon",
+    "white grape"
+  ]
+}

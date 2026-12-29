@@ -1,0 +1,16 @@
+extends: base.yaml
+experiment_name: baseline_cnn
+
+model:
+  name: small_cnn
+  num_classes: 15
+  dropout: 0.3
+  pretrained: false
+
+train:
+  optimizer: adamw
+  lr: 0.001
+  weight_decay: 0.0001
+  scheduler: plateau
+  epochs: 25
+  early_stop_patience: 6

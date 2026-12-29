@@ -1,0 +1,32 @@
+{
+  "experiment": "resnet18_lr1e-3",
+  "checkpoint": "outputs/experiments/resnet18_lr1e-3/best.pt",
+  "model": "resnet18",
+  "pretrained": false,
+  "accuracy": 0.835411,
+  "macro_f1": 0.8352,
+  "weighted_f1": 0.8354,
+  "test_size": 401,
+  "latency_on_eval_device": {
+    "ms_per_image": 8.176,
+    "images_per_sec": 122.31,
+    "device": "cpu",
+    "runs": 100
+  },
+  "latency_cpu": {
+    "ms_per_image": 8.176,
+    "images_per_sec": 122.31,
+    "device": "cpu",
+    "runs": 100
+  },
+  "params": 11184207,
+  "macs": 925294080,
+  "gflops": 1.8506,
+  "image_size": 160,
+  "epochs_run": 11,
+  "throughput_batch32": {
+    "ms_per_image": 4.937,
+    "images_per_sec": 202.54,
+    "batch_size": 32
+  }
+}

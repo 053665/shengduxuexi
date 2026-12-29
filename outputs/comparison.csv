@@ -1,0 +1,6 @@
+﻿experiment,model,pretrained,best_val_acc,test_acc,macro_f1,params_m,train_time_s,latency_ms
+baseline_cnn,small_cnn,False,57.92079999999999,57.606,56.66,0.095407,484.52,3.08
+resnet18_lr1e-3,resnet18,True,84.1584,83.5411,83.52000000000001,11.184207,414.39,8.176
+resnet18_noaug,resnet18,True,90.09899999999999,88.2793,88.4,11.184207,396.57,8.197
+resnet18_pretrained,resnet18,True,88.8614,88.2793,88.21,11.184207,406.69,9.177
+resnet18_scratch,resnet18,False,50.990100000000005,50.8728,48.91,11.184207,449.03,8.731

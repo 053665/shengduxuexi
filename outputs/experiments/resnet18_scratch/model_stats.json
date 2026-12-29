@@ -1,0 +1,53 @@
+{
+  "model": "ResNet18",
+  "input_size": 160,
+  "total_params": 11184207,
+  "trainable_params": 11184207,
+  "total_macs": 925294080,
+  "gflops": 1.8506,
+  "table": [
+    {
+      "stage": "主干：Conv7×7/2 3→64 + BN + ReLU + MaxPool3×3/2",
+      "output_shape": "64×40×40",
+      "params": 9536,
+      "macs": 60211200
+    },
+    {
+      "stage": "阶段1：2×BasicBlock（64 通道，stride=1）",
+      "output_shape": "64×40×40",
+      "params": 147968,
+      "macs": 235929600
+    },
+    {
+      "stage": "阶段2：2×BasicBlock（128 通道，首个 stride=2）",
+      "output_shape": "128×20×20",
+      "params": 525568,
+      "macs": 209715200
+    },
+    {
+      "stage": "阶段3：2×BasicBlock（256 通道，首个 stride=2）",
+      "output_shape": "256×10×10",
+      "params": 2099712,
+      "macs": 209715200
+    },
+    {
+      "stage": "阶段4：2×BasicBlock（512 通道，首个 stride=2）",
+      "output_shape": "512×5×5",
+      "params": 8393728,
+      "macs": 209715200
+    },
+    {
+      "stage": "全局平均池化 + Dropout",
+      "output_shape": "512×1×1",
+      "params": 0,
+      "macs": 0
+    },
+    {
+      "stage": "全连接分类头 512→N",
+      "output_shape": "15",
+      "params": 7695,
+      "macs": 7680
+    }
+  ],
+  "input_shape": "3×160×160"
+}

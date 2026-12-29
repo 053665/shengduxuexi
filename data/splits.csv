@@ -1,0 +1,2007 @@
+path,class_name,group_id,width,height,split,label
+data/raw/apple - green/train__100.jpg,apple - green,2,750,500,test,0
+data/raw/apple - green/train__109.jpg,apple - green,9,669,500,test,0
+data/raw/apple - green/train__123.jpg,apple - green,21,500,501,test,0
+data/raw/apple - green/train__124.jpg,apple - green,22,725,500,test,0
+data/raw/apple - green/train__126.jpg,apple - green,23,120,80,test,0
+data/raw/apple - green/train__137.jpg,apple - green,30,500,500,test,0
+data/raw/apple - green/train__141.jpg,apple - green,34,750,500,test,0
+data/raw/apple - green/train__143.jpg,apple - green,36,310,310,test,0
+data/raw/apple - green/train__148.jpg,apple - green,40,500,500,test,0
+data/raw/apple - green/train__149.png,apple - green,41,528,500,test,0
+data/raw/apple - green/train__151.jpg,apple - green,23,500,281,test,0
+data/raw/apple - green/train__163.jpg,apple - green,49,333,500,test,0
+data/raw/apple - green/train__165.jpg,apple - green,50,500,500,test,0
+data/raw/apple - green/train__171.jpg,apple - green,52,500,500,test,0
+data/raw/apple - green/train__180.jpg,apple - green,59,500,333,test,0
+data/raw/apple - green/train__181.jpg,apple - green,60,500,500,test,0
+data/raw/apple - green/train__184.jpg,apple - green,63,550,400,test,0
+data/raw/apple - green/train__196.jpg,apple - green,72,500,309,test,0
+data/raw/apple - green/train__23.jpg,apple - green,79,500,500,test,0
+data/raw/apple - green/train__31.jpg,apple - green,85,500,623,test,0
+data/raw/apple - green/train__44.jpg,apple - green,96,470,600,test,0
+data/raw/apple - green/val__135.jpg,apple - green,102,640,640,test,0
+data/raw/apple - green/val__152.jpg,apple - green,104,270,185,test,0
+data/raw/apple - green/val__158.jpg,apple - green,108,700,458,test,0
+data/raw/apple - green/val__159.jpg,apple - green,109,793,500,test,0
+data/raw/apple - green/val__167.jpeg,apple - green,112,626,500,test,0
+data/raw/apple - green/val__185.jpg,apple - green,85,400,500,test,0
+data/raw/apple - green/train__1.jpg,apple - green,0,500,353,train,0
+data/raw/apple - green/train__101.jpg,apple - green,3,320,320,train,0
+data/raw/apple - green/train__102.jpg,apple - green,4,500,334,train,0
+data/raw/apple - green/train__103.jpg,apple - green,5,250,250,train,0
+data/raw/apple - green/train__105.jpg,apple - green,6,500,500,train,0
+data/raw/apple - green/train__106.jpg,apple - green,7,500,500,train,0
+data/raw/apple - green/train__108.jpg,apple - green,8,499,384,train,0
+data/raw/apple - green/train__11.jpg,apple - green,10,500,333,train,0
+data/raw/apple - green/train__110.jpg,apple - green,11,889,500,train,0
+data/raw/apple - green/train__111.jpg,apple - green,12,800,450,train,0
+data/raw/apple - green/train__114.jpg,apple - green,13,500,313,train,0
+data/raw/apple - green/train__116.jpg,apple - green,14,750,500,train,0
+data/raw/apple - green/train__118.jpg,apple - green,15,500,530,train,0
+data/raw/apple - green/train__119.jpg,apple - green,16,507,500,train,0
+data/raw/apple - green/train__12.jpg,apple - green,17,380,284,train,0
+data/raw/apple - green/train__121.jpg,apple - green,19,889,500,train,0
+data/raw/apple - green/train__122.jpg,apple - green,20,500,375,train,0
+data/raw/apple - green/train__127.jpg,apple - green,24,120,80,train,0
+data/raw/apple - green/train__129.jpg,apple - green,25,238,500,train,0
+data/raw/apple - green/train__132.jpg,apple - green,26,658,375,train,0
+data/raw/apple - green/train__133.jpg,apple - green,27,734,500,train,0
+data/raw/apple - green/train__136.jpg,apple - green,29,500,500,train,0
+data/raw/apple - green/train__14.jpg,apple - green,32,500,500,train,0
+data/raw/apple - green/train__140.jpg,apple - green,33,550,400,train,0
+data/raw/apple - green/train__142.jpg,apple - green,35,500,500,train,0
+data/raw/apple - green/train__144.jpg,apple - green,37,688,500,train,0
+data/raw/apple - green/train__145.jpg,apple - green,38,500,500,train,0
+data/raw/apple - green/train__150.jpg,apple - green,43,500,500,train,0
+data/raw/apple - green/train__153.jpg,apple - green,44,440,300,train,0
+data/raw/apple - green/train__154.jpg,apple - green,45,500,347,train,0
+data/raw/apple - green/train__16.jpg,apple - green,46,660,500,train,0
+data/raw/apple - green/train__160.jpg,apple - green,47,310,310,train,0
+data/raw/apple - green/train__161.jpg,apple - green,48,500,500,train,0
+data/raw/apple - green/train__172.jpg,apple - green,53,704,500,train,0
+data/raw/apple - green/train__174.jpg,apple - green,54,606,399,train,0
+data/raw/apple - green/train__176.jpg,apple - green,53,646,408,train,0
+data/raw/apple - green/train__179.jpg,apple - green,57,584,500,train,0
+data/raw/apple - green/train__18.png,apple - green,58,503,500,train,0
+data/raw/apple - green/train__183.jpg,apple - green,62,600,440,train,0
+data/raw/apple - green/train__186.jpg,apple - green,64,751,500,train,0
+data/raw/apple - green/train__19.jpg,apple - green,67,749,500,train,0
+data/raw/apple - green/train__190.jpg,apple - green,68,500,500,train,0
+data/raw/apple - green/train__191.jpg,apple - green,69,500,500,train,0
+data/raw/apple - green/train__194.jpg,apple - green,70,500,707,train,0
+data/raw/apple - green/train__195.jpg,apple - green,71,500,652,train,0
+data/raw/apple - green/train__197.jpg,apple - green,73,500,647,train,0
+data/raw/apple - green/train__2.jpg,apple - green,75,700,467,train,0
+data/raw/apple - green/train__20.png,apple - green,76,260,260,train,0
+data/raw/apple - green/train__21.jpg,apple - green,77,500,525,train,0
+data/raw/apple - green/train__22.jpg,apple - green,78,500,347,train,0
+data/raw/apple - green/train__24.jpg,apple - green,80,500,500,train,0
+data/raw/apple - green/train__29.jpg,apple - green,83,276,172,train,0
+data/raw/apple - green/train__30.jpg,apple - green,84,650,436,train,0
+data/raw/apple - green/train__33.jpg,apple - green,86,500,357,train,0
+data/raw/apple - green/train__35.jpg,apple - green,88,550,350,train,0
+data/raw/apple - green/train__37.jpg,apple - green,89,250,250,train,0
+data/raw/apple - green/train__39.jpg,apple - green,91,500,500,train,0
+data/raw/apple - green/train__4.jpg,apple - green,92,450,392,train,0
+data/raw/apple - green/train__40.jpg,apple - green,93,425,600,train,0
+data/raw/apple - green/train__42.jpg,apple - green,94,800,500,train,0
+data/raw/apple - green/val__104.jpg,apple - green,97,500,500,train,0
+data/raw/apple - green/val__113.jpg,apple - green,99,500,333,train,0
+data/raw/apple - green/val__146.jpg,apple - green,103,631,500,train,0
+data/raw/apple - green/val__155.jpg,apple - green,105,500,500,train,0
+data/raw/apple - green/val__162.jpg,apple - green,110,120,80,train,0
+data/raw/apple - green/val__164.jpg,apple - green,111,480,300,train,0
+data/raw/apple - green/val__168.jpg,apple - green,113,500,500,train,0
+data/raw/apple - green/val__17.jpg,apple - green,114,670,448,train,0
+data/raw/apple - green/val__173.jpg,apple - green,115,250,250,train,0
+data/raw/apple - green/val__177.jpg,apple - green,116,749,500,train,0
+data/raw/apple - green/val__192.jpeg,apple - green,118,500,667,train,0
+data/raw/apple - green/val__193.jpg,apple - green,119,500,500,train,0
+data/raw/apple - green/val__200.jpg,apple - green,120,450,356,train,0
+data/raw/apple - green/val__25.jpg,apple - green,121,658,488,train,0
+data/raw/apple - green/val__27.jpeg,apple - green,122,400,266,train,0
+data/raw/apple - green/val__32.jpg,apple - green,124,670,447,train,0
+data/raw/apple - green/val__41.jpg,apple - green,125,500,335,train,0
+data/raw/apple - green/val__51.jpg,apple - green,126,500,281,train,0
+data/raw/apple - green/val__62.jpg,apple - green,127,670,447,train,0
+data/raw/apple - green/val__65.jpg,apple - green,128,500,500,train,0
+data/raw/apple - green/val__78.jpg,apple - green,130,500,333,train,0
+data/raw/apple - green/val__95.jpg,apple - green,132,500,500,train,0
+data/raw/apple - green/train__10.jpg,apple - green,1,720,500,val,0
+data/raw/apple - green/train__120.jpg,apple - green,18,120,80,val,0
+data/raw/apple - green/train__134.jpg,apple - green,28,587,500,val,0
+data/raw/apple - green/train__138.jpg,apple - green,31,600,484,val,0
+data/raw/apple - green/train__147.jpg,apple - green,39,327,245,val,0
+data/raw/apple - green/train__15.jpg,apple - green,42,800,500,val,0
+data/raw/apple - green/train__166.jpg,apple - green,51,500,500,val,0
+data/raw/apple - green/train__175.jpg,apple - green,55,270,185,val,0
+data/raw/apple - green/train__178.jpg,apple - green,56,310,310,val,0
+data/raw/apple - green/train__182.jpg,apple - green,61,610,429,val,0
+data/raw/apple - green/train__187.jpg,apple - green,65,500,333,val,0
+data/raw/apple - green/train__188.jpg,apple - green,66,800,500,val,0
+data/raw/apple - green/train__199.jpg,apple - green,74,499,333,val,0
+data/raw/apple - green/train__26.jpg,apple - green,81,204,239,val,0
+data/raw/apple - green/train__28.jpg,apple - green,82,620,472,val,0
+data/raw/apple - green/train__34.jpg,apple - green,87,758,500,val,0
+data/raw/apple - green/train__36.jpg,apple - green,39,658,411,val,0
+data/raw/apple - green/train__38.jpg,apple - green,90,534,500,val,0
+data/raw/apple - green/train__43.jpg,apple - green,95,750,500,val,0
+data/raw/apple - green/val__112.jpg,apple - green,98,889,500,val,0
+data/raw/apple - green/val__117.jpg,apple - green,100,675,500,val,0
+data/raw/apple - green/val__13.jpg,apple - green,101,752,500,val,0
+data/raw/apple - green/val__156.jpg,apple - green,106,430,430,val,0
+data/raw/apple - green/val__157.jpg,apple - green,107,230,350,val,0
+data/raw/apple - green/val__189.jpg,apple - green,117,500,500,val,0
+data/raw/apple - green/val__3.jpg,apple - green,123,500,757,val,0
+data/raw/apple - green/val__67.jpg,apple - green,129,310,310,val,0
+data/raw/apple - green/val__79.jpg,apple - green,131,500,500,val,0
+data/raw/apple - red/train__100.jpg,apple - red,134,500,500,test,1
+data/raw/apple - red/train__104.jpg,apple - red,138,500,500,test,1
+data/raw/apple - red/train__113.jpg,apple - red,144,500,500,test,1
+data/raw/apple - red/train__118.jpg,apple - red,147,500,500,test,1
+data/raw/apple - red/train__135.jpg,apple - red,158,480,480,test,1
+data/raw/apple - red/train__136.jpg,apple - red,159,500,500,test,1
+data/raw/apple - red/train__14.jpg,apple - red,162,500,500,test,1
+data/raw/apple - red/train__15.jpg,apple - red,171,500,500,test,1
+data/raw/apple - red/train__155.jpg,apple - red,173,500,377,test,1
+data/raw/apple - red/train__161.jpg,apple - red,179,500,500,test,1
+data/raw/apple - red/train__178.jpg,apple - red,188,500,500,test,1
+data/raw/apple - red/train__23.jpg,apple - red,210,500,500,test,1
+data/raw/apple - red/train__30.jpg,apple - red,213,500,500,test,1
+data/raw/apple - red/train__33.jpg,apple - red,216,500,500,test,1
+data/raw/apple - red/train__40.jpg,apple - red,222,500,500,test,1
+data/raw/apple - red/train__41.jpg,apple - red,223,500,500,test,1
+data/raw/apple - red/train__42.jpg,apple - red,224,500,500,test,1
+data/raw/apple - red/train__45.jpg,apple - red,227,500,500,test,1
+data/raw/apple - red/train__46.jpg,apple - red,228,500,500,test,1
+data/raw/apple - red/train__49.jpg,apple - red,230,500,500,test,1
+data/raw/apple - red/val__133.jpg,apple - red,242,500,500,test,1
+data/raw/apple - red/val__134.jpg,apple - red,243,500,500,test,1
+data/raw/apple - red/val__166.jpg,apple - red,248,500,500,test,1
+data/raw/apple - red/val__21.jpg,apple - red,254,500,500,test,1
+data/raw/apple - red/val__24.jpg,apple - red,255,500,500,test,1
+data/raw/apple - red/val__27.jpg,apple - red,257,500,500,test,1
+data/raw/apple - red/val__75.jpg,apple - red,262,500,500,test,1
+data/raw/apple - red/train__1.jpg,apple - red,133,500,500,train,1
+data/raw/apple - red/train__101.jpg,apple - red,135,500,500,train,1
+data/raw/apple - red/train__102.jpg,apple - red,136,500,500,train,1
+data/raw/apple - red/train__105.jpg,apple - red,139,500,500,train,1
+data/raw/apple - red/train__106.jpg,apple - red,140,500,500,train,1
+data/raw/apple - red/train__11.jpg,apple - red,141,500,500,train,1
+data/raw/apple - red/train__112.jpg,apple - red,143,500,500,train,1
+data/raw/apple - red/train__115.jpg,apple - red,145,500,500,train,1
+data/raw/apple - red/train__117.jpg,apple - red,146,500,500,train,1
+data/raw/apple - red/train__120.jpg,apple - red,148,500,500,train,1
+data/raw/apple - red/train__122.jpg,apple - red,149,500,500,train,1
+data/raw/apple - red/train__123.jpg,apple - red,150,500,500,train,1
+data/raw/apple - red/train__125.jpg,apple - red,151,500,500,train,1
+data/raw/apple - red/train__126.jpg,apple - red,152,500,500,train,1
+data/raw/apple - red/train__129.jpg,apple - red,154,500,500,train,1
+data/raw/apple - red/train__130.jpg,apple - red,155,500,500,train,1
+data/raw/apple - red/train__131.jpg,apple - red,156,500,500,train,1
+data/raw/apple - red/train__137.jpg,apple - red,160,500,500,train,1
+data/raw/apple - red/train__138.jpg,apple - red,161,500,500,train,1
+data/raw/apple - red/train__141.jpg,apple - red,163,500,500,train,1
+data/raw/apple - red/train__142.jpg,apple - red,164,500,500,train,1
+data/raw/apple - red/train__143.jpg,apple - red,165,500,500,train,1
+data/raw/apple - red/train__144.jpg,apple - red,166,500,500,train,1
+data/raw/apple - red/train__146.jpg,apple - red,168,500,500,train,1
+data/raw/apple - red/train__148.jpg,apple - red,169,500,500,train,1
+data/raw/apple - red/train__154.jpg,apple - red,172,500,467,train,1
+data/raw/apple - red/train__156.jpg,apple - red,174,500,500,train,1
+data/raw/apple - red/train__157.jpg,apple - red,175,500,500,train,1
+data/raw/apple - red/train__159.jpg,apple - red,176,500,500,train,1
+data/raw/apple - red/train__16.jpg,apple - red,177,350,350,train,1
+data/raw/apple - red/train__160.jpg,apple - red,178,500,500,train,1
+data/raw/apple - red/train__164.jpg,apple - red,181,500,500,train,1
+data/raw/apple - red/train__165.jpg,apple - red,182,500,500,train,1
+data/raw/apple - red/train__168.jpg,apple - red,183,500,500,train,1
+data/raw/apple - red/train__17.jpg,apple - red,184,500,500,train,1
+data/raw/apple - red/train__170.jpg,apple - red,185,500,500,train,1
+data/raw/apple - red/train__171.jpg,apple - red,186,500,500,train,1
+data/raw/apple - red/train__176.jpg,apple - red,187,500,500,train,1
+data/raw/apple - red/train__181.jpg,apple - red,190,500,500,train,1
+data/raw/apple - red/train__182.jpg,apple - red,191,250,250,train,1
+data/raw/apple - red/train__183.jpg,apple - red,192,500,500,train,1
+data/raw/apple - red/train__184.jpg,apple - red,193,500,500,train,1
+data/raw/apple - red/train__186.jpg,apple - red,195,500,500,train,1
+data/raw/apple - red/train__192.jpg,apple - red,200,500,500,train,1
+data/raw/apple - red/train__195.jpg,apple - red,201,500,500,train,1
+data/raw/apple - red/train__196.jpg,apple - red,202,500,500,train,1
+data/raw/apple - red/train__197.jpg,apple - red,203,500,500,train,1
+data/raw/apple - red/train__199.jpg,apple - red,205,500,500,train,1
+data/raw/apple - red/train__200.jpg,apple - red,208,500,500,train,1
+data/raw/apple - red/train__22.jpg,apple - red,209,500,500,train,1
+data/raw/apple - red/train__29.jpg,apple - red,212,500,500,train,1
+data/raw/apple - red/train__32.jpg,apple - red,215,500,500,train,1
+data/raw/apple - red/train__34.jpg,apple - red,217,500,500,train,1
+data/raw/apple - red/train__35.jpg,apple - red,218,500,500,train,1
+data/raw/apple - red/train__36.jpg,apple - red,219,500,500,train,1
+data/raw/apple - red/train__37.jpg,apple - red,220,500,500,train,1
+data/raw/apple - red/train__4.jpg,apple - red,221,500,500,train,1
+data/raw/apple - red/train__43.jpg,apple - red,225,500,500,train,1
+data/raw/apple - red/train__5.jpg,apple - red,231,500,500,train,1
+data/raw/apple - red/val__10.jpg,apple - red,232,500,500,train,1
+data/raw/apple - red/val__109.jpg,apple - red,234,500,500,train,1
+data/raw/apple - red/val__110.jpg,apple - red,235,500,500,train,1
+data/raw/apple - red/val__114.jpg,apple - red,236,500,500,train,1
+data/raw/apple - red/val__119.jpg,apple - red,237,500,500,train,1
+data/raw/apple - red/val__12.jpg,apple - red,238,617,500,train,1
+data/raw/apple - red/val__128.jpg,apple - red,240,500,500,train,1
+data/raw/apple - red/val__13.jpg,apple - red,241,500,500,train,1
+data/raw/apple - red/val__139.jpg,apple - red,244,500,500,train,1
+data/raw/apple - red/val__158.jpg,apple - red,246,500,500,train,1
+data/raw/apple - red/val__169.jpg,apple - red,249,500,500,train,1
+data/raw/apple - red/val__172.jpg,apple - red,250,500,500,train,1
+data/raw/apple - red/val__177.jpg,apple - red,251,500,500,train,1
+data/raw/apple - red/val__18.jpg,apple - red,252,500,500,train,1
+data/raw/apple - red/val__180.jpg,apple - red,253,500,500,train,1
+data/raw/apple - red/val__47.jpg,apple - red,258,500,500,train,1
+data/raw/apple - red/val__72.jpg,apple - red,260,500,500,train,1
+data/raw/apple - red/val__74.jpg,apple - red,261,500,500,train,1
+data/raw/apple - red/val__78.jpg,apple - red,263,500,500,train,1
+data/raw/apple - red/val__80.jpg,apple - red,265,500,500,train,1
+data/raw/apple - red/val__9.jpg,apple - red,266,500,500,train,1
+data/raw/apple - red/train__103.jpg,apple - red,137,500,500,val,1
+data/raw/apple - red/train__111.jpg,apple - red,142,500,500,val,1
+data/raw/apple - red/train__127.jpg,apple - red,153,500,500,val,1
+data/raw/apple - red/train__132.jpg,apple - red,157,500,500,val,1
+data/raw/apple - red/train__145.jpg,apple - red,167,500,500,val,1
+data/raw/apple - red/train__149.jpg,apple - red,170,500,500,val,1
+data/raw/apple - red/train__162.jpg,apple - red,180,500,500,val,1
+data/raw/apple - red/train__179.jpg,apple - red,189,500,500,val,1
+data/raw/apple - red/train__185.jpg,apple - red,194,500,500,val,1
+data/raw/apple - red/train__188.jpg,apple - red,196,500,500,val,1
+data/raw/apple - red/train__189.jpg,apple - red,197,500,500,val,1
+data/raw/apple - red/train__19.jpg,apple - red,198,500,500,val,1
+data/raw/apple - red/train__190.jpg,apple - red,199,480,480,val,1
+data/raw/apple - red/train__198.jpg,apple - red,204,500,500,val,1
+data/raw/apple - red/train__2.jpg,apple - red,206,500,500,val,1
+data/raw/apple - red/train__20.jpg,apple - red,207,500,500,val,1
+data/raw/apple - red/train__28.jpg,apple - red,211,500,500,val,1
+data/raw/apple - red/train__31.jpg,apple - red,214,500,500,val,1
+data/raw/apple - red/train__44.jpg,apple - red,226,500,500,val,1
+data/raw/apple - red/train__48.jpg,apple - red,229,500,500,val,1
+data/raw/apple - red/val__107.jpg,apple - red,233,500,500,val,1
+data/raw/apple - red/val__124.jpg,apple - red,239,480,480,val,1
+data/raw/apple - red/val__140.jpg,apple - red,245,500,500,val,1
+data/raw/apple - red/val__163.jpg,apple - red,247,500,500,val,1
+data/raw/apple - red/val__26.jpg,apple - red,256,500,500,val,1
+data/raw/apple - red/val__62.jpg,apple - red,259,500,500,val,1
+data/raw/apple - red/val__79.jpg,apple - red,264,500,500,val,1
+data/raw/banana/train__10.png,banana,267,512,492,test,2
+data/raw/banana/train__104.jpg,banana,270,625,500,test,2
+data/raw/banana/train__110.jpg,banana,276,667,500,test,2
+data/raw/banana/train__121.jpeg,banana,284,400,305,test,2
+data/raw/banana/train__127.jpg,banana,289,500,501,test,2
+data/raw/banana/train__128.jpeg,banana,290,499,270,test,2
+data/raw/banana/train__155.jpg,banana,307,646,500,test,2
+data/raw/banana/train__170.jpg,banana,318,366,500,test,2
+data/raw/banana/train__172.jpg,banana,319,500,332,test,2
+data/raw/banana/train__175.jpg,banana,321,650,336,test,2
+data/raw/banana/train__180.jpg,banana,324,500,826,test,2
+data/raw/banana/train__182.jpg,banana,326,500,334,test,2
+data/raw/banana/train__185.jpg,banana,329,1280,800,test,2
+data/raw/banana/train__19.jpg,banana,333,700,497,test,2
+data/raw/banana/train__195.jpg,banana,337,250,250,test,2
+data/raw/banana/train__200.jpeg,banana,342,500,500,test,2
+data/raw/banana/train__25.jpg,banana,346,302,500,test,2
+data/raw/banana/train__40.jpg,banana,356,500,334,test,2
+data/raw/banana/train__42.jpg,banana,357,640,425,test,2
+data/raw/banana/train__49.jpg,banana,362,608,500,test,2
+data/raw/banana/train__5.jpg,banana,363,500,510,test,2
+data/raw/banana/val__1.jpg,banana,365,500,749,test,2
+data/raw/banana/val__100.jpg,banana,366,750,500,test,2
+data/raw/banana/val__134.jpg,banana,374,752,500,test,2
+data/raw/banana/val__143.jpg,banana,375,500,889,test,2
+data/raw/banana/val__59.jpg,banana,396,640,401,test,2
+data/raw/banana/train__102.jpg,banana,269,650,366,train,2
+data/raw/banana/train__105.jpg,banana,271,650,400,train,2
+data/raw/banana/train__106.jpg,banana,272,720,283,train,2
+data/raw/banana/train__107.jpeg,banana,273,500,667,train,2
+data/raw/banana/train__108.jpg,banana,274,500,509,train,2
+data/raw/banana/train__11.jpg,banana,275,640,447,train,2
+data/raw/banana/train__112.jpg,banana,277,600,470,train,2
+data/raw/banana/train__113.jpg,banana,278,640,463,train,2
+data/raw/banana/train__114.jpg,banana,279,400,300,train,2
+data/raw/banana/train__115.jpeg,banana,280,500,362,train,2
+data/raw/banana/train__117.jpg,banana,282,375,500,train,2
+data/raw/banana/train__118.jpg,banana,283,280,215,train,2
+data/raw/banana/train__122.jpeg,banana,285,500,278,train,2
+data/raw/banana/train__124.jpg,banana,286,500,472,train,2
+data/raw/banana/train__125.png,banana,287,724,500,train,2
+data/raw/banana/train__126.jpg,banana,288,725,500,train,2
+data/raw/banana/train__13.jpg,banana,291,691,500,train,2
+data/raw/banana/train__132.jpg,banana,293,500,500,train,2
+data/raw/banana/train__135.jpg,banana,294,600,400,train,2
+data/raw/banana/train__136.jpg,banana,295,500,666,train,2
+data/raw/banana/train__137.jpeg,banana,296,500,500,train,2
+data/raw/banana/train__138.jpg,banana,297,750,500,train,2
+data/raw/banana/train__139.jpg,banana,298,750,500,train,2
+data/raw/banana/train__146.jpg,banana,302,450,305,train,2
+data/raw/banana/train__148.jpg,banana,303,357,253,train,2
+data/raw/banana/train__152.jpg,banana,305,420,199,train,2
+data/raw/banana/train__154.jpg,banana,306,750,500,train,2
+data/raw/banana/train__156.jpg,banana,308,570,500,train,2
+data/raw/banana/train__157.jpeg,banana,309,500,375,train,2
+data/raw/banana/train__158.jpeg,banana,310,395,290,train,2
+data/raw/banana/train__160.png,banana,312,640,360,train,2
+data/raw/banana/train__163.jpg,banana,313,750,500,train,2
+data/raw/banana/train__164.jpg,banana,314,500,265,train,2
+data/raw/banana/train__166.jpg,banana,316,781,500,train,2
+data/raw/banana/train__17.jpeg,banana,317,640,394,train,2
+data/raw/banana/train__179.jpg,banana,322,469,350,train,2
+data/raw/banana/train__18.jpg,banana,323,650,434,train,2
+data/raw/banana/train__181.jpg,banana,325,750,500,train,2
+data/raw/banana/train__183.jpg,banana,327,500,473,train,2
+data/raw/banana/train__186.jpg,banana,330,532,532,train,2
+data/raw/banana/train__189.jpg,banana,332,750,500,train,2
+data/raw/banana/train__191.jpg,banana,335,500,753,train,2
+data/raw/banana/train__192.jpg,banana,336,900,800,train,2
+data/raw/banana/train__196.jpg,banana,338,500,500,train,2
+data/raw/banana/train__198.jpeg,banana,339,753,500,train,2
+data/raw/banana/train__2.jpg,banana,340,500,306,train,2
+data/raw/banana/train__20.jpeg,banana,341,750,500,train,2
+data/raw/banana/train__22.jpg,banana,343,500,724,train,2
+data/raw/banana/train__23.jpg,banana,344,500,500,train,2
+data/raw/banana/train__26.jpg,banana,347,500,281,train,2
+data/raw/banana/train__27.jpg,banana,348,743,500,train,2
+data/raw/banana/train__28.jpeg,banana,349,808,500,train,2
+data/raw/banana/train__30.jpg,banana,350,500,355,train,2
+data/raw/banana/train__32.jpg,banana,351,674,500,train,2
+data/raw/banana/train__35.jpg,banana,352,500,321,train,2
+data/raw/banana/train__36.jpg,banana,353,612,466,train,2
+data/raw/banana/train__38.jpg,banana,354,500,375,train,2
+data/raw/banana/train__39.jpg,banana,355,500,500,train,2
+data/raw/banana/train__43.jpg,banana,358,600,400,train,2
+data/raw/banana/train__45.jpg,banana,359,500,500,train,2
+data/raw/banana/val__119.jpg,banana,369,500,500,train,2
+data/raw/banana/val__123.jpg,banana,371,667,500,train,2
+data/raw/banana/val__129.jpg,banana,372,500,667,train,2
+data/raw/banana/val__147.jpeg,banana,376,601,500,train,2
+data/raw/banana/val__149.jpg,banana,377,699,500,train,2
+data/raw/banana/val__15.jpg,banana,378,750,500,train,2
+data/raw/banana/val__150.jpg,banana,379,533,500,train,2
+data/raw/banana/val__153.jpg,banana,380,550,365,train,2
+data/raw/banana/val__16.jpg,banana,381,500,375,train,2
+data/raw/banana/val__168.jpg,banana,382,700,437,train,2
+data/raw/banana/val__173.jpg,banana,384,500,375,train,2
+data/raw/banana/val__197.jpg,banana,386,500,500,train,2
+data/raw/banana/val__199.jpg,banana,387,640,419,train,2
+data/raw/banana/val__21.jpg,banana,388,759,500,train,2
+data/raw/banana/val__3.png,banana,390,400,400,train,2
+data/raw/banana/val__31.jpg,banana,391,650,417,train,2
+data/raw/banana/val__33.png,banana,392,550,341,train,2
+data/raw/banana/val__44.jpg,banana,394,319,481,train,2
+data/raw/banana/val__62.jpg,banana,397,450,298,train,2
+data/raw/banana/train__101.jpg,banana,268,500,500,val,2
+data/raw/banana/train__116.jpeg,banana,281,500,667,val,2
+data/raw/banana/train__131.jpg,banana,292,493,500,val,2
+data/raw/banana/train__14.jpg,banana,299,750,500,val,2
+data/raw/banana/train__141.jpg,banana,300,667,500,val,2
+data/raw/banana/train__142.jpeg,banana,301,750,500,val,2
+data/raw/banana/train__151.jpg,banana,304,260,261,val,2
+data/raw/banana/train__159.jpg,banana,311,660,460,val,2
+data/raw/banana/train__165.jpg,banana,315,610,500,val,2
+data/raw/banana/train__174.jpg,banana,320,650,420,val,2
+data/raw/banana/train__184.jpeg,banana,328,500,889,val,2
+data/raw/banana/train__187.jpg,banana,331,281,500,val,2
+data/raw/banana/train__190.jpg,banana,334,640,480,val,2
+data/raw/banana/train__24.jpg,banana,345,516,500,val,2
+data/raw/banana/train__46.jpg,banana,360,500,500,val,2
+data/raw/banana/train__47.jpg,banana,361,750,482,val,2
+data/raw/banana/train__50.jpg,banana,364,550,434,val,2
+data/raw/banana/val__109.jpg,banana,367,500,667,val,2
+data/raw/banana/val__111.jpg,banana,368,500,500,val,2
+data/raw/banana/val__120.jpg,banana,370,888,500,val,2
+data/raw/banana/val__130.png,banana,373,500,500,val,2
+data/raw/banana/val__169.jpg,banana,383,750,500,val,2
+data/raw/banana/val__188.jpg,banana,385,511,500,val,2
+data/raw/banana/val__29.jpg,banana,389,400,600,val,2
+data/raw/banana/val__37.jpg,banana,393,500,335,val,2
+data/raw/banana/val__48.jpg,banana,395,500,500,val,2
+data/raw/banana/val__72.jpg,banana,398,500,500,val,2
+data/raw/cherry/train__1.jpg,cherry,399,750,500,test,3
+data/raw/cherry/train__10.jpg,cherry,400,500,500,test,3
+data/raw/cherry/train__101.jpg,cherry,401,500,500,test,3
+data/raw/cherry/train__106.jpg,cherry,405,464,826,test,3
+data/raw/cherry/train__113.jpg,cherry,411,624,428,test,3
+data/raw/cherry/train__114.jpg,cherry,412,375,500,test,3
+data/raw/cherry/train__116.jpg,cherry,414,794,500,test,3
+data/raw/cherry/train__125.jpeg,cherry,421,500,889,test,3
+data/raw/cherry/train__142.jpg,cherry,430,500,437,test,3
+data/raw/cherry/train__145.jpg,cherry,432,300,300,test,3
+data/raw/cherry/train__155.jpg,cherry,441,500,500,test,3
+data/raw/cherry/train__162.jpg,cherry,447,500,500,test,3
+data/raw/cherry/train__174.jpg,cherry,457,500,333,test,3
+data/raw/cherry/train__185.jpg,cherry,463,500,500,test,3
+data/raw/cherry/train__19.jpeg,cherry,466,548,333,test,3
+data/raw/cherry/train__192.jpeg,cherry,468,500,500,test,3
+data/raw/cherry/train__194.png,cherry,470,920,500,test,3
+data/raw/cherry/train__198.jpg,cherry,474,500,500,test,3
+data/raw/cherry/train__32.jpg,cherry,482,680,454,test,3
+data/raw/cherry/train__48.jpg,cherry,463,500,500,test,3
+data/raw/cherry/val__146.jpg,cherry,502,500,500,test,3
+data/raw/cherry/val__17.jpg,cherry,504,500,500,test,3
+data/raw/cherry/val__175.jpg,cherry,506,550,340,test,3
+data/raw/cherry/val__182.jpg,cherry,510,500,500,test,3
+data/raw/cherry/val__187.jpg,cherry,511,658,438,test,3
+data/raw/cherry/val__91.jpg,cherry,432,350,350,test,3
+data/raw/cherry/val__92.jpg,cherry,525,500,500,test,3
+data/raw/cherry/train__102.jpg,cherry,402,500,501,train,3
+data/raw/cherry/train__103.jpg,cherry,403,500,500,train,3
+data/raw/cherry/train__105.jpg,cherry,404,310,310,train,3
+data/raw/cherry/train__107.png,cherry,406,425,353,train,3
+data/raw/cherry/train__109.jpeg,cherry,407,500,500,train,3
+data/raw/cherry/train__110.jpg,cherry,408,500,500,train,3
+data/raw/cherry/train__111.jpg,cherry,409,500,500,train,3
+data/raw/cherry/train__112.jpg,cherry,410,500,500,train,3
+data/raw/cherry/train__115.jpg,cherry,413,500,375,train,3
+data/raw/cherry/train__117.jpg,cherry,415,375,500,train,3
+data/raw/cherry/train__12.jpeg,cherry,417,500,500,train,3
+data/raw/cherry/train__120.jpg,cherry,418,800,550,train,3
+data/raw/cherry/train__122.jpeg,cherry,419,500,639,train,3
+data/raw/cherry/train__124.jpg,cherry,420,500,500,train,3
+data/raw/cherry/train__127.jpg,cherry,423,714,500,train,3
+data/raw/cherry/train__13.jpg,cherry,425,310,310,train,3
+data/raw/cherry/train__134.jpg,cherry,427,500,333,train,3
+data/raw/cherry/train__141.jpg,cherry,429,894,500,train,3
+data/raw/cherry/train__147.jpeg,cherry,433,375,234,train,3
+data/raw/cherry/train__148.jpg,cherry,434,658,439,train,3
+data/raw/cherry/train__15.jpg,cherry,436,350,350,train,3
+data/raw/cherry/train__151.jpg,cherry,438,500,500,train,3
+data/raw/cherry/train__152.jpeg,cherry,439,500,323,train,3
+data/raw/cherry/train__154.jpg,cherry,440,650,443,train,3
+data/raw/cherry/train__156.jpeg,cherry,442,640,402,train,3
+data/raw/cherry/train__157.jpg,cherry,443,500,333,train,3
+data/raw/cherry/train__158.jpeg,cherry,444,500,889,train,3
+data/raw/cherry/train__159.jpeg,cherry,445,500,500,train,3
+data/raw/cherry/train__160.jpeg,cherry,446,1080,720,train,3
+data/raw/cherry/train__163.jpg,cherry,448,310,310,train,3
+data/raw/cherry/train__164.jpg,cherry,449,623,500,train,3
+data/raw/cherry/train__166.png,cherry,450,750,500,train,3
+data/raw/cherry/train__169.jpg,cherry,453,500,330,train,3
+data/raw/cherry/train__170.jpg,cherry,454,500,500,train,3
+data/raw/cherry/train__172.jpg,cherry,455,500,500,train,3
+data/raw/cherry/train__173.jpg,cherry,456,499,333,train,3
+data/raw/cherry/train__178.jpg,cherry,459,758,500,train,3
+data/raw/cherry/train__179.jpg,cherry,460,500,334,train,3
+data/raw/cherry/train__18.jpg,cherry,461,1024,576,train,3
+data/raw/cherry/train__186.jpg,cherry,464,500,500,train,3
+data/raw/cherry/train__189.jpg,cherry,465,375,500,train,3
+data/raw/cherry/train__190.jpg,cherry,467,500,500,train,3
+data/raw/cherry/train__193.jpg,cherry,469,500,500,train,3
+data/raw/cherry/train__195.jpg,cherry,471,750,500,train,3
+data/raw/cherry/train__197.png,cherry,473,496,351,train,3
+data/raw/cherry/train__200.jpg,cherry,475,500,278,train,3
+data/raw/cherry/train__23.png,cherry,476,1199,800,train,3
+data/raw/cherry/train__24.jpg,cherry,477,375,500,train,3
+data/raw/cherry/train__28.jpg,cherry,479,500,500,train,3
+data/raw/cherry/train__29.jpg,cherry,480,500,632,train,3
+data/raw/cherry/train__30.jpeg,cherry,481,500,750,train,3
+data/raw/cherry/train__33.jpg,cherry,483,610,466,train,3
+data/raw/cherry/train__34.jpg,cherry,484,500,500,train,3
+data/raw/cherry/train__35.jpg,cherry,485,500,500,train,3
+data/raw/cherry/train__36.jpg,cherry,486,500,375,train,3
+data/raw/cherry/train__38.jpg,cherry,487,500,500,train,3
+data/raw/cherry/train__39.jpg,cherry,488,670,447,train,3
+data/raw/cherry/train__4.jpg,cherry,489,310,195,train,3
+data/raw/cherry/train__40.jpg,cherry,490,500,500,train,3
+data/raw/cherry/train__41.jpg,cherry,491,500,500,train,3
+data/raw/cherry/train__42.jpg,cherry,492,350,350,train,3
+data/raw/cherry/train__44.jpeg,cherry,493,499,273,train,3
+data/raw/cherry/train__46.jpg,cherry,494,281,500,train,3
+data/raw/cherry/train__47.png,cherry,495,500,404,train,3
+data/raw/cherry/train__49.jpg,cherry,496,500,500,train,3
+data/raw/cherry/val__100.jpg,cherry,498,894,500,train,3
+data/raw/cherry/val__128.jpg,cherry,500,500,500,train,3
+data/raw/cherry/val__132.jpg,cherry,501,500,667,train,3
+data/raw/cherry/val__171.jpg,cherry,505,750,500,train,3
+data/raw/cherry/val__177.jpg,cherry,507,500,355,train,3
+data/raw/cherry/val__180.jpg,cherry,508,750,500,train,3
+data/raw/cherry/val__191.jpg,cherry,512,500,500,train,3
+data/raw/cherry/val__20.jpg,cherry,514,500,749,train,3
+data/raw/cherry/val__59.jpg,cherry,519,438,320,train,3
+data/raw/cherry/val__70.jpg,cherry,520,499,333,train,3
+data/raw/cherry/val__72.jpg,cherry,521,500,346,train,3
+data/raw/cherry/val__73.jpg,cherry,522,500,500,train,3
+data/raw/cherry/val__77.jpg,cherry,523,500,374,train,3
+data/raw/cherry/val__96.jpg,cherry,527,500,375,train,3
+data/raw/cherry/train__118.jpeg,cherry,416,750,500,val,3
+data/raw/cherry/train__126.jpg,cherry,422,350,350,val,3
+data/raw/cherry/train__129.jpeg,cherry,424,560,500,val,3
+data/raw/cherry/train__131.jpg,cherry,426,500,500,val,3
+data/raw/cherry/train__14.png,cherry,428,500,500,val,3
+data/raw/cherry/train__144.jpg,cherry,431,449,300,val,3
+data/raw/cherry/train__149.jpg,cherry,435,500,500,val,3
+data/raw/cherry/train__150.jpg,cherry,437,500,300,val,3
+data/raw/cherry/train__167.jpg,cherry,451,500,500,val,3
+data/raw/cherry/train__168.jpeg,cherry,452,667,500,val,3
+data/raw/cherry/train__176.jpeg,cherry,458,500,286,val,3
+data/raw/cherry/train__183.jpg,cherry,462,750,500,val,3
+data/raw/cherry/train__196.jpg,cherry,472,600,420,val,3
+data/raw/cherry/train__26.jpg,cherry,478,310,310,val,3
+data/raw/cherry/train__5.jpg,cherry,497,500,667,val,3
+data/raw/cherry/val__11.jpeg,cherry,499,500,667,val,3
+data/raw/cherry/val__165.jpg,cherry,503,500,500,val,3
+data/raw/cherry/val__181.jpg,cherry,509,500,647,val,3
+data/raw/cherry/val__199.jpg,cherry,513,300,225,val,3
+data/raw/cherry/val__21.jpg,cherry,515,500,500,val,3
+data/raw/cherry/val__22.jpg,cherry,516,1000,667,val,3
+data/raw/cherry/val__25.jpeg,cherry,517,500,500,val,3
+data/raw/cherry/val__43.jpg,cherry,518,500,500,val,3
+data/raw/cherry/val__83.jpeg,cherry,524,1023,620,val,3
+data/raw/cherry/val__94.jpg,cherry,526,750,500,val,3
+data/raw/cherry/val__99.jpg,cherry,528,500,500,val,3
+data/raw/grapefruit/train__10.png,grapefruit,530,500,496,test,4
+data/raw/grapefruit/train__100.jpg,grapefruit,531,500,375,test,4
+data/raw/grapefruit/train__107.jpg,grapefruit,538,600,423,test,4
+data/raw/grapefruit/train__110.jpg,grapefruit,542,650,360,test,4
+data/raw/grapefruit/train__112.jpg,grapefruit,544,500,526,test,4
+data/raw/grapefruit/train__115.jpg,grapefruit,545,673,500,test,4
+data/raw/grapefruit/train__12.jpg,grapefruit,549,500,332,test,4
+data/raw/grapefruit/train__122.jpg,grapefruit,552,500,308,test,4
+data/raw/grapefruit/train__133.jpeg,grapefruit,531,500,317,test,4
+data/raw/grapefruit/train__135.jpg,grapefruit,562,428,500,test,4
+data/raw/grapefruit/train__14.png,grapefruit,565,500,425,test,4
+data/raw/grapefruit/train__143.jpg,grapefruit,568,300,214,test,4
+data/raw/grapefruit/train__159.jpg,grapefruit,579,600,400,test,4
+data/raw/grapefruit/train__176.jpg,grapefruit,590,293,220,test,4
+data/raw/grapefruit/train__178.jpg,grapefruit,591,612,447,test,4
+data/raw/grapefruit/train__184.jpg,grapefruit,596,500,500,test,4
+data/raw/grapefruit/train__192.jpg,grapefruit,604,608,463,test,4
+data/raw/grapefruit/train__199.jpg,grapefruit,608,750,500,test,4
+data/raw/grapefruit/train__27.jpeg,grapefruit,614,500,500,test,4
+data/raw/grapefruit/val__113.jpg,grapefruit,628,500,500,test,4
+data/raw/grapefruit/val__137.jpg,grapefruit,633,600,420,test,4
+data/raw/grapefruit/val__151.jpg,grapefruit,635,500,333,test,4
+data/raw/grapefruit/val__154.jpg,grapefruit,591,516,315,test,4
+data/raw/grapefruit/val__169.jpg,grapefruit,639,500,500,test,4
+data/raw/grapefruit/val__193.jpg,grapefruit,545,486,349,test,4
+data/raw/grapefruit/val__26.jpg,grapefruit,648,505,308,test,4
+data/raw/grapefruit/val__62.jpg,grapefruit,655,501,500,test,4
+data/raw/grapefruit/train__1.jpg,grapefruit,529,768,500,train,4
+data/raw/grapefruit/train__101.jpg,grapefruit,532,500,335,train,4
+data/raw/grapefruit/train__102.jpg,grapefruit,533,500,500,train,4
+data/raw/grapefruit/train__103.jpg,grapefruit,534,500,500,train,4
+data/raw/grapefruit/train__104.jpg,grapefruit,535,500,500,train,4
+data/raw/grapefruit/train__105.jpg,grapefruit,536,500,500,train,4
+data/raw/grapefruit/train__106.jpeg,grapefruit,537,450,315,train,4
+data/raw/grapefruit/train__11.jpg,grapefruit,541,640,427,train,4
+data/raw/grapefruit/train__111.jpg,grapefruit,543,500,500,train,4
+data/raw/grapefruit/train__116.jpg,grapefruit,546,516,500,train,4
+data/raw/grapefruit/train__117.jpg,grapefruit,547,500,500,train,4
+data/raw/grapefruit/train__118.jpg,grapefruit,548,517,500,train,4
+data/raw/grapefruit/train__120.jpg,grapefruit,550,236,236,train,4
+data/raw/grapefruit/train__121.jpg,grapefruit,551,500,500,train,4
+data/raw/grapefruit/train__123.jpg,grapefruit,553,500,500,train,4
+data/raw/grapefruit/train__124.jpg,grapefruit,554,500,333,train,4
+data/raw/grapefruit/train__125.jpg,grapefruit,555,443,620,train,4
+data/raw/grapefruit/train__126.jpg,grapefruit,556,784,500,train,4
+data/raw/grapefruit/train__127.jpeg,grapefruit,557,420,290,train,4
+data/raw/grapefruit/train__128.jpg,grapefruit,558,585,369,train,4
+data/raw/grapefruit/train__129.jpg,grapefruit,559,600,397,train,4
+data/raw/grapefruit/train__13.jpg,grapefruit,560,293,245,train,4
+data/raw/grapefruit/train__134.png,grapefruit,561,874,500,train,4
+data/raw/grapefruit/train__138.jpeg,grapefruit,563,900,500,train,4
+data/raw/grapefruit/train__139.jpeg,grapefruit,564,729,500,train,4
+data/raw/grapefruit/train__140.jpg,grapefruit,566,500,333,train,4
+data/raw/grapefruit/train__142.jpg,grapefruit,567,400,400,train,4
+data/raw/grapefruit/train__144.jpg,grapefruit,569,711,500,train,4
+data/raw/grapefruit/train__145.jpg,grapefruit,570,600,486,train,4
+data/raw/grapefruit/train__149.jpg,grapefruit,572,500,367,train,4
+data/raw/grapefruit/train__15.jpg,grapefruit,573,250,250,train,4
+data/raw/grapefruit/train__152.jpg,grapefruit,574,447,440,train,4
+data/raw/grapefruit/train__161.jpg,grapefruit,580,220,220,train,4
+data/raw/grapefruit/train__163.jpg,grapefruit,582,640,480,train,4
+data/raw/grapefruit/train__166.jpeg,grapefruit,583,640,497,train,4
+data/raw/grapefruit/train__168.jpg,grapefruit,585,488,600,train,4
+data/raw/grapefruit/train__170.jpg,grapefruit,587,611,500,train,4
+data/raw/grapefruit/train__173.jpg,grapefruit,588,516,285,train,4
+data/raw/grapefruit/train__179.jpg,grapefruit,592,500,337,train,4
+data/raw/grapefruit/train__18.jpg,grapefruit,593,500,651,train,4
+data/raw/grapefruit/train__185.jpg,grapefruit,597,667,500,train,4
+data/raw/grapefruit/train__186.jpg,grapefruit,598,300,300,train,4
+data/raw/grapefruit/train__189.jpg,grapefruit,601,1195,800,train,4
+data/raw/grapefruit/train__19.jpg,grapefruit,602,564,500,train,4
+data/raw/grapefruit/train__190.jpg,grapefruit,603,499,321,train,4
+data/raw/grapefruit/train__194.jpeg,grapefruit,605,1204,800,train,4
+data/raw/grapefruit/train__198.jpg,grapefruit,607,500,500,train,4
+data/raw/grapefruit/train__200.jpg,grapefruit,610,500,476,train,4
+data/raw/grapefruit/train__22.jpg,grapefruit,611,250,250,train,4
+data/raw/grapefruit/train__24.jpg,grapefruit,612,500,563,train,4
+data/raw/grapefruit/train__25.jpg,grapefruit,613,500,333,train,4
+data/raw/grapefruit/train__28.jpg,grapefruit,615,1080,720,train,4
+data/raw/grapefruit/train__3.jpg,grapefruit,617,500,323,train,4
+data/raw/grapefruit/train__33.jpg,grapefruit,619,755,500,train,4
+data/raw/grapefruit/train__34.jpg,grapefruit,620,480,320,train,4
+data/raw/grapefruit/train__35.jpg,grapefruit,621,640,418,train,4
+data/raw/grapefruit/train__36.jpeg,grapefruit,622,500,500,train,4
+data/raw/grapefruit/train__37.jpeg,grapefruit,623,573,500,train,4
+data/raw/grapefruit/train__4.png,grapefruit,626,500,503,train,4
+data/raw/grapefruit/train__40.jpeg,grapefruit,627,483,278,train,4
+data/raw/grapefruit/val__114.jpg,grapefruit,629,620,500,train,4
+data/raw/grapefruit/val__136.jpg,grapefruit,632,518,330,train,4
+data/raw/grapefruit/val__150.jpg,grapefruit,634,480,300,train,4
+data/raw/grapefruit/val__156.jpeg,grapefruit,636,667,500,train,4
+data/raw/grapefruit/val__16.jpg,grapefruit,637,640,457,train,4
+data/raw/grapefruit/val__165.jpeg,grapefruit,638,500,339,train,4
+data/raw/grapefruit/val__171.jpg,grapefruit,640,639,500,train,4
+data/raw/grapefruit/val__175.jpg,grapefruit,641,1024,576,train,4
+data/raw/grapefruit/val__177.jpg,grapefruit,642,800,450,train,4
+data/raw/grapefruit/val__181.jpg,grapefruit,643,496,290,train,4
+data/raw/grapefruit/val__191.png,grapefruit,645,566,348,train,4
+data/raw/grapefruit/val__197.jpeg,grapefruit,646,891,500,train,4
+data/raw/grapefruit/val__21.jpeg,grapefruit,647,640,423,train,4
+data/raw/grapefruit/val__30.jpg,grapefruit,649,500,500,train,4
+data/raw/grapefruit/val__49.jpg,grapefruit,651,500,500,train,4
+data/raw/grapefruit/val__53.jpg,grapefruit,653,500,500,train,4
+data/raw/grapefruit/val__56.jpg,grapefruit,654,600,400,train,4
+data/raw/grapefruit/val__66.png,grapefruit,656,466,352,train,4
+data/raw/grapefruit/val__7.jpg,grapefruit,657,253,253,train,4
+data/raw/grapefruit/val__81.jpg,grapefruit,659,500,500,train,4
+data/raw/grapefruit/val__86.jpg,grapefruit,660,499,378,train,4
+data/raw/grapefruit/val__96.jpg,grapefruit,662,500,500,train,4
+data/raw/grapefruit/train__108.jpg,grapefruit,539,692,500,val,4
+data/raw/grapefruit/train__109.jpg,grapefruit,540,641,500,val,4
+data/raw/grapefruit/train__146.jpg,grapefruit,571,500,408,val,4
+data/raw/grapefruit/train__153.jpg,grapefruit,575,750,500,val,4
+data/raw/grapefruit/train__155.jpg,grapefruit,576,672,480,val,4
+data/raw/grapefruit/train__157.jpg,grapefruit,577,500,500,val,4
+data/raw/grapefruit/train__158.jpg,grapefruit,578,760,479,val,4
+data/raw/grapefruit/train__162.jpg,grapefruit,581,600,400,val,4
+data/raw/grapefruit/train__167.jpg,grapefruit,584,604,500,val,4
+data/raw/grapefruit/train__17.jpg,grapefruit,586,640,361,val,4
+data/raw/grapefruit/train__174.jpg,grapefruit,589,253,253,val,4
+data/raw/grapefruit/train__180.jpg,grapefruit,594,889,500,val,4
+data/raw/grapefruit/train__182.jpg,grapefruit,595,692,500,val,4
+data/raw/grapefruit/train__187.jpeg,grapefruit,599,500,333,val,4
+data/raw/grapefruit/train__188.jpg,grapefruit,600,627,427,val,4
+data/raw/grapefruit/train__196.jpeg,grapefruit,606,650,420,val,4
+data/raw/grapefruit/train__2.jpg,grapefruit,609,753,469,val,4
+data/raw/grapefruit/train__29.jpg,grapefruit,616,747,500,val,4
+data/raw/grapefruit/train__32.jpeg,grapefruit,618,750,500,val,4
+data/raw/grapefruit/train__38.jpg,grapefruit,624,713,437,val,4
+data/raw/grapefruit/train__39.jpg,grapefruit,625,500,500,val,4
+data/raw/grapefruit/val__119.jpg,grapefruit,630,560,389,val,4
+data/raw/grapefruit/val__132.jpg,grapefruit,631,640,418,val,4
+data/raw/grapefruit/val__183.jpg,grapefruit,644,500,500,val,4
+data/raw/grapefruit/val__31.jpg,grapefruit,650,668,500,val,4
+data/raw/grapefruit/val__52.jpg,grapefruit,652,500,310,val,4
+data/raw/grapefruit/val__8.jpg,grapefruit,658,500,346,val,4
+data/raw/grapefruit/val__89.jpg,grapefruit,661,375,500,val,4
+data/raw/kiwi fruit/train__1.jpg,kiwi fruit,663,300,300,test,5
+data/raw/kiwi fruit/train__104.jpg,kiwi fruit,668,500,500,test,5
+data/raw/kiwi fruit/train__111.jpeg,kiwi fruit,676,595,500,test,5
+data/raw/kiwi fruit/train__112.jpg,kiwi fruit,677,550,366,test,5
+data/raw/kiwi fruit/train__119.jpg,kiwi fruit,682,600,450,test,5
+data/raw/kiwi fruit/train__134.jpg,kiwi fruit,690,600,400,test,5
+data/raw/kiwi fruit/train__135.jpg,kiwi fruit,691,307,303,test,5
+data/raw/kiwi fruit/train__137.jpeg,kiwi fruit,692,640,426,test,5
+data/raw/kiwi fruit/train__147.jpg,kiwi fruit,702,500,417,test,5
+data/raw/kiwi fruit/train__148.jpg,kiwi fruit,703,774,500,test,5
+data/raw/kiwi fruit/train__154.jpg,kiwi fruit,702,600,408,test,5
+data/raw/kiwi fruit/train__155.jpg,kiwi fruit,709,500,360,test,5
+data/raw/kiwi fruit/train__156.jpg,kiwi fruit,710,394,271,test,5
+data/raw/kiwi fruit/train__164.jpg,kiwi fruit,719,640,438,test,5
+data/raw/kiwi fruit/train__172.jpg,kiwi fruit,724,749,500,test,5
+data/raw/kiwi fruit/train__175.jpeg,kiwi fruit,726,500,280,test,5
+data/raw/kiwi fruit/train__182.jpg,kiwi fruit,734,386,329,test,5
+data/raw/kiwi fruit/train__189.jpg,kiwi fruit,740,500,500,test,5
+data/raw/kiwi fruit/train__190.jpg,kiwi fruit,742,738,500,test,5
+data/raw/kiwi fruit/train__193.jpg,kiwi fruit,744,300,300,test,5
+data/raw/kiwi fruit/train__198.jpg,kiwi fruit,748,650,459,test,5
+data/raw/kiwi fruit/train__27.jpg,kiwi fruit,758,500,333,test,5
+data/raw/kiwi fruit/train__28.jpg,kiwi fruit,759,712,500,test,5
+data/raw/kiwi fruit/train__29.jpg,kiwi fruit,760,650,420,test,5
+data/raw/kiwi fruit/val__144.jpg,kiwi fruit,769,1280,800,test,5
+data/raw/kiwi fruit/val__38.jpeg,kiwi fruit,779,640,421,test,5
+data/raw/kiwi fruit/val__92.jpg,kiwi fruit,795,499,331,test,5
+data/raw/kiwi fruit/train__10.jpg,kiwi fruit,664,500,301,train,5
+data/raw/kiwi fruit/train__103.jpg,kiwi fruit,667,350,350,train,5
+data/raw/kiwi fruit/train__106.jpg,kiwi fruit,670,1000,477,train,5
+data/raw/kiwi fruit/train__107.jpg,kiwi fruit,671,451,300,train,5
+data/raw/kiwi fruit/train__11.jpg,kiwi fruit,674,640,439,train,5
+data/raw/kiwi fruit/train__110.png,kiwi fruit,675,500,283,train,5
+data/raw/kiwi fruit/train__115.jpg,kiwi fruit,679,500,302,train,5
+data/raw/kiwi fruit/train__116.jpg,kiwi fruit,680,220,165,train,5
+data/raw/kiwi fruit/train__117.jpg,kiwi fruit,681,200,133,train,5
+data/raw/kiwi fruit/train__12.jpg,kiwi fruit,683,306,299,train,5
+data/raw/kiwi fruit/train__122.jpg,kiwi fruit,684,667,500,train,5
+data/raw/kiwi fruit/train__123.jpg,kiwi fruit,685,598,500,train,5
+data/raw/kiwi fruit/train__125.png,kiwi fruit,686,691,500,train,5
+data/raw/kiwi fruit/train__126.jpeg,kiwi fruit,687,1113,500,train,5
+data/raw/kiwi fruit/train__13.jpg,kiwi fruit,688,500,389,train,5
+data/raw/kiwi fruit/train__133.jpg,kiwi fruit,689,300,200,train,5
+data/raw/kiwi fruit/train__138.jpg,kiwi fruit,693,526,500,train,5
+data/raw/kiwi fruit/train__139.jpg,kiwi fruit,694,500,333,train,5
+data/raw/kiwi fruit/train__141.jpg,kiwi fruit,697,500,326,train,5
+data/raw/kiwi fruit/train__142.jpg,kiwi fruit,698,1205,800,train,5
+data/raw/kiwi fruit/train__143.jpg,kiwi fruit,699,749,500,train,5
+data/raw/kiwi fruit/train__145.jpg,kiwi fruit,700,500,375,train,5
+data/raw/kiwi fruit/train__146.jpg,kiwi fruit,701,770,500,train,5
+data/raw/kiwi fruit/train__15.jpg,kiwi fruit,704,350,300,train,5
+data/raw/kiwi fruit/train__152.jpg,kiwi fruit,707,500,500,train,5
+data/raw/kiwi fruit/train__157.jpg,kiwi fruit,711,950,712,train,5
+data/raw/kiwi fruit/train__158.jpg,kiwi fruit,712,500,364,train,5
+data/raw/kiwi fruit/train__159.jpg,kiwi fruit,713,500,500,train,5
+data/raw/kiwi fruit/train__160.jpeg,kiwi fruit,715,500,333,train,5
+data/raw/kiwi fruit/train__161.jpg,kiwi fruit,716,500,503,train,5
+data/raw/kiwi fruit/train__162.jpg,kiwi fruit,717,450,337,train,5
+data/raw/kiwi fruit/train__170.jpg,kiwi fruit,722,500,500,train,5
+data/raw/kiwi fruit/train__171.jpg,kiwi fruit,723,620,360,train,5
+data/raw/kiwi fruit/train__174.jpg,kiwi fruit,725,616,500,train,5
+data/raw/kiwi fruit/train__176.jpg,kiwi fruit,727,600,385,train,5
+data/raw/kiwi fruit/train__177.jpg,kiwi fruit,728,500,368,train,5
+data/raw/kiwi fruit/train__179.jpeg,kiwi fruit,730,500,375,train,5
+data/raw/kiwi fruit/train__18.jpg,kiwi fruit,731,753,500,train,5
+data/raw/kiwi fruit/train__183.jpg,kiwi fruit,735,500,500,train,5
+data/raw/kiwi fruit/train__184.jpg,kiwi fruit,736,220,159,train,5
+data/raw/kiwi fruit/train__185.jpeg,kiwi fruit,737,500,889,train,5
+data/raw/kiwi fruit/train__186.jpg,kiwi fruit,738,650,435,train,5
+data/raw/kiwi fruit/train__187.jpg,kiwi fruit,739,500,500,train,5
+data/raw/kiwi fruit/train__19.jpg,kiwi fruit,741,789,500,train,5
+data/raw/kiwi fruit/train__191.jpg,kiwi fruit,743,800,500,train,5
+data/raw/kiwi fruit/train__194.jpg,kiwi fruit,745,500,334,train,5
+data/raw/kiwi fruit/train__195.jpg,kiwi fruit,746,500,500,train,5
+data/raw/kiwi fruit/train__2.jpg,kiwi fruit,749,759,452,train,5
+data/raw/kiwi fruit/train__20.jpeg,kiwi fruit,750,633,500,train,5
+data/raw/kiwi fruit/train__200.jpg,kiwi fruit,751,250,250,train,5
+data/raw/kiwi fruit/train__21.jpg,kiwi fruit,752,400,400,train,5
+data/raw/kiwi fruit/train__22.jpeg,kiwi fruit,753,640,401,train,5
+data/raw/kiwi fruit/train__23.jpeg,kiwi fruit,754,640,436,train,5
+data/raw/kiwi fruit/train__26.jpg,kiwi fruit,757,641,361,train,5
+data/raw/kiwi fruit/train__3.jpg,kiwi fruit,761,500,332,train,5
+data/raw/kiwi fruit/val__101.jpg,kiwi fruit,762,350,350,train,5
+data/raw/kiwi fruit/val__113.jpg,kiwi fruit,763,500,375,train,5
+data/raw/kiwi fruit/val__118.jpeg,kiwi fruit,764,500,362,train,5
+data/raw/kiwi fruit/val__127.jpg,kiwi fruit,766,375,500,train,5
+data/raw/kiwi fruit/val__128.jpg,kiwi fruit,767,751,500,train,5
+data/raw/kiwi fruit/val__136.jpg,kiwi fruit,768,150,143,train,5
+data/raw/kiwi fruit/val__149.jpeg,kiwi fruit,770,750,500,train,5
+data/raw/kiwi fruit/val__167.png,kiwi fruit,771,732,500,train,5
+data/raw/kiwi fruit/val__17.jpg,kiwi fruit,772,500,500,train,5
+data/raw/kiwi fruit/val__188.jpg,kiwi fruit,773,550,340,train,5
+data/raw/kiwi fruit/val__197.jpg,kiwi fruit,775,1280,800,train,5
+data/raw/kiwi fruit/val__199.jpeg,kiwi fruit,776,500,291,train,5
+data/raw/kiwi fruit/val__32.jpg,kiwi fruit,777,500,500,train,5
+data/raw/kiwi fruit/val__40.jpg,kiwi fruit,780,640,480,train,5
+data/raw/kiwi fruit/val__44.jpg,kiwi fruit,782,610,454,train,5
+data/raw/kiwi fruit/val__46.jpg,kiwi fruit,783,500,333,train,5
+data/raw/kiwi fruit/val__47.jpg,kiwi fruit,784,750,500,train,5
+data/raw/kiwi fruit/val__50.jpg,kiwi fruit,786,350,350,train,5
+data/raw/kiwi fruit/val__54.jpg,kiwi fruit,787,750,500,train,5
+data/raw/kiwi fruit/val__56.jpg,kiwi fruit,788,500,500,train,5
+data/raw/kiwi fruit/val__57.jpg,kiwi fruit,789,655,500,train,5
+data/raw/kiwi fruit/val__6.jpeg,kiwi fruit,790,500,375,train,5
+data/raw/kiwi fruit/val__66.jpg,kiwi fruit,791,750,500,train,5
+data/raw/kiwi fruit/val__68.jpg,kiwi fruit,792,763,500,train,5
+data/raw/kiwi fruit/val__70.jpg,kiwi fruit,793,612,500,train,5
+data/raw/kiwi fruit/val__94.jpeg,kiwi fruit,796,600,400,train,5
+data/raw/kiwi fruit/val__96.jpg,kiwi fruit,797,458,300,train,5
+data/raw/kiwi fruit/train__100.jpg,kiwi fruit,665,300,349,val,5
+data/raw/kiwi fruit/train__102.jpg,kiwi fruit,666,500,355,val,5
+data/raw/kiwi fruit/train__105.jpg,kiwi fruit,669,750,484,val,5
+data/raw/kiwi fruit/train__108.jpg,kiwi fruit,672,667,500,val,5
+data/raw/kiwi fruit/train__109.jpg,kiwi fruit,673,500,335,val,5
+data/raw/kiwi fruit/train__114.jpg,kiwi fruit,678,400,300,val,5
+data/raw/kiwi fruit/train__14.jpg,kiwi fruit,695,400,400,val,5
+data/raw/kiwi fruit/train__140.jpg,kiwi fruit,696,500,500,val,5
+data/raw/kiwi fruit/train__150.jpg,kiwi fruit,705,450,300,val,5
+data/raw/kiwi fruit/train__151.jpg,kiwi fruit,706,822,500,val,5
+data/raw/kiwi fruit/train__153.jpg,kiwi fruit,708,500,315,val,5
+data/raw/kiwi fruit/train__16.jpg,kiwi fruit,714,500,378,val,5
+data/raw/kiwi fruit/train__163.jpg,kiwi fruit,718,703,500,val,5
+data/raw/kiwi fruit/train__166.jpg,kiwi fruit,720,500,500,val,5
+data/raw/kiwi fruit/train__169.jpg,kiwi fruit,721,750,500,val,5
+data/raw/kiwi fruit/train__178.jpg,kiwi fruit,729,667,500,val,5
+data/raw/kiwi fruit/train__180.jpg,kiwi fruit,732,500,500,val,5
+data/raw/kiwi fruit/train__181.jpeg,kiwi fruit,733,500,333,val,5
+data/raw/kiwi fruit/train__196.jpg,kiwi fruit,747,400,266,val,5
+data/raw/kiwi fruit/train__24.jpg,kiwi fruit,755,300,300,val,5
+data/raw/kiwi fruit/train__25.jpg,kiwi fruit,756,775,500,val,5
+data/raw/kiwi fruit/val__124.jpg,kiwi fruit,765,500,620,val,5
+data/raw/kiwi fruit/val__192.jpeg,kiwi fruit,774,786,500,val,5
+data/raw/kiwi fruit/val__34.jpg,kiwi fruit,778,480,300,val,5
+data/raw/kiwi fruit/val__41.jpeg,kiwi fruit,781,400,253,val,5
+data/raw/kiwi fruit/val__48.jpg,kiwi fruit,785,310,310,val,5
+data/raw/kiwi fruit/val__77.jpg,kiwi fruit,794,500,500,val,5
+data/raw/kiwi fruit/val__99.jpg,kiwi fruit,798,610,476,val,5
+data/raw/lemon/train__108.png,lemon,804,643,500,test,6
+data/raw/lemon/train__119.jpg,lemon,814,500,506,test,6
+data/raw/lemon/train__125.jpg,lemon,817,640,426,test,6
+data/raw/lemon/train__127.jpg,lemon,818,500,691,test,6
+data/raw/lemon/train__133.jpg,lemon,822,500,500,test,6
+data/raw/lemon/train__14.jpg,lemon,824,437,600,test,6
+data/raw/lemon/train__157.jpg,lemon,830,500,313,test,6
+data/raw/lemon/train__161.jpg,lemon,834,752,500,test,6
+data/raw/lemon/train__194.jpg,lemon,859,750,500,test,6
+data/raw/lemon/train__21.jpg,lemon,864,675,500,test,6
+data/raw/lemon/train__22.jpg,lemon,830,889,500,test,6
+data/raw/lemon/train__28.jpeg,lemon,869,808,500,test,6
+data/raw/lemon/train__34.jpg,lemon,873,889,500,test,6
+data/raw/lemon/train__38.jpg,lemon,874,500,500,test,6
+data/raw/lemon/train__39.jpg,lemon,875,220,149,test,6
+data/raw/lemon/train__47.jpg,lemon,879,500,448,test,6
+data/raw/lemon/train__6.jpg,lemon,886,640,427,test,6
+data/raw/lemon/train__70.png,lemon,894,714,500,test,6
+data/raw/lemon/train__71.jpg,lemon,895,500,400,test,6
+data/raw/lemon/val__104.jpeg,lemon,897,667,500,test,6
+data/raw/lemon/val__106.jpg,lemon,898,500,400,test,6
+data/raw/lemon/val__146.jpg,lemon,906,751,500,test,6
+data/raw/lemon/val__36.jpg,lemon,914,1371,500,test,6
+data/raw/lemon/val__37.jpg,lemon,915,500,500,test,6
+data/raw/lemon/val__87.jpg,lemon,922,749,500,test,6
+data/raw/lemon/val__93.jpg,lemon,924,500,501,test,6
+data/raw/lemon/train__1.jpg,lemon,799,585,500,train,6
+data/raw/lemon/train__10.jpg,lemon,800,640,454,train,6
+data/raw/lemon/train__101.jpg,lemon,801,667,500,train,6
+data/raw/lemon/train__103.jpg,lemon,802,450,600,train,6
+data/raw/lemon/train__107.jpg,lemon,803,620,477,train,6
+data/raw/lemon/train__109.jpeg,lemon,805,281,499,train,6
+data/raw/lemon/train__110.jpg,lemon,806,500,500,train,6
+data/raw/lemon/train__111.jpg,lemon,807,333,500,train,6
+data/raw/lemon/train__112.jpg,lemon,808,500,500,train,6
+data/raw/lemon/train__113.jpg,lemon,809,500,625,train,6
+data/raw/lemon/train__114.jpg,lemon,810,1024,728,train,6
+data/raw/lemon/train__116.jpg,lemon,811,500,497,train,6
+data/raw/lemon/train__117.jpg,lemon,812,554,500,train,6
+data/raw/lemon/train__124.jpeg,lemon,816,750,500,train,6
+data/raw/lemon/train__13.jpg,lemon,819,666,500,train,6
+data/raw/lemon/train__130.jpg,lemon,820,641,481,train,6
+data/raw/lemon/train__137.jpg,lemon,823,500,749,train,6
+data/raw/lemon/train__143.jpeg,lemon,825,690,390,train,6
+data/raw/lemon/train__154.jpg,lemon,827,500,374,train,6
+data/raw/lemon/train__155.jpg,lemon,828,704,500,train,6
+data/raw/lemon/train__156.jpg,lemon,829,669,500,train,6
+data/raw/lemon/train__158.jpg,lemon,831,749,500,train,6
+data/raw/lemon/train__159.jpg,lemon,832,500,333,train,6
+data/raw/lemon/train__16.jpeg,lemon,833,500,888,train,6
+data/raw/lemon/train__168.jpg,lemon,838,600,428,train,6
+data/raw/lemon/train__17.jpg,lemon,839,281,500,train,6
+data/raw/lemon/train__172.jpg,lemon,842,500,500,train,6
+data/raw/lemon/train__175.jpg,lemon,843,500,500,train,6
+data/raw/lemon/train__177.jpg,lemon,844,688,500,train,6
+data/raw/lemon/train__18.jpg,lemon,847,750,500,train,6
+data/raw/lemon/train__180.jpg,lemon,848,750,500,train,6
+data/raw/lemon/train__183.jpg,lemon,851,707,500,train,6
+data/raw/lemon/train__184.jpg,lemon,852,500,889,train,6
+data/raw/lemon/train__185.jpeg,lemon,853,500,753,train,6
+data/raw/lemon/train__187.jpg,lemon,854,635,423,train,6
+data/raw/lemon/train__188.jpeg,lemon,855,500,280,train,6
+data/raw/lemon/train__189.jpg,lemon,856,550,365,train,6
+data/raw/lemon/train__19.jpeg,lemon,857,500,370,train,6
+data/raw/lemon/train__191.jpg,lemon,858,460,446,train,6
+data/raw/lemon/train__197.jpg,lemon,860,400,300,train,6
+data/raw/lemon/train__199.jpg,lemon,861,537,500,train,6
+data/raw/lemon/train__2.jpg,lemon,862,500,420,train,6
+data/raw/lemon/train__23.jpg,lemon,865,500,500,train,6
+data/raw/lemon/train__24.jpg,lemon,866,500,332,train,6
+data/raw/lemon/train__26.png,lemon,868,550,368,train,6
+data/raw/lemon/train__29.jpg,lemon,870,574,500,train,6
+data/raw/lemon/train__3.jpg,lemon,871,490,321,train,6
+data/raw/lemon/train__31.jpg,lemon,872,500,500,train,6
+data/raw/lemon/train__40.jpg,lemon,876,500,500,train,6
+data/raw/lemon/train__42.jpg,lemon,877,750,500,train,6
+data/raw/lemon/train__5.jpg,lemon,880,656,500,train,6
+data/raw/lemon/train__51.jpg,lemon,882,609,500,train,6
+data/raw/lemon/train__57.jpg,lemon,884,1010,500,train,6
+data/raw/lemon/train__60.jpg,lemon,887,500,508,train,6
+data/raw/lemon/train__61.jpg,lemon,888,499,388,train,6
+data/raw/lemon/train__63.jpg,lemon,889,750,500,train,6
+data/raw/lemon/train__68.jpg,lemon,891,670,420,train,6
+data/raw/lemon/train__69.jpg,lemon,892,749,500,train,6
+data/raw/lemon/train__7.jpeg,lemon,893,640,402,train,6
+data/raw/lemon/train__72.jpg,lemon,896,500,333,train,6
+data/raw/lemon/val__11.jpg,lemon,899,323,274,train,6
+data/raw/lemon/val__129.jpeg,lemon,901,500,338,train,6
+data/raw/lemon/val__132.jpg,lemon,902,514,354,train,6
+data/raw/lemon/val__142.jpg,lemon,903,500,333,train,6
+data/raw/lemon/val__144.jpg,lemon,904,249,249,train,6
+data/raw/lemon/val__15.jpg,lemon,907,500,500,train,6
+data/raw/lemon/val__160.jpg,lemon,909,500,749,train,6
+data/raw/lemon/val__166.jpg,lemon,910,499,333,train,6
+data/raw/lemon/val__173.jpg,lemon,911,699,500,train,6
+data/raw/lemon/val__186.jpeg,lemon,912,500,302,train,6
+data/raw/lemon/val__190.jpeg,lemon,913,500,444,train,6
+data/raw/lemon/val__4.jpg,lemon,916,750,500,train,6
+data/raw/lemon/val__41.jpg,lemon,917,500,281,train,6
+data/raw/lemon/val__46.jpg,lemon,918,500,500,train,6
+data/raw/lemon/val__66.jpeg,lemon,919,500,500,train,6
+data/raw/lemon/val__82.jpg,lemon,921,666,500,train,6
+data/raw/lemon/val__98.jpg,lemon,925,640,360,train,6
+data/raw/lemon/train__118.jpg,lemon,813,750,500,val,6
+data/raw/lemon/train__123.jpg,lemon,815,500,500,val,6
+data/raw/lemon/train__131.jpg,lemon,821,500,500,val,6
+data/raw/lemon/train__153.jpg,lemon,826,500,514,val,6
+data/raw/lemon/train__162.jpg,lemon,835,500,889,val,6
+data/raw/lemon/train__163.jpg,lemon,836,500,500,val,6
+data/raw/lemon/train__167.jpg,lemon,837,701,500,val,6
+data/raw/lemon/train__170.jpg,lemon,840,281,499,val,6
+data/raw/lemon/train__171.jpg,lemon,841,600,470,val,6
+data/raw/lemon/train__178.jpg,lemon,845,500,755,val,6
+data/raw/lemon/train__179.jpg,lemon,846,500,500,val,6
+data/raw/lemon/train__181.jpg,lemon,849,500,500,val,6
+data/raw/lemon/train__182.jpeg,lemon,850,500,889,val,6
+data/raw/lemon/train__20.jpg,lemon,863,500,363,val,6
+data/raw/lemon/train__25.jpg,lemon,867,314,276,val,6
+data/raw/lemon/train__45.jpg,lemon,878,750,500,val,6
+data/raw/lemon/train__50.jpg,lemon,881,764,500,val,6
+data/raw/lemon/train__52.png,lemon,883,724,500,val,6
+data/raw/lemon/train__59.jpg,lemon,885,350,350,val,6
+data/raw/lemon/train__62.jpg,lemon,826,500,500,val,6
+data/raw/lemon/train__64.jpg,lemon,890,518,500,val,6
+data/raw/lemon/val__12.jpg,lemon,900,750,500,val,6
+data/raw/lemon/val__145.jpg,lemon,905,750,500,val,6
+data/raw/lemon/val__152.jpg,lemon,908,750,500,val,6
+data/raw/lemon/val__80.jpg,lemon,920,640,460,val,6
+data/raw/lemon/val__91.jpg,lemon,923,500,333,val,6
+data/raw/mango/train__105.jpg,mango,931,500,353,test,7
+data/raw/mango/train__11.jpg,mango,934,500,500,test,7
+data/raw/mango/train__14.jpg,mango,944,500,500,test,7
+data/raw/mango/train__147.jpg,mango,951,753,500,test,7
+data/raw/mango/train__149.jpg,mango,952,750,500,test,7
+data/raw/mango/train__150.jpg,mango,954,568,500,test,7
+data/raw/mango/train__153.jpg,mango,956,300,217,test,7
+data/raw/mango/train__154.jpg,mango,957,500,500,test,7
+data/raw/mango/train__160.jpg,mango,956,500,375,test,7
+data/raw/mango/train__162.jpg,mango,964,600,300,test,7
+data/raw/mango/train__165.jpg,mango,966,750,500,test,7
+data/raw/mango/train__168.jpg,mango,968,450,300,test,7
+data/raw/mango/train__174.jpg,mango,972,269,500,test,7
+data/raw/mango/train__186.jpeg,mango,976,667,500,test,7
+data/raw/mango/train__192.jpg,mango,980,400,339,test,7
+data/raw/mango/train__193.jpg,mango,981,650,414,test,7
+data/raw/mango/train__2.jpg,mango,986,660,407,test,7
+data/raw/mango/train__26.jpg,mango,990,500,500,test,7
+data/raw/mango/train__28.jpg,mango,992,500,500,test,7
+data/raw/mango/train__3.jpeg,mango,994,500,704,test,7
+data/raw/mango/train__38.jpg,mango,999,600,400,test,7
+data/raw/mango/train__53.jpg,mango,1013,642,500,test,7
+data/raw/mango/val__110.jpg,mango,1022,500,500,test,7
+data/raw/mango/val__6.jpg,mango,1039,213,213,test,7
+data/raw/mango/train__10.jpg,mango,926,300,300,train,7
+data/raw/mango/train__100.jpg,mango,927,500,500,train,7
+data/raw/mango/train__102.jpeg,mango,928,638,326,train,7
+data/raw/mango/train__103.jpg,mango,929,735,500,train,7
+data/raw/mango/train__106.jpg,mango,932,785,500,train,7
+data/raw/mango/train__107.jpg,mango,933,500,500,train,7
+data/raw/mango/train__112.jpg,mango,935,667,500,train,7
+data/raw/mango/train__114.jpg,mango,937,660,440,train,7
+data/raw/mango/train__116.png,mango,938,744,500,train,7
+data/raw/mango/train__117.jpg,mango,939,650,494,train,7
+data/raw/mango/train__118.jpg,mango,940,500,333,train,7
+data/raw/mango/train__12.jpg,mango,941,500,332,train,7
+data/raw/mango/train__125.jpg,mango,942,471,510,train,7
+data/raw/mango/train__13.jpg,mango,943,750,500,train,7
+data/raw/mango/train__142.jpeg,mango,946,400,326,train,7
+data/raw/mango/train__143.jpg,mango,947,800,320,train,7
+data/raw/mango/train__144.jpg,mango,948,500,349,train,7
+data/raw/mango/train__145.jpeg,mango,949,680,500,train,7
+data/raw/mango/train__146.jpg,mango,950,310,310,train,7
+data/raw/mango/train__15.jpeg,mango,953,500,500,train,7
+data/raw/mango/train__151.jpg,mango,955,700,400,train,7
+data/raw/mango/train__155.jpg,mango,958,650,428,train,7
+data/raw/mango/train__157.jpg,mango,959,500,500,train,7
+data/raw/mango/train__158.jpg,mango,960,484,500,train,7
+data/raw/mango/train__159.png,mango,961,972,647,train,7
+data/raw/mango/train__166.jpg,mango,967,640,480,train,7
+data/raw/mango/train__169.jpg,mango,969,640,432,train,7
+data/raw/mango/train__170.jpg,mango,971,250,250,train,7
+data/raw/mango/train__175.jpg,mango,973,745,500,train,7
+data/raw/mango/train__179.jpg,mango,974,500,375,train,7
+data/raw/mango/train__181.jpg,mango,975,650,426,train,7
+data/raw/mango/train__188.jpg,mango,977,750,500,train,7
+data/raw/mango/train__19.jpg,mango,978,500,500,train,7
+data/raw/mango/train__190.jpg,mango,979,700,400,train,7
+data/raw/mango/train__194.jpg,mango,982,550,341,train,7
+data/raw/mango/train__195.jpg,mango,983,537,500,train,7
+data/raw/mango/train__196.jpg,mango,984,350,260,train,7
+data/raw/mango/train__200.jpg,mango,987,750,500,train,7
+data/raw/mango/train__22.jpg,mango,988,1200,800,train,7
+data/raw/mango/train__27.jpg,mango,991,240,360,train,7
+data/raw/mango/train__29.jpg,mango,993,513,320,train,7
+data/raw/mango/train__32.jpg,mango,996,600,420,train,7
+data/raw/mango/train__35.jpg,mango,997,500,500,train,7
+data/raw/mango/train__37.jpg,mango,998,640,424,train,7
+data/raw/mango/train__4.jpeg,mango,1001,500,375,train,7
+data/raw/mango/train__42.jpg,mango,1003,500,500,train,7
+data/raw/mango/train__43.jpg,mango,1004,220,220,train,7
+data/raw/mango/train__44.jpg,mango,1005,500,500,train,7
+data/raw/mango/train__45.jpg,mango,1006,500,500,train,7
+data/raw/mango/train__48.jpg,mango,1008,500,500,train,7
+data/raw/mango/train__49.jpg,mango,1009,500,500,train,7
+data/raw/mango/train__5.jpg,mango,1010,640,427,train,7
+data/raw/mango/train__51.jpg,mango,1012,522,500,train,7
+data/raw/mango/train__56.jpg,mango,1014,500,500,train,7
+data/raw/mango/train__57.jpg,mango,1015,500,500,train,7
+data/raw/mango/train__59.jpg,mango,1016,300,300,train,7
+data/raw/mango/train__61.jpg,mango,1018,660,495,train,7
+data/raw/mango/val__1.jpg,mango,1019,500,667,train,7
+data/raw/mango/val__108.jpeg,mango,1021,500,500,train,7
+data/raw/mango/val__111.jpg,mango,1023,500,666,train,7
+data/raw/mango/val__152.jpg,mango,1024,500,342,train,7
+data/raw/mango/val__176.jpeg,mango,1027,500,500,train,7
+data/raw/mango/val__18.jpg,mango,1028,600,400,train,7
+data/raw/mango/val__189.jpg,mango,1030,650,397,train,7
+data/raw/mango/val__23.jpg,mango,1033,640,427,train,7
+data/raw/mango/val__24.jpg,mango,1034,500,750,train,7
+data/raw/mango/val__36.jpg,mango,1035,500,500,train,7
+data/raw/mango/val__40.jpg,mango,1036,500,500,train,7
+data/raw/mango/val__47.jpg,mango,1037,500,313,train,7
+data/raw/mango/val__58.jpg,mango,1038,500,889,train,7
+data/raw/mango/val__8.jpg,mango,1042,310,310,train,7
+data/raw/mango/val__90.jpg,mango,1043,633,450,train,7
+data/raw/mango/train__104.jpg,mango,930,750,500,val,7
+data/raw/mango/train__113.png,mango,936,600,360,val,7
+data/raw/mango/train__141.jpg,mango,945,500,500,val,7
+data/raw/mango/train__16.jpeg,mango,962,500,751,val,7
+data/raw/mango/train__161.jpg,mango,963,750,500,val,7
+data/raw/mango/train__163.jpg,mango,965,500,334,val,7
+data/raw/mango/train__17.jpg,mango,970,516,311,val,7
+data/raw/mango/train__197.jpg,mango,985,500,500,val,7
+data/raw/mango/train__25.jpg,mango,989,640,394,val,7
+data/raw/mango/train__31.jpg,mango,995,500,375,val,7
+data/raw/mango/train__39.jpg,mango,1000,500,500,val,7
+data/raw/mango/train__41.jpg,mango,1002,500,500,val,7
+data/raw/mango/train__46.jpg,mango,1007,500,666,val,7
+data/raw/mango/train__50.jpeg,mango,1011,500,890,val,7
+data/raw/mango/train__60.jpg,mango,1017,500,500,val,7
+data/raw/mango/val__101.jpg,mango,1020,500,680,val,7
+data/raw/mango/val__167.jpg,mango,1025,500,375,val,7
+data/raw/mango/val__173.jpeg,mango,1026,1084,500,val,7
+data/raw/mango/val__187.jpg,mango,1029,500,500,val,7
+data/raw/mango/val__198.jpg,mango,1031,500,334,val,7
+data/raw/mango/val__21.jpg,mango,1032,500,500,val,7
+data/raw/mango/val__66.jpg,mango,1040,755,500,val,7
+data/raw/mango/val__73.jpg,mango,1041,548,326,val,7
+data/raw/mango/val__95.jpg,mango,1044,577,500,val,7
+data/raw/navel orange/train__10.jpg,navel orange,1045,750,497,test,8
+data/raw/navel orange/train__103.jpg,navel orange,1048,500,500,test,8
+data/raw/navel orange/train__104.png,navel orange,1049,550,398,test,8
+data/raw/navel orange/train__107.jpg,navel orange,1051,500,500,test,8
+data/raw/navel orange/train__11.jpg,navel orange,1052,236,157,test,8
+data/raw/navel orange/train__120.jpeg,navel orange,1057,806,500,test,8
+data/raw/navel orange/train__126.jpg,navel orange,1061,500,500,test,8
+data/raw/navel orange/train__130.jpg,navel orange,1064,500,500,test,8
+data/raw/navel orange/train__139.jpg,navel orange,1072,500,335,test,8
+data/raw/navel orange/train__151.jpg,navel orange,1082,400,533,test,8
+data/raw/navel orange/train__154.jpg,navel orange,1085,500,500,test,8
+data/raw/navel orange/train__157.jpg,navel orange,1087,500,500,test,8
+data/raw/navel orange/train__17.jpg,navel orange,1097,400,400,test,8
+data/raw/navel orange/train__170.jpg,navel orange,1098,501,500,test,8
+data/raw/navel orange/train__172.jpg,navel orange,1100,500,500,test,8
+data/raw/navel orange/train__183.jpg,navel orange,1108,500,500,test,8
+data/raw/navel orange/train__186.jpg,navel orange,1109,500,500,test,8
+data/raw/navel orange/train__189.jpg,navel orange,1072,500,333,test,8
+data/raw/navel orange/train__192.jpg,navel orange,1072,500,334,test,8
+data/raw/navel orange/train__196.jpg,navel orange,1116,750,500,test,8
+data/raw/navel orange/train__20.jpg,navel orange,1120,500,333,test,8
+data/raw/navel orange/train__25.jpg,navel orange,1125,500,363,test,8
+data/raw/navel orange/val__16.jpg,navel orange,1155,667,500,test,8
+data/raw/navel orange/val__19.jpg,navel orange,1164,500,500,test,8
+data/raw/navel orange/val__36.jpeg,navel orange,1169,846,500,test,8
+data/raw/navel orange/val__54.jpg,navel orange,1172,500,665,test,8
+data/raw/navel orange/val__66.jpg,navel orange,1176,500,330,test,8
+data/raw/navel orange/train__102.jpg,navel orange,1047,500,319,train,8
+data/raw/navel orange/train__106.jpg,navel orange,1050,500,635,train,8
+data/raw/navel orange/train__110.jpeg,navel orange,1053,640,427,train,8
+data/raw/navel orange/train__113.jpg,navel orange,1054,668,500,train,8
+data/raw/navel orange/train__118.jpg,navel orange,1055,400,300,train,8
+data/raw/navel orange/train__125.jpg,navel orange,1060,500,750,train,8
+data/raw/navel orange/train__127.jpg,navel orange,1062,300,276,train,8
+data/raw/navel orange/train__128.jpg,navel orange,1063,500,500,train,8
+data/raw/navel orange/train__131.jpg,navel orange,1065,310,310,train,8
+data/raw/navel orange/train__132.jpg,navel orange,1066,500,319,train,8
+data/raw/navel orange/train__133.jpg,navel orange,1067,753,500,train,8
+data/raw/navel orange/train__134.png,navel orange,1068,500,527,train,8
+data/raw/navel orange/train__136.jpeg,navel orange,1069,500,368,train,8
+data/raw/navel orange/train__137.jpg,navel orange,1070,543,500,train,8
+data/raw/navel orange/train__138.jpg,navel orange,1071,725,500,train,8
+data/raw/navel orange/train__14.jpg,navel orange,1073,294,221,train,8
+data/raw/navel orange/train__140.jpeg,navel orange,1074,375,500,train,8
+data/raw/navel orange/train__141.jpg,navel orange,1075,500,500,train,8
+data/raw/navel orange/train__143.jpeg,navel orange,1076,500,889,train,8
+data/raw/navel orange/train__146.jpg,navel orange,1078,796,500,train,8
+data/raw/navel orange/train__149.jpg,navel orange,1079,550,356,train,8
+data/raw/navel orange/train__152.jpg,navel orange,1083,431,300,train,8
+data/raw/navel orange/train__153.jpeg,navel orange,1084,420,279,train,8
+data/raw/navel orange/train__156.jpg,navel orange,1086,604,500,train,8
+data/raw/navel orange/train__158.jpg,navel orange,1088,500,375,train,8
+data/raw/navel orange/train__159.jpg,navel orange,1089,500,501,train,8
+data/raw/navel orange/train__160.jpeg,navel orange,1090,500,667,train,8
+data/raw/navel orange/train__163.jpg,navel orange,1091,500,500,train,8
+data/raw/navel orange/train__164.jpg,navel orange,1092,500,611,train,8
+data/raw/navel orange/train__165.jpg,navel orange,1093,500,500,train,8
+data/raw/navel orange/train__166.jpg,navel orange,1094,500,500,train,8
+data/raw/navel orange/train__169.jpg,navel orange,1096,383,650,train,8
+data/raw/navel orange/train__171.jpg,navel orange,1099,650,435,train,8
+data/raw/navel orange/train__174.jpg,navel orange,1101,640,427,train,8
+data/raw/navel orange/train__175.jpg,navel orange,1102,600,399,train,8
+data/raw/navel orange/train__176.jpeg,navel orange,1103,333,500,train,8
+data/raw/navel orange/train__177.jpeg,navel orange,1104,250,500,train,8
+data/raw/navel orange/train__18.jpg,navel orange,1105,500,500,train,8
+data/raw/navel orange/train__180.jpg,navel orange,1106,500,500,train,8
+data/raw/navel orange/train__182.jpg,navel orange,1107,500,281,train,8
+data/raw/navel orange/train__187.jpg,navel orange,1110,500,375,train,8
+data/raw/navel orange/train__188.jpg,navel orange,1111,750,500,train,8
+data/raw/navel orange/train__190.jpg,navel orange,1112,500,500,train,8
+data/raw/navel orange/train__197.jpg,navel orange,1117,776,500,train,8
+data/raw/navel orange/train__198.jpg,navel orange,1118,260,260,train,8
+data/raw/navel orange/train__199.png,navel orange,1119,500,500,train,8
+data/raw/navel orange/train__23.jpg,navel orange,1123,375,500,train,8
+data/raw/navel orange/train__26.jpeg,navel orange,1126,1080,675,train,8
+data/raw/navel orange/train__30.jpeg,navel orange,1129,282,500,train,8
+data/raw/navel orange/train__31.jpg,navel orange,1130,600,483,train,8
+data/raw/navel orange/train__32.jpg,navel orange,1131,500,703,train,8
+data/raw/navel orange/train__33.jpg,navel orange,1132,752,500,train,8
+data/raw/navel orange/train__34.jpg,navel orange,1133,738,500,train,8
+data/raw/navel orange/train__35.jpg,navel orange,1134,500,500,train,8
+data/raw/navel orange/train__38.jpg,navel orange,1136,750,500,train,8
+data/raw/navel orange/train__39.png,navel orange,1137,500,749,train,8
+data/raw/navel orange/train__4.jpg,navel orange,1138,667,500,train,8
+data/raw/navel orange/train__40.jpeg,navel orange,1139,500,500,train,8
+data/raw/navel orange/train__41.jpg,navel orange,1140,750,500,train,8
+data/raw/navel orange/train__42.jpg,navel orange,1141,500,500,train,8
+data/raw/navel orange/train__43.jpg,navel orange,1142,500,486,train,8
+data/raw/navel orange/val__101.jpg,navel orange,1143,500,872,train,8
+data/raw/navel orange/val__109.jpg,navel orange,1145,553,413,train,8
+data/raw/navel orange/val__123.jpg,navel orange,1146,500,500,train,8
+data/raw/navel orange/val__124.jpg,navel orange,1147,441,353,train,8
+data/raw/navel orange/val__13.jpg,navel orange,1148,667,500,train,8
+data/raw/navel orange/val__135.jpg,navel orange,1149,300,300,train,8
+data/raw/navel orange/val__142.jpg,navel orange,1150,500,500,train,8
+data/raw/navel orange/val__148.jpg,navel orange,1153,500,500,train,8
+data/raw/navel orange/val__162.jpg,navel orange,1157,500,500,train,8
+data/raw/navel orange/val__173.jpg,navel orange,1159,499,334,train,8
+data/raw/navel orange/val__179.jpg,navel orange,1161,375,500,train,8
+data/raw/navel orange/val__181.jpg,navel orange,1073,666,500,train,8
+data/raw/navel orange/val__184.jpg,navel orange,1162,500,500,train,8
+data/raw/navel orange/val__185.jpg,navel orange,1163,500,495,train,8
+data/raw/navel orange/val__191.jpg,navel orange,1165,500,351,train,8
+data/raw/navel orange/val__3.jpg,navel orange,1168,667,500,train,8
+data/raw/navel orange/val__46.jpg,navel orange,1170,533,500,train,8
+data/raw/navel orange/val__51.jpg,navel orange,1171,750,500,train,8
+data/raw/navel orange/val__60.jpg,navel orange,1174,500,500,train,8
+data/raw/navel orange/val__62.jpg,navel orange,1175,500,500,train,8
+data/raw/navel orange/val__75.jpg,navel orange,1178,500,333,train,8
+data/raw/navel orange/train__100.jpg,navel orange,1046,500,500,val,8
+data/raw/navel orange/train__119.png,navel orange,1056,503,503,val,8
+data/raw/navel orange/train__121.jpg,navel orange,1058,500,707,val,8
+data/raw/navel orange/train__122.jpg,navel orange,1059,500,500,val,8
+data/raw/navel orange/train__144.jpg,navel orange,1077,500,500,val,8
+data/raw/navel orange/train__15.jpg,navel orange,1080,750,500,val,8
+data/raw/navel orange/train__150.jpg,navel orange,1081,750,500,val,8
+data/raw/navel orange/train__167.jpg,navel orange,1095,500,500,val,8
+data/raw/navel orange/train__193.jpg,navel orange,1113,369,242,val,8
+data/raw/navel orange/train__194.jpg,navel orange,1114,310,310,val,8
+data/raw/navel orange/train__195.jpg,navel orange,1115,480,360,val,8
+data/raw/navel orange/train__200.jpg,navel orange,1121,502,453,val,8
+data/raw/navel orange/train__22.jpg,navel orange,1122,500,709,val,8
+data/raw/navel orange/train__24.jpg,navel orange,1124,543,500,val,8
+data/raw/navel orange/train__27.jpg,navel orange,1127,375,500,val,8
+data/raw/navel orange/train__28.jpg,navel orange,1128,500,602,val,8
+data/raw/navel orange/train__37.jpg,navel orange,1135,500,500,val,8
+data/raw/navel orange/val__105.jpg,navel orange,1144,500,828,val,8
+data/raw/navel orange/val__145.jpg,navel orange,1151,690,444,val,8
+data/raw/navel orange/val__147.jpg,navel orange,1152,310,310,val,8
+data/raw/navel orange/val__155.jpg,navel orange,1154,500,500,val,8
+data/raw/navel orange/val__161.jpg,navel orange,1156,628,476,val,8
+data/raw/navel orange/val__168.jpeg,navel orange,1158,500,460,val,8
+data/raw/navel orange/val__178.jpg,navel orange,1160,500,516,val,8
+data/raw/navel orange/val__21.jpg,navel orange,1166,332,500,val,8
+data/raw/navel orange/val__29.jpeg,navel orange,1167,793,500,val,8
+data/raw/navel orange/val__59.jpeg,navel orange,1173,500,500,val,8
+data/raw/navel orange/val__67.jpg,navel orange,1177,500,500,val,8
+data/raw/pear/train__104.jpg,pear,1184,750,500,test,9
+data/raw/pear/train__111.jpg,pear,1191,750,500,test,9
+data/raw/pear/train__124.jpg,pear,1200,500,333,test,9
+data/raw/pear/train__136.jpg,pear,1209,590,391,test,9
+data/raw/pear/train__14.jpg,pear,1212,500,334,test,9
+data/raw/pear/train__144.jpg,pear,1217,500,333,test,9
+data/raw/pear/train__146.jpg,pear,1219,750,500,test,9
+data/raw/pear/train__152.jpg,pear,1224,500,500,test,9
+data/raw/pear/train__162.jpg,pear,1231,500,500,test,9
+data/raw/pear/train__165.jpg,pear,1234,600,420,test,9
+data/raw/pear/train__180.jpg,pear,1248,600,400,test,9
+data/raw/pear/train__185.jpg,pear,1252,750,500,test,9
+data/raw/pear/train__189.jpg,pear,1255,650,420,test,9
+data/raw/pear/train__196.jpg,pear,1261,650,474,test,9
+data/raw/pear/train__2.jpg,pear,1263,644,500,test,9
+data/raw/pear/train__20.jpeg,pear,1264,500,500,test,9
+data/raw/pear/train__21.jpg,pear,1266,500,333,test,9
+data/raw/pear/train__3.jpg,pear,1271,600,400,test,9
+data/raw/pear/train__33.jpg,pear,1274,750,500,test,9
+data/raw/pear/val__12.jpg,pear,1285,720,452,test,9
+data/raw/pear/val__132.jpg,pear,1287,500,333,test,9
+data/raw/pear/val__133.jpg,pear,1288,750,500,test,9
+data/raw/pear/val__186.jpg,pear,1294,500,411,test,9
+data/raw/pear/val__19.jpg,pear,1295,350,350,test,9
+data/raw/pear/val__197.jpg,pear,1297,1152,800,test,9
+data/raw/pear/val__199.jpg,pear,1294,608,500,test,9
+data/raw/pear/val__43.jpg,pear,1303,500,500,test,9
+data/raw/pear/val__54.jpeg,pear,1304,500,333,test,9
+data/raw/pear/train__100.jpg,pear,1180,500,333,train,9
+data/raw/pear/train__101.jpg,pear,1181,750,500,train,9
+data/raw/pear/train__102.jpg,pear,1182,500,282,train,9
+data/raw/pear/train__103.jpg,pear,1183,750,500,train,9
+data/raw/pear/train__105.jpg,pear,1185,750,500,train,9
+data/raw/pear/train__106.jpg,pear,1186,500,333,train,9
+data/raw/pear/train__107.jpg,pear,1187,750,500,train,9
+data/raw/pear/train__108.jpg,pear,1188,750,500,train,9
+data/raw/pear/train__109.jpg,pear,1189,750,500,train,9
+data/raw/pear/train__110.jpg,pear,1190,750,500,train,9
+data/raw/pear/train__113.jpg,pear,1192,750,500,train,9
+data/raw/pear/train__115.jpg,pear,1193,500,670,train,9
+data/raw/pear/train__117.jpg,pear,1194,750,500,train,9
+data/raw/pear/train__118.jpg,pear,1195,750,500,train,9
+data/raw/pear/train__120.jpg,pear,1196,750,500,train,9
+data/raw/pear/train__121.jpg,pear,1197,750,500,train,9
+data/raw/pear/train__122.jpg,pear,1198,750,500,train,9
+data/raw/pear/train__126.jpg,pear,1202,860,573,train,9
+data/raw/pear/train__128.jpg,pear,1203,500,333,train,9
+data/raw/pear/train__129.jpg,pear,1204,750,500,train,9
+data/raw/pear/train__13.jpg,pear,1205,500,500,train,9
+data/raw/pear/train__130.jpg,pear,1206,500,333,train,9
+data/raw/pear/train__134.jpg,pear,1208,750,500,train,9
+data/raw/pear/train__137.jpg,pear,1210,500,333,train,9
+data/raw/pear/train__139.jpg,pear,1211,750,500,train,9
+data/raw/pear/train__140.jpg,pear,1213,667,500,train,9
+data/raw/pear/train__141.jpg,pear,1214,750,500,train,9
+data/raw/pear/train__142.jpg,pear,1215,556,500,train,9
+data/raw/pear/train__143.jpg,pear,1216,750,500,train,9
+data/raw/pear/train__145.jpg,pear,1218,750,500,train,9
+data/raw/pear/train__147.jpg,pear,1220,750,500,train,9
+data/raw/pear/train__148.jpg,pear,1221,750,500,train,9
+data/raw/pear/train__149.jpg,pear,1222,500,568,train,9
+data/raw/pear/train__153.jpg,pear,1225,500,500,train,9
+data/raw/pear/train__154.jpg,pear,1226,353,500,train,9
+data/raw/pear/train__157.jpg,pear,1227,1280,720,train,9
+data/raw/pear/train__16.jpg,pear,1228,500,500,train,9
+data/raw/pear/train__160.jpg,pear,1229,580,500,train,9
+data/raw/pear/train__163.jpg,pear,1232,800,500,train,9
+data/raw/pear/train__166.jpg,pear,1235,328,212,train,9
+data/raw/pear/train__167.jpg,pear,1236,492,500,train,9
+data/raw/pear/train__168.jpg,pear,1237,482,500,train,9
+data/raw/pear/train__169.jpg,pear,1238,500,332,train,9
+data/raw/pear/train__17.jpg,pear,1239,740,500,train,9
+data/raw/pear/train__172.jpg,pear,1241,500,375,train,9
+data/raw/pear/train__173.jpg,pear,1242,500,500,train,9
+data/raw/pear/train__175.jpg,pear,1243,454,500,train,9
+data/raw/pear/train__176.jpg,pear,1244,500,369,train,9
+data/raw/pear/train__178.jpg,pear,1246,500,498,train,9
+data/raw/pear/train__18.jpg,pear,1247,500,332,train,9
+data/raw/pear/train__181.jpg,pear,1249,500,331,train,9
+data/raw/pear/train__184.png,pear,1251,686,448,train,9
+data/raw/pear/train__187.jpg,pear,1253,600,463,train,9
+data/raw/pear/train__193.jpg,pear,1258,522,500,train,9
+data/raw/pear/train__195.jpg,pear,1260,616,500,train,9
+data/raw/pear/train__25.jpg,pear,1268,900,500,train,9
+data/raw/pear/train__26.jpg,pear,1269,548,374,train,9
+data/raw/pear/train__29.jpg,pear,1270,667,500,train,9
+data/raw/pear/train__31.jpg,pear,1272,500,500,train,9
+data/raw/pear/train__36.jpg,pear,1276,500,500,train,9
+data/raw/pear/train__37.jpg,pear,1277,500,500,train,9
+data/raw/pear/val__1.jpg,pear,1279,500,500,train,9
+data/raw/pear/val__11.jpg,pear,1280,670,447,train,9
+data/raw/pear/val__112.jpg,pear,1281,750,500,train,9
+data/raw/pear/val__114.jpg,pear,1282,750,500,train,9
+data/raw/pear/val__116.jpg,pear,1283,750,500,train,9
+data/raw/pear/val__119.jpg,pear,1284,500,333,train,9
+data/raw/pear/val__127.jpg,pear,1286,500,333,train,9
+data/raw/pear/val__135.jpg,pear,1289,750,500,train,9
+data/raw/pear/val__170.jpg,pear,1292,500,500,train,9
+data/raw/pear/val__174.jpeg,pear,1293,905,500,train,9
+data/raw/pear/val__190.jpg,pear,1296,300,296,train,9
+data/raw/pear/val__22.jpg,pear,1298,644,500,train,9
+data/raw/pear/val__23.jpg,pear,1299,500,378,train,9
+data/raw/pear/val__27.jpg,pear,1300,686,500,train,9
+data/raw/pear/val__28.jpg,pear,1301,500,500,train,9
+data/raw/pear/val__34.jpg,pear,1302,500,500,train,9
+data/raw/pear/val__69.jpg,pear,1307,500,400,train,9
+data/raw/pear/val__76.jpg,pear,1309,749,500,train,9
+data/raw/pear/val__77.jpg,pear,1310,500,334,train,9
+data/raw/pear/val__85.jpg,pear,1312,400,400,train,9
+data/raw/pear/val__92.jpg,pear,1314,938,500,train,9
+data/raw/pear/train__10.jpg,pear,1179,350,350,val,9
+data/raw/pear/train__123.jpg,pear,1199,750,500,val,9
+data/raw/pear/train__125.jpg,pear,1201,500,333,val,9
+data/raw/pear/train__131.jpg,pear,1207,840,500,val,9
+data/raw/pear/train__151.jpg,pear,1223,750,500,val,9
+data/raw/pear/train__161.jpg,pear,1230,676,500,val,9
+data/raw/pear/train__164.jpg,pear,1233,500,500,val,9
+data/raw/pear/train__171.jpg,pear,1240,500,500,val,9
+data/raw/pear/train__177.jpg,pear,1245,500,667,val,9
+data/raw/pear/train__182.jpg,pear,1250,600,486,val,9
+data/raw/pear/train__188.jpg,pear,1254,350,350,val,9
+data/raw/pear/train__191.jpg,pear,1256,585,369,val,9
+data/raw/pear/train__192.jpg,pear,1257,500,390,val,9
+data/raw/pear/train__194.jpg,pear,1259,610,407,val,9
+data/raw/pear/train__198.jpg,pear,1262,500,500,val,9
+data/raw/pear/train__200.jpg,pear,1265,751,500,val,9
+data/raw/pear/train__24.jpg,pear,1267,499,345,val,9
+data/raw/pear/train__32.jpeg,pear,1273,666,500,val,9
+data/raw/pear/train__35.jpg,pear,1275,500,500,val,9
+data/raw/pear/train__38.jpg,pear,1278,500,500,val,9
+data/raw/pear/val__138.jpg,pear,1290,750,500,val,9
+data/raw/pear/val__150.jpg,pear,1291,359,499,val,9
+data/raw/pear/val__55.jpg,pear,1305,500,358,val,9
+data/raw/pear/val__68.jpg,pear,1306,500,333,val,9
+data/raw/pear/val__73.jpg,pear,1308,500,500,val,9
+data/raw/pear/val__82.jpg,pear,1311,500,333,val,9
+data/raw/pear/val__87.jpg,pear,1313,678,500,val,9
+data/raw/red grape/train__100.jpg,red grape,1316,500,500,test,10
+data/raw/red grape/train__101.jpg,red grape,1317,500,333,test,10
+data/raw/red grape/train__107.jpg,red grape,1322,500,500,test,10
+data/raw/red grape/train__114.jpg,red grape,1328,500,500,test,10
+data/raw/red grape/train__129.jpg,red grape,1342,500,500,test,10
+data/raw/red grape/train__131.jpg,red grape,1344,350,350,test,10
+data/raw/red grape/train__132.jpg,red grape,1345,375,500,test,10
+data/raw/red grape/train__133.jpg,red grape,1346,500,500,test,10
+data/raw/red grape/train__141.jpg,red grape,1355,750,500,test,10
+data/raw/red grape/train__146.jpg,red grape,1360,500,500,test,10
+data/raw/red grape/train__148.jpg,red grape,1362,240,240,test,10
+data/raw/red grape/train__160.jpg,red grape,1371,500,500,test,10
+data/raw/red grape/train__163.jpg,red grape,1374,500,333,test,10
+data/raw/red grape/train__164.jpg,red grape,1375,405,411,test,10
+data/raw/red grape/train__165.jpg,red grape,1376,666,500,test,10
+data/raw/red grape/train__167.jpg,red grape,1378,500,333,test,10
+data/raw/red grape/train__177.jpg,red grape,1388,500,500,test,10
+data/raw/red grape/train__18.jpg,red grape,1391,500,500,test,10
+data/raw/red grape/train__182.jpg,red grape,1394,500,333,test,10
+data/raw/red grape/train__193.jpg,red grape,1402,333,500,test,10
+data/raw/red grape/train__200.jpg,red grape,1409,750,474,test,10
+data/raw/red grape/train__21.jpg,red grape,1410,375,500,test,10
+data/raw/red grape/train__22.jpg,red grape,1411,350,350,test,10
+data/raw/red grape/val__102.jpg,red grape,1412,500,500,test,10
+data/raw/red grape/val__194.jpg,red grape,1423,500,500,test,10
+data/raw/red grape/val__57.jpeg,red grape,1432,375,500,test,10
+data/raw/red grape/val__76.jpg,red grape,1440,500,333,test,10
+data/raw/red grape/val__98.jpg,red grape,1448,500,500,test,10
+data/raw/red grape/train__103.jpeg,red grape,1318,375,500,train,10
+data/raw/red grape/train__104.jpg,red grape,1319,500,500,train,10
+data/raw/red grape/train__105.png,red grape,1320,741,500,train,10
+data/raw/red grape/train__108.jpg,red grape,1323,685,500,train,10
+data/raw/red grape/train__11.jpg,red grape,1325,500,375,train,10
+data/raw/red grape/train__111.jpg,red grape,1326,720,406,train,10
+data/raw/red grape/train__113.jpg,red grape,1327,500,500,train,10
+data/raw/red grape/train__116.jpeg,red grape,1329,500,667,train,10
+data/raw/red grape/train__117.jpg,red grape,1330,500,562,train,10
+data/raw/red grape/train__12.jpg,red grape,1332,500,500,train,10
+data/raw/red grape/train__120.jpg,red grape,1333,500,500,train,10
+data/raw/red grape/train__121.jpg,red grape,1334,500,333,train,10
+data/raw/red grape/train__122.jpg,red grape,1335,500,500,train,10
+data/raw/red grape/train__123.jpg,red grape,1336,375,500,train,10
+data/raw/red grape/train__124.jpg,red grape,1337,500,500,train,10
+data/raw/red grape/train__125.jpg,red grape,1338,500,500,train,10
+data/raw/red grape/train__126.jpg,red grape,1339,350,350,train,10
+data/raw/red grape/train__127.jpg,red grape,1340,500,500,train,10
+data/raw/red grape/train__128.png,red grape,1341,500,500,train,10
+data/raw/red grape/train__130.jpg,red grape,1343,500,500,train,10
+data/raw/red grape/train__134.jpg,red grape,1347,500,500,train,10
+data/raw/red grape/train__135.jpg,red grape,1348,500,333,train,10
+data/raw/red grape/train__137.jpg,red grape,1350,500,500,train,10
+data/raw/red grape/train__138.jpg,red grape,1351,500,500,train,10
+data/raw/red grape/train__139.jpg,red grape,1352,500,500,train,10
+data/raw/red grape/train__142.jpg,red grape,1356,500,333,train,10
+data/raw/red grape/train__143.jpg,red grape,1357,500,333,train,10
+data/raw/red grape/train__144.jpg,red grape,1358,500,500,train,10
+data/raw/red grape/train__145.jpg,red grape,1359,350,350,train,10
+data/raw/red grape/train__147.jpg,red grape,1361,500,500,train,10
+data/raw/red grape/train__149.jpg,red grape,1363,500,500,train,10
+data/raw/red grape/train__15.jpg,red grape,1364,500,500,train,10
+data/raw/red grape/train__150.jpg,red grape,1365,500,500,train,10
+data/raw/red grape/train__153.jpg,red grape,1366,500,514,train,10
+data/raw/red grape/train__154.jpg,red grape,1367,182,384,train,10
+data/raw/red grape/train__155.jpg,red grape,1368,310,310,train,10
+data/raw/red grape/train__158.jpg,red grape,1369,500,333,train,10
+data/raw/red grape/train__161.jpg,red grape,1372,392,287,train,10
+data/raw/red grape/train__162.jpg,red grape,1373,667,500,train,10
+data/raw/red grape/train__17.jpg,red grape,1380,500,455,train,10
+data/raw/red grape/train__171.jpg,red grape,1382,800,1067,train,10
+data/raw/red grape/train__173.jpg,red grape,1384,500,375,train,10
+data/raw/red grape/train__174.jpg,red grape,1385,430,269,train,10
+data/raw/red grape/train__175.jpg,red grape,1386,240,240,train,10
+data/raw/red grape/train__176.jpg,red grape,1387,500,500,train,10
+data/raw/red grape/train__178.jpg,red grape,1389,500,500,train,10
+data/raw/red grape/train__179.jpg,red grape,1390,500,772,train,10
+data/raw/red grape/train__180.jpg,red grape,1392,500,500,train,10
+data/raw/red grape/train__181.jpeg,red grape,1393,500,375,train,10
+data/raw/red grape/train__184.jpg,red grape,1396,500,500,train,10
+data/raw/red grape/train__186.jpg,red grape,1397,499,261,train,10
+data/raw/red grape/train__189.jpg,red grape,1398,374,500,train,10
+data/raw/red grape/train__19.jpg,red grape,1399,500,500,train,10
+data/raw/red grape/train__191.jpg,red grape,1400,500,877,train,10
+data/raw/red grape/train__195.jpg,red grape,1403,500,360,train,10
+data/raw/red grape/train__196.jpg,red grape,1404,500,782,train,10
+data/raw/red grape/train__197.jpg,red grape,1405,500,500,train,10
+data/raw/red grape/train__198.jpg,red grape,1406,500,500,train,10
+data/raw/red grape/train__20.jpg,red grape,1408,600,423,train,10
+data/raw/red grape/val__110.jpg,red grape,1413,350,350,train,10
+data/raw/red grape/val__112.jpg,red grape,1414,667,500,train,10
+data/raw/red grape/val__115.jpg,red grape,1415,667,500,train,10
+data/raw/red grape/val__13.jpeg,red grape,1416,500,434,train,10
+data/raw/red grape/val__152.jpg,red grape,1417,500,750,train,10
+data/raw/red grape/val__156.jpeg,red grape,1418,640,450,train,10
+data/raw/red grape/val__169.jpg,red grape,1361,500,500,train,10
+data/raw/red grape/val__185.jpg,red grape,1421,461,463,train,10
+data/raw/red grape/val__188.jpg,red grape,1422,500,500,train,10
+data/raw/red grape/val__2.jpg,red grape,1424,498,373,train,10
+data/raw/red grape/val__30.jpg,red grape,1425,750,497,train,10
+data/raw/red grape/val__39.jpeg,red grape,1427,600,415,train,10
+data/raw/red grape/val__46.jpg,red grape,1428,500,772,train,10
+data/raw/red grape/val__50.jpg,red grape,1429,500,500,train,10
+data/raw/red grape/val__53.png,red grape,1430,731,500,train,10
+data/raw/red grape/val__56.png,red grape,1431,500,655,train,10
+data/raw/red grape/val__58.jpg,red grape,1433,500,667,train,10
+data/raw/red grape/val__61.jpg,red grape,1435,500,500,train,10
+data/raw/red grape/val__71.jpg,red grape,1438,500,500,train,10
+data/raw/red grape/val__75.jpg,red grape,1439,500,889,train,10
+data/raw/red grape/val__85.jpg,red grape,1443,500,500,train,10
+data/raw/red grape/val__86.jpg,red grape,1444,603,500,train,10
+data/raw/red grape/val__89.jpg,red grape,1446,500,333,train,10
+data/raw/red grape/val__90.jpg,red grape,1447,500,500,train,10
+data/raw/red grape/train__10.jpg,red grape,1315,500,500,val,10
+data/raw/red grape/train__106.jpg,red grape,1321,500,333,val,10
+data/raw/red grape/train__109.jpg,red grape,1324,500,333,val,10
+data/raw/red grape/train__118.jpg,red grape,1331,500,333,val,10
+data/raw/red grape/train__136.jpg,red grape,1349,500,333,val,10
+data/raw/red grape/train__14.jpg,red grape,1353,500,499,val,10
+data/raw/red grape/train__140.jpg,red grape,1354,500,333,val,10
+data/raw/red grape/train__159.jpg,red grape,1370,500,500,val,10
+data/raw/red grape/train__166.jpg,red grape,1377,500,500,val,10
+data/raw/red grape/train__168.jpg,red grape,1379,640,480,val,10
+data/raw/red grape/train__170.jpg,red grape,1381,600,400,val,10
+data/raw/red grape/train__172.jpg,red grape,1383,500,500,val,10
+data/raw/red grape/train__183.jpg,red grape,1395,500,342,val,10
+data/raw/red grape/train__187.jpg,red grape,1379,500,376,val,10
+data/raw/red grape/train__190.jpg,red grape,1379,500,376,val,10
+data/raw/red grape/train__192.jpg,red grape,1401,500,500,val,10
+data/raw/red grape/train__199.jpg,red grape,1407,500,500,val,10
+data/raw/red grape/train__23.jpg,red grape,1377,500,500,val,10
+data/raw/red grape/val__157.jpg,red grape,1419,710,500,val,10
+data/raw/red grape/val__16.jpg,red grape,1420,800,450,val,10
+data/raw/red grape/val__35.jpg,red grape,1426,500,500,val,10
+data/raw/red grape/val__59.jpg,red grape,1434,500,500,val,10
+data/raw/red grape/val__68.jpg,red grape,1436,500,500,val,10
+data/raw/red grape/val__7.jpg,red grape,1437,667,500,val,10
+data/raw/red grape/val__8.jpg,red grape,1441,500,500,val,10
+data/raw/red grape/val__84.png,red grape,1442,741,500,val,10
+data/raw/red grape/val__88.jpeg,red grape,1445,500,667,val,10
+data/raw/strawberry/train__103.jpg,strawberry,1453,500,500,test,11
+data/raw/strawberry/train__106.jpg,strawberry,1456,500,451,test,11
+data/raw/strawberry/train__118.jpeg,strawberry,1466,500,1056,test,11
+data/raw/strawberry/train__121.png,strawberry,1468,500,500,test,11
+data/raw/strawberry/train__125.jpg,strawberry,1471,500,1083,test,11
+data/raw/strawberry/train__128.jpg,strawberry,1473,290,290,test,11
+data/raw/strawberry/train__13.jpg,strawberry,1475,610,469,test,11
+data/raw/strawberry/train__134.jpg,strawberry,1479,667,500,test,11
+data/raw/strawberry/train__143.jpg,strawberry,1486,1024,768,test,11
+data/raw/strawberry/train__149.jpg,strawberry,1492,514,500,test,11
+data/raw/strawberry/train__15.jpg,strawberry,1493,500,500,test,11
+data/raw/strawberry/train__159.jpg,strawberry,1499,507,500,test,11
+data/raw/strawberry/train__162.jpg,strawberry,1503,500,500,test,11
+data/raw/strawberry/train__164.jpg,strawberry,1505,740,495,test,11
+data/raw/strawberry/train__173.jpg,strawberry,1514,600,407,test,11
+data/raw/strawberry/train__18.jpg,strawberry,1521,734,500,test,11
+data/raw/strawberry/train__184.jpg,strawberry,1524,500,354,test,11
+data/raw/strawberry/train__185.jpg,strawberry,1525,1280,800,test,11
+data/raw/strawberry/train__21.jpg,strawberry,1540,610,473,test,11
+data/raw/strawberry/val__101.jpeg,strawberry,1548,500,620,test,11
+data/raw/strawberry/val__152.jpg,strawberry,1556,499,358,test,11
+data/raw/strawberry/val__31.jpg,strawberry,1568,500,375,test,11
+data/raw/strawberry/val__34.jpg,strawberry,1569,375,500,test,11
+data/raw/strawberry/val__40.jpg,strawberry,1571,350,350,test,11
+data/raw/strawberry/val__67.jpg,strawberry,1575,500,334,test,11
+data/raw/strawberry/val__69.jpg,strawberry,1576,499,333,test,11
+data/raw/strawberry/val__92.jpg,strawberry,1583,500,500,test,11
+data/raw/strawberry/train__10.jpg,strawberry,1450,890,500,train,11
+data/raw/strawberry/train__102.jpg,strawberry,1452,406,500,train,11
+data/raw/strawberry/train__104.jpg,strawberry,1454,500,500,train,11
+data/raw/strawberry/train__105.jpg,strawberry,1455,500,667,train,11
+data/raw/strawberry/train__109.jpg,strawberry,1459,500,375,train,11
+data/raw/strawberry/train__111.jpg,strawberry,1461,350,350,train,11
+data/raw/strawberry/train__112.jpeg,strawberry,1462,500,620,train,11
+data/raw/strawberry/train__114.jpg,strawberry,1463,500,375,train,11
+data/raw/strawberry/train__12.jpg,strawberry,1467,500,348,train,11
+data/raw/strawberry/train__122.jpg,strawberry,1469,500,500,train,11
+data/raw/strawberry/train__123.jpg,strawberry,1470,667,500,train,11
+data/raw/strawberry/train__133.jpg,strawberry,1478,500,375,train,11
+data/raw/strawberry/train__135.jpg,strawberry,1480,500,500,train,11
+data/raw/strawberry/train__136.jpg,strawberry,1481,800,500,train,11
+data/raw/strawberry/train__137.jpg,strawberry,1482,500,375,train,11
+data/raw/strawberry/train__139.jpeg,strawberry,1483,500,334,train,11
+data/raw/strawberry/train__141.jpg,strawberry,1485,821,500,train,11
+data/raw/strawberry/train__144.jpg,strawberry,1487,650,420,train,11
+data/raw/strawberry/train__146.jpg,strawberry,1489,500,500,train,11
+data/raw/strawberry/train__147.jpeg,strawberry,1490,440,823,train,11
+data/raw/strawberry/train__148.jpeg,strawberry,1491,500,333,train,11
+data/raw/strawberry/train__150.jpg,strawberry,1494,421,500,train,11
+data/raw/strawberry/train__153.jpeg,strawberry,1495,500,889,train,11
+data/raw/strawberry/train__154.jpg,strawberry,1496,500,500,train,11
+data/raw/strawberry/train__156.jpg,strawberry,1497,800,500,train,11
+data/raw/strawberry/train__158.jpg,strawberry,1498,658,274,train,11
+data/raw/strawberry/train__16.jpg,strawberry,1500,495,300,train,11
+data/raw/strawberry/train__161.jpg,strawberry,1502,500,429,train,11
+data/raw/strawberry/train__163.jpeg,strawberry,1504,500,889,train,11
+data/raw/strawberry/train__165.jpg,strawberry,1506,500,375,train,11
+data/raw/strawberry/train__168.jpeg,strawberry,1508,667,500,train,11
+data/raw/strawberry/train__169.jpg,strawberry,1509,500,624,train,11
+data/raw/strawberry/train__172.jpg,strawberry,1513,684,500,train,11
+data/raw/strawberry/train__175.jpg,strawberry,1516,500,500,train,11
+data/raw/strawberry/train__176.jpeg,strawberry,1517,1000,710,train,11
+data/raw/strawberry/train__177.jpg,strawberry,1518,500,500,train,11
+data/raw/strawberry/train__178.jpeg,strawberry,1519,514,500,train,11
+data/raw/strawberry/train__179.jpg,strawberry,1520,661,500,train,11
+data/raw/strawberry/train__181.png,strawberry,1522,500,500,train,11
+data/raw/strawberry/train__183.jpg,strawberry,1523,470,285,train,11
+data/raw/strawberry/train__186.jpg,strawberry,1526,750,500,train,11
+data/raw/strawberry/train__187.jpg,strawberry,1527,601,500,train,11
+data/raw/strawberry/train__189.jpeg,strawberry,1528,500,500,train,11
+data/raw/strawberry/train__190.jpg,strawberry,1530,500,500,train,11
+data/raw/strawberry/train__191.jpg,strawberry,1531,625,500,train,11
+data/raw/strawberry/train__193.jpg,strawberry,1532,500,505,train,11
+data/raw/strawberry/train__195.jpg,strawberry,1534,600,400,train,11
+data/raw/strawberry/train__197.jpeg,strawberry,1535,500,761,train,11
+data/raw/strawberry/train__198.jpg,strawberry,1536,500,500,train,11
+data/raw/strawberry/train__2.jpg,strawberry,1537,650,420,train,11
+data/raw/strawberry/train__20.jpg,strawberry,1538,500,500,train,11
+data/raw/strawberry/train__200.jpg,strawberry,1539,500,500,train,11
+data/raw/strawberry/train__23.jpg,strawberry,1541,800,500,train,11
+data/raw/strawberry/train__24.jpeg,strawberry,1542,879,494,train,11
+data/raw/strawberry/train__25.png,strawberry,1543,500,351,train,11
+data/raw/strawberry/train__26.jpg,strawberry,1544,667,500,train,11
+data/raw/strawberry/train__27.jpeg,strawberry,1545,500,889,train,11
+data/raw/strawberry/train__28.jpeg,strawberry,1546,750,500,train,11
+data/raw/strawberry/train__3.jpg,strawberry,1547,728,500,train,11
+data/raw/strawberry/val__110.jpg,strawberry,1549,667,500,train,11
+data/raw/strawberry/val__113.jpg,strawberry,1550,231,500,train,11
+data/raw/strawberry/val__116.jpg,strawberry,1551,667,500,train,11
+data/raw/strawberry/val__124.jpg,strawberry,1552,667,500,train,11
+data/raw/strawberry/val__127.jpg,strawberry,1553,464,500,train,11
+data/raw/strawberry/val__140.jpg,strawberry,1522,500,500,train,11
+data/raw/strawberry/val__151.jpg,strawberry,1555,400,500,train,11
+data/raw/strawberry/val__155.jpg,strawberry,1557,750,500,train,11
+data/raw/strawberry/val__157.jpg,strawberry,1558,500,328,train,11
+data/raw/strawberry/val__166.jpeg,strawberry,1559,640,423,train,11
+data/raw/strawberry/val__180.jpg,strawberry,1560,500,889,train,11
+data/raw/strawberry/val__182.jpg,strawberry,1561,500,669,train,11
+data/raw/strawberry/val__196.jpg,strawberry,1564,750,500,train,11
+data/raw/strawberry/val__199.jpg,strawberry,1565,500,500,train,11
+data/raw/strawberry/val__22.jpg,strawberry,1566,500,750,train,11
+data/raw/strawberry/val__35.jpg,strawberry,1570,500,322,train,11
+data/raw/strawberry/val__47.jpg,strawberry,1572,706,500,train,11
+data/raw/strawberry/val__56.jpeg,strawberry,1573,500,333,train,11
+data/raw/strawberry/val__66.jpg,strawberry,1574,500,656,train,11
+data/raw/strawberry/val__78.jpeg,strawberry,1578,750,500,train,11
+data/raw/strawberry/val__8.jpg,strawberry,1579,352,500,train,11
+data/raw/strawberry/val__82.jpg,strawberry,1580,500,750,train,11
+data/raw/strawberry/val__83.jpeg,strawberry,1581,640,441,train,11
+data/raw/strawberry/train__1.jpg,strawberry,1449,281,500,val,11
+data/raw/strawberry/train__100.jpg,strawberry,1451,500,500,val,11
+data/raw/strawberry/train__107.jpg,strawberry,1457,548,500,val,11
+data/raw/strawberry/train__108.jpeg,strawberry,1458,375,500,val,11
+data/raw/strawberry/train__11.jpg,strawberry,1460,500,356,val,11
+data/raw/strawberry/train__115.png,strawberry,1464,500,400,val,11
+data/raw/strawberry/train__117.jpg,strawberry,1465,282,500,val,11
+data/raw/strawberry/train__126.jpg,strawberry,1472,231,500,val,11
+data/raw/strawberry/train__129.jpg,strawberry,1474,500,850,val,11
+data/raw/strawberry/train__130.jpeg,strawberry,1476,720,500,val,11
+data/raw/strawberry/train__132.jpeg,strawberry,1477,440,572,val,11
+data/raw/strawberry/train__14.jpg,strawberry,1484,500,888,val,11
+data/raw/strawberry/train__145.jpg,strawberry,1488,500,500,val,11
+data/raw/strawberry/train__160.jpg,strawberry,1501,499,333,val,11
+data/raw/strawberry/train__167.jpeg,strawberry,1507,500,891,val,11
+data/raw/strawberry/train__17.jpg,strawberry,1510,500,303,val,11
+data/raw/strawberry/train__170.jpg,strawberry,1511,500,500,val,11
+data/raw/strawberry/train__171.jpg,strawberry,1512,500,576,val,11
+data/raw/strawberry/train__174.jpg,strawberry,1515,500,500,val,11
+data/raw/strawberry/train__19.jpg,strawberry,1529,500,332,val,11
+data/raw/strawberry/train__194.jpg,strawberry,1533,600,450,val,11
+data/raw/strawberry/val__138.jpeg,strawberry,1554,667,500,val,11
+data/raw/strawberry/val__188.jpg,strawberry,1562,747,500,val,11
+data/raw/strawberry/val__192.jpg,strawberry,1563,500,334,val,11
+data/raw/strawberry/val__29.jpg,strawberry,1567,500,667,val,11
+data/raw/strawberry/val__73.jpg,strawberry,1507,500,888,val,11
+data/raw/strawberry/val__76.jpg,strawberry,1577,500,500,val,11
+data/raw/strawberry/val__88.jpg,strawberry,1582,500,383,val,11
+data/raw/sugar mandarin/train__1.jpg,sugar mandarin,1584,500,500,test,12
+data/raw/sugar mandarin/train__109.jpg,sugar mandarin,1592,500,357,test,12
+data/raw/sugar mandarin/train__118.jpeg,sugar mandarin,1599,500,500,test,12
+data/raw/sugar mandarin/train__124.jpg,sugar mandarin,1605,286,371,test,12
+data/raw/sugar mandarin/train__13.jpg,sugar mandarin,1610,640,405,test,12
+data/raw/sugar mandarin/train__14.jpeg,sugar mandarin,1618,500,887,test,12
+data/raw/sugar mandarin/train__149.jpg,sugar mandarin,1620,500,500,test,12
+data/raw/sugar mandarin/train__154.jpeg,sugar mandarin,1626,500,667,test,12
+data/raw/sugar mandarin/train__157.jpg,sugar mandarin,1628,500,500,test,12
+data/raw/sugar mandarin/train__160.jpg,sugar mandarin,1632,350,350,test,12
+data/raw/sugar mandarin/train__167.jpg,sugar mandarin,1637,350,350,test,12
+data/raw/sugar mandarin/train__17.jpeg,sugar mandarin,1639,768,500,test,12
+data/raw/sugar mandarin/train__175.jpg,sugar mandarin,1637,500,500,test,12
+data/raw/sugar mandarin/train__188.jpg,sugar mandarin,1653,480,328,test,12
+data/raw/sugar mandarin/train__196.jpg,sugar mandarin,1660,500,500,test,12
+data/raw/sugar mandarin/train__2.jpg,sugar mandarin,1662,500,500,test,12
+data/raw/sugar mandarin/train__26.jpg,sugar mandarin,1667,750,500,test,12
+data/raw/sugar mandarin/train__39.jpg,sugar mandarin,1673,500,500,test,12
+data/raw/sugar mandarin/train__48.jpg,sugar mandarin,1628,500,500,test,12
+data/raw/sugar mandarin/val__101.jpg,sugar mandarin,1682,350,350,test,12
+data/raw/sugar mandarin/val__163.jpg,sugar mandarin,1692,500,666,test,12
+data/raw/sugar mandarin/val__164.jpg,sugar mandarin,1693,500,687,test,12
+data/raw/sugar mandarin/val__193.jpg,sugar mandarin,1697,500,500,test,12
+data/raw/sugar mandarin/val__44.jpg,sugar mandarin,1705,500,500,test,12
+data/raw/sugar mandarin/val__49.jpg,sugar mandarin,1706,751,500,test,12
+data/raw/sugar mandarin/val__5.jpg,sugar mandarin,1707,500,500,test,12
+data/raw/sugar mandarin/val__58.jpg,sugar mandarin,1709,500,500,test,12
+data/raw/sugar mandarin/train__10.jpg,sugar mandarin,1585,500,635,train,12
+data/raw/sugar mandarin/train__100.jpg,sugar mandarin,1586,550,390,train,12
+data/raw/sugar mandarin/train__102.jpg,sugar mandarin,1587,670,500,train,12
+data/raw/sugar mandarin/train__106.jpg,sugar mandarin,1589,497,500,train,12
+data/raw/sugar mandarin/train__107.jpeg,sugar mandarin,1590,646,500,train,12
+data/raw/sugar mandarin/train__108.jpg,sugar mandarin,1591,500,500,train,12
+data/raw/sugar mandarin/train__111.jpg,sugar mandarin,1594,500,500,train,12
+data/raw/sugar mandarin/train__114.jpg,sugar mandarin,1595,500,500,train,12
+data/raw/sugar mandarin/train__117.jpg,sugar mandarin,1598,500,333,train,12
+data/raw/sugar mandarin/train__12.jpg,sugar mandarin,1601,500,500,train,12
+data/raw/sugar mandarin/train__120.jpg,sugar mandarin,1602,500,500,train,12
+data/raw/sugar mandarin/train__125.jpg,sugar mandarin,1606,500,500,train,12
+data/raw/sugar mandarin/train__127.jpg,sugar mandarin,1608,350,350,train,12
+data/raw/sugar mandarin/train__129.jpg,sugar mandarin,1609,500,500,train,12
+data/raw/sugar mandarin/train__133.jpg,sugar mandarin,1612,500,500,train,12
+data/raw/sugar mandarin/train__134.jpg,sugar mandarin,1613,750,500,train,12
+data/raw/sugar mandarin/train__136.jpg,sugar mandarin,1615,500,500,train,12
+data/raw/sugar mandarin/train__139.jpg,sugar mandarin,1617,750,500,train,12
+data/raw/sugar mandarin/train__140.jpg,sugar mandarin,1619,500,500,train,12
+data/raw/sugar mandarin/train__15.jpg,sugar mandarin,1621,350,350,train,12
+data/raw/sugar mandarin/train__150.jpg,sugar mandarin,1622,667,500,train,12
+data/raw/sugar mandarin/train__151.jpg,sugar mandarin,1623,600,420,train,12
+data/raw/sugar mandarin/train__152.jpg,sugar mandarin,1624,667,500,train,12
+data/raw/sugar mandarin/train__153.jpg,sugar mandarin,1625,475,401,train,12
+data/raw/sugar mandarin/train__156.jpeg,sugar mandarin,1627,500,667,train,12
+data/raw/sugar mandarin/train__158.jpg,sugar mandarin,1629,500,500,train,12
+data/raw/sugar mandarin/train__159.jpg,sugar mandarin,1630,500,667,train,12
+data/raw/sugar mandarin/train__16.jpg,sugar mandarin,1631,375,500,train,12
+data/raw/sugar mandarin/train__161.jpg,sugar mandarin,1633,750,500,train,12
+data/raw/sugar mandarin/train__162.jpg,sugar mandarin,1634,500,333,train,12
+data/raw/sugar mandarin/train__165.jpg,sugar mandarin,1635,500,500,train,12
+data/raw/sugar mandarin/train__166.jpeg,sugar mandarin,1636,500,332,train,12
+data/raw/sugar mandarin/train__168.jpeg,sugar mandarin,1638,600,427,train,12
+data/raw/sugar mandarin/train__170.jpg,sugar mandarin,1640,500,667,train,12
+data/raw/sugar mandarin/train__171.jpg,sugar mandarin,1641,500,500,train,12
+data/raw/sugar mandarin/train__173.jpeg,sugar mandarin,1643,751,500,train,12
+data/raw/sugar mandarin/train__174.jpg,sugar mandarin,1644,500,500,train,12
+data/raw/sugar mandarin/train__176.jpg,sugar mandarin,1645,500,500,train,12
+data/raw/sugar mandarin/train__178.jpg,sugar mandarin,1646,500,500,train,12
+data/raw/sugar mandarin/train__181.jpg,sugar mandarin,1649,500,499,train,12
+data/raw/sugar mandarin/train__186.jpeg,sugar mandarin,1651,366,379,train,12
+data/raw/sugar mandarin/train__187.jpg,sugar mandarin,1652,800,800,train,12
+data/raw/sugar mandarin/train__189.jpg,sugar mandarin,1654,300,300,train,12
+data/raw/sugar mandarin/train__190.jpg,sugar mandarin,1656,500,500,train,12
+data/raw/sugar mandarin/train__191.jpg,sugar mandarin,1657,749,500,train,12
+data/raw/sugar mandarin/train__192.jpg,sugar mandarin,1658,500,360,train,12
+data/raw/sugar mandarin/train__195.jpg,sugar mandarin,1659,640,427,train,12
+data/raw/sugar mandarin/train__197.jpg,sugar mandarin,1661,500,500,train,12
+data/raw/sugar mandarin/train__20.jpg,sugar mandarin,1663,500,500,train,12
+data/raw/sugar mandarin/train__21.jpg,sugar mandarin,1664,500,333,train,12
+data/raw/sugar mandarin/train__22.jpg,sugar mandarin,1665,500,500,train,12
+data/raw/sugar mandarin/train__24.jpg,sugar mandarin,1666,629,500,train,12
+data/raw/sugar mandarin/train__3.jpg,sugar mandarin,1668,667,500,train,12
+data/raw/sugar mandarin/train__30.jpg,sugar mandarin,1669,600,473,train,12
+data/raw/sugar mandarin/train__34.jpg,sugar mandarin,1670,765,500,train,12
+data/raw/sugar mandarin/train__37.jpeg,sugar mandarin,1672,692,500,train,12
+data/raw/sugar mandarin/train__41.jpg,sugar mandarin,1676,568,388,train,12
+data/raw/sugar mandarin/train__42.jpg,sugar mandarin,1677,650,462,train,12
+data/raw/sugar mandarin/train__46.jpg,sugar mandarin,1679,500,374,train,12
+data/raw/sugar mandarin/train__47.jpg,sugar mandarin,1680,500,500,train,12
+data/raw/sugar mandarin/train__50.jpeg,sugar mandarin,1681,500,667,train,12
+data/raw/sugar mandarin/val__103.jpg,sugar mandarin,1683,1080,720,train,12
+data/raw/sugar mandarin/val__104.jpg,sugar mandarin,1684,500,333,train,12
+data/raw/sugar mandarin/val__110.jpg,sugar mandarin,1685,500,500,train,12
+data/raw/sugar mandarin/val__112.jpg,sugar mandarin,1686,500,500,train,12
+data/raw/sugar mandarin/val__113.jpg,sugar mandarin,1687,500,500,train,12
+data/raw/sugar mandarin/val__128.jpg,sugar mandarin,1688,500,500,train,12
+data/raw/sugar mandarin/val__132.jpg,sugar mandarin,1690,500,500,train,12
+data/raw/sugar mandarin/val__155.png,sugar mandarin,1691,500,500,train,12
+data/raw/sugar mandarin/val__183.jpg,sugar mandarin,1696,500,500,train,12
+data/raw/sugar mandarin/val__194.jpg,sugar mandarin,1698,300,237,train,12
+data/raw/sugar mandarin/val__28.jpg,sugar mandarin,1700,667,500,train,12
+data/raw/sugar mandarin/val__29.jpg,sugar mandarin,1701,350,350,train,12
+data/raw/sugar mandarin/val__38.png,sugar mandarin,1703,668,500,train,12
+data/raw/sugar mandarin/val__43.jpeg,sugar mandarin,1704,640,483,train,12
+data/raw/sugar mandarin/val__6.png,sugar mandarin,1710,500,500,train,12
+data/raw/sugar mandarin/val__62.jpg,sugar mandarin,1712,640,424,train,12
+data/raw/sugar mandarin/val__63.jpg,sugar mandarin,1713,500,500,train,12
+data/raw/sugar mandarin/val__77.jpeg,sugar mandarin,1714,667,500,train,12
+data/raw/sugar mandarin/val__78.jpg,sugar mandarin,1715,500,500,train,12
+data/raw/sugar mandarin/val__97.jpeg,sugar mandarin,1716,500,667,train,12
+data/raw/sugar mandarin/train__105.jpg,sugar mandarin,1588,500,667,val,12
+data/raw/sugar mandarin/train__11.jpg,sugar mandarin,1593,640,426,val,12
+data/raw/sugar mandarin/train__115.jpg,sugar mandarin,1596,500,500,val,12
+data/raw/sugar mandarin/train__116.jpg,sugar mandarin,1597,350,350,val,12
+data/raw/sugar mandarin/train__119.jpg,sugar mandarin,1600,804,500,val,12
+data/raw/sugar mandarin/train__121.jpg,sugar mandarin,1603,500,500,val,12
+data/raw/sugar mandarin/train__123.jpg,sugar mandarin,1604,750,500,val,12
+data/raw/sugar mandarin/train__126.jpg,sugar mandarin,1607,500,500,val,12
+data/raw/sugar mandarin/train__131.jpg,sugar mandarin,1611,750,500,val,12
+data/raw/sugar mandarin/train__135.jpg,sugar mandarin,1614,500,500,val,12
+data/raw/sugar mandarin/train__137.jpg,sugar mandarin,1616,500,500,val,12
+data/raw/sugar mandarin/train__172.png,sugar mandarin,1642,566,500,val,12
+data/raw/sugar mandarin/train__179.jpg,sugar mandarin,1647,500,500,val,12
+data/raw/sugar mandarin/train__18.jpg,sugar mandarin,1648,500,667,val,12
+data/raw/sugar mandarin/train__184.jpg,sugar mandarin,1650,294,195,val,12
+data/raw/sugar mandarin/train__19.jpg,sugar mandarin,1655,650,390,val,12
+data/raw/sugar mandarin/train__36.jpg,sugar mandarin,1671,500,500,val,12
+data/raw/sugar mandarin/train__4.jpg,sugar mandarin,1674,500,500,val,12
+data/raw/sugar mandarin/train__40.jpg,sugar mandarin,1675,500,749,val,12
+data/raw/sugar mandarin/train__45.jpeg,sugar mandarin,1678,500,889,val,12
+data/raw/sugar mandarin/val__130.jpg,sugar mandarin,1689,500,500,val,12
+data/raw/sugar mandarin/val__177.jpg,sugar mandarin,1694,500,500,val,12
+data/raw/sugar mandarin/val__180.jpg,sugar mandarin,1695,500,500,val,12
+data/raw/sugar mandarin/val__25.jpg,sugar mandarin,1699,350,350,val,12
+data/raw/sugar mandarin/val__35.jpg,sugar mandarin,1702,710,500,val,12
+data/raw/sugar mandarin/val__55.jpg,sugar mandarin,1708,500,318,val,12
+data/raw/sugar mandarin/val__60.jpg,sugar mandarin,1711,350,350,val,12
+data/raw/watermelon/train__11.jpg,watermelon,1727,500,280,test,13
+data/raw/watermelon/train__119.jpg,watermelon,1734,379,220,test,13
+data/raw/watermelon/train__120.jpg,watermelon,1736,650,444,test,13
+data/raw/watermelon/train__126.jpg,watermelon,1741,350,438,test,13
+data/raw/watermelon/train__128.jpg,watermelon,1742,500,500,test,13
+data/raw/watermelon/train__141.jpg,watermelon,1753,450,352,test,13
+data/raw/watermelon/train__159.jpeg,watermelon,1765,806,500,test,13
+data/raw/watermelon/train__160.jpg,watermelon,1767,506,315,test,13
+data/raw/watermelon/train__169.jpg,watermelon,1774,682,500,test,13
+data/raw/watermelon/train__17.jpg,watermelon,1775,500,493,test,13
+data/raw/watermelon/train__172.jpeg,watermelon,1776,503,500,test,13
+data/raw/watermelon/train__18.jpg,watermelon,1784,918,500,test,13
+data/raw/watermelon/train__19.jpg,watermelon,1789,500,390,test,13
+data/raw/watermelon/train__190.jpeg,watermelon,1790,504,500,test,13
+data/raw/watermelon/train__197.jpg,watermelon,1796,500,363,test,13
+data/raw/watermelon/train__199.png,watermelon,1797,591,477,test,13
+data/raw/watermelon/train__23.jpg,watermelon,1799,256,256,test,13
+data/raw/watermelon/train__25.jpeg,watermelon,1801,500,889,test,13
+data/raw/watermelon/train__26.jpg,watermelon,1802,200,200,test,13
+data/raw/watermelon/train__27.jpg,watermelon,1803,863,500,test,13
+data/raw/watermelon/train__37.jpg,watermelon,1809,580,459,test,13
+data/raw/watermelon/val__127.jpg,watermelon,1816,500,361,test,13
+data/raw/watermelon/val__139.jpg,watermelon,1819,500,312,test,13
+data/raw/watermelon/val__28.jpeg,watermelon,1834,750,500,test,13
+data/raw/watermelon/val__39.jpg,watermelon,1838,600,450,test,13
+data/raw/watermelon/val__41.jpg,watermelon,1839,500,334,test,13
+data/raw/watermelon/val__9.jpg,watermelon,1847,700,468,test,13
+data/raw/watermelon/train__10.jpeg,watermelon,1718,750,500,train,13
+data/raw/watermelon/train__100.jpg,watermelon,1719,500,500,train,13
+data/raw/watermelon/train__102.jpg,watermelon,1721,691,500,train,13
+data/raw/watermelon/train__103.jpg,watermelon,1722,500,501,train,13
+data/raw/watermelon/train__105.jpeg,watermelon,1723,491,500,train,13
+data/raw/watermelon/train__106.jpeg,watermelon,1724,900,500,train,13
+data/raw/watermelon/train__107.jpg,watermelon,1725,753,500,train,13
+data/raw/watermelon/train__110.png,watermelon,1728,500,500,train,13
+data/raw/watermelon/train__114.jpg,watermelon,1730,500,500,train,13
+data/raw/watermelon/train__115.png,watermelon,1731,500,500,train,13
+data/raw/watermelon/train__117.jpg,watermelon,1732,750,500,train,13
+data/raw/watermelon/train__12.jpg,watermelon,1735,471,500,train,13
+data/raw/watermelon/train__123.jpg,watermelon,1738,600,395,train,13
+data/raw/watermelon/train__125.jpg,watermelon,1740,561,500,train,13
+data/raw/watermelon/train__129.jpeg,watermelon,1743,419,256,train,13
+data/raw/watermelon/train__13.jpg,watermelon,1744,500,281,train,13
+data/raw/watermelon/train__130.jpeg,watermelon,1745,667,500,train,13
+data/raw/watermelon/train__131.jpg,watermelon,1746,500,750,train,13
+data/raw/watermelon/train__133.jpg,watermelon,1747,752,500,train,13
+data/raw/watermelon/train__135.jpg,watermelon,1748,640,426,train,13
+data/raw/watermelon/train__136.jpg,watermelon,1749,500,333,train,13
+data/raw/watermelon/train__137.jpg,watermelon,1750,499,369,train,13
+data/raw/watermelon/train__138.jpg,watermelon,1751,500,281,train,13
+data/raw/watermelon/train__140.jpeg,watermelon,1752,863,500,train,13
+data/raw/watermelon/train__144.jpg,watermelon,1755,550,350,train,13
+data/raw/watermelon/train__147.jpg,watermelon,1756,683,500,train,13
+data/raw/watermelon/train__149.jpg,watermelon,1757,800,500,train,13
+data/raw/watermelon/train__152.jpg,watermelon,1759,640,427,train,13
+data/raw/watermelon/train__155.jpg,watermelon,1762,779,500,train,13
+data/raw/watermelon/train__157.jpeg,watermelon,1763,281,500,train,13
+data/raw/watermelon/train__158.jpg,watermelon,1764,752,500,train,13
+data/raw/watermelon/train__16.jpg,watermelon,1766,750,500,train,13
+data/raw/watermelon/train__161.jpg,watermelon,1768,500,500,train,13
+data/raw/watermelon/train__162.jpg,watermelon,1769,667,500,train,13
+data/raw/watermelon/train__165.jpg,watermelon,1771,508,500,train,13
+data/raw/watermelon/train__167.jpg,watermelon,1773,750,500,train,13
+data/raw/watermelon/train__173.jpg,watermelon,1777,499,303,train,13
+data/raw/watermelon/train__175.jpg,watermelon,1779,490,314,train,13
+data/raw/watermelon/train__177.jpeg,watermelon,1781,522,500,train,13
+data/raw/watermelon/train__178.jpeg,watermelon,1782,500,889,train,13
+data/raw/watermelon/train__181.jpeg,watermelon,1785,500,889,train,13
+data/raw/watermelon/train__183.jpg,watermelon,1751,500,281,train,13
+data/raw/watermelon/train__184.jpg,watermelon,1786,626,500,train,13
+data/raw/watermelon/train__186.jpg,watermelon,1787,500,375,train,13
+data/raw/watermelon/train__192.jpg,watermelon,1791,400,339,train,13
+data/raw/watermelon/train__193.jpeg,watermelon,1792,500,935,train,13
+data/raw/watermelon/train__194.jpg,watermelon,1793,500,375,train,13
+data/raw/watermelon/train__195.jpg,watermelon,1794,500,375,train,13
+data/raw/watermelon/train__21.jpg,watermelon,1798,667,500,train,13
+data/raw/watermelon/train__29.jpg,watermelon,1804,500,749,train,13
+data/raw/watermelon/train__30.jpg,watermelon,1806,610,474,train,13
+data/raw/watermelon/train__4.jpg,watermelon,1811,653,452,train,13
+data/raw/watermelon/val__104.jpeg,watermelon,1812,355,500,train,13
+data/raw/watermelon/val__108.jpg,watermelon,1813,500,602,train,13
+data/raw/watermelon/val__112.jpg,watermelon,1814,499,353,train,13
+data/raw/watermelon/val__122.jpg,watermelon,1815,616,500,train,13
+data/raw/watermelon/val__132.jpeg,watermelon,1817,500,313,train,13
+data/raw/watermelon/val__134.jpg,watermelon,1818,450,300,train,13
+data/raw/watermelon/val__14.jpg,watermelon,1820,410,245,train,13
+data/raw/watermelon/val__142.jpeg,watermelon,1821,363,258,train,13
+data/raw/watermelon/val__150.jpg,watermelon,1823,800,1422,train,13
+data/raw/watermelon/val__168.jpg,watermelon,1824,500,500,train,13
+data/raw/watermelon/val__170.jpeg,watermelon,1825,500,666,train,13
+data/raw/watermelon/val__171.jpg,watermelon,1826,281,499,train,13
+data/raw/watermelon/val__180.jpg,watermelon,1827,640,479,train,13
+data/raw/watermelon/val__182.jpg,watermelon,1828,720,500,train,13
+data/raw/watermelon/val__185.jpeg,watermelon,1829,500,500,train,13
+data/raw/watermelon/val__187.jpg,watermelon,1830,375,500,train,13
+data/raw/watermelon/val__189.jpg,watermelon,1831,499,317,train,13
+data/raw/watermelon/val__198.jpg,watermelon,1832,500,500,train,13
+data/raw/watermelon/val__20.jpeg,watermelon,1785,500,889,train,13
+data/raw/watermelon/val__22.jpeg,watermelon,1833,440,660,train,13
+data/raw/watermelon/val__34.jpg,watermelon,1835,649,500,train,13
+data/raw/watermelon/val__35.jpg,watermelon,1836,482,630,train,13
+data/raw/watermelon/val__36.jpg,watermelon,1837,500,313,train,13
+data/raw/watermelon/val__46.jpeg,watermelon,1840,400,400,train,13
+data/raw/watermelon/val__57.jpg,watermelon,1841,533,300,train,13
+data/raw/watermelon/val__60.jpg,watermelon,1843,500,339,train,13
+data/raw/watermelon/val__69.jpg,watermelon,1844,720,480,train,13
+data/raw/watermelon/val__72.jpg,watermelon,1845,539,500,train,13
+data/raw/watermelon/val__87.jpg,watermelon,1846,667,500,train,13
+data/raw/watermelon/train__1.jpg,watermelon,1717,508,345,val,13
+data/raw/watermelon/train__101.png,watermelon,1720,500,500,val,13
+data/raw/watermelon/train__109.jpg,watermelon,1726,500,750,val,13
+data/raw/watermelon/train__111.png,watermelon,1729,500,500,val,13
+data/raw/watermelon/train__118.jpg,watermelon,1733,610,406,val,13
+data/raw/watermelon/train__121.jpg,watermelon,1737,958,800,val,13
+data/raw/watermelon/train__124.jpg,watermelon,1739,600,400,val,13
+data/raw/watermelon/train__143.jpg,watermelon,1754,400,269,val,13
+data/raw/watermelon/train__15.jpeg,watermelon,1758,600,400,val,13
+data/raw/watermelon/train__153.jpeg,watermelon,1760,500,586,val,13
+data/raw/watermelon/train__154.jpg,watermelon,1761,303,402,val,13
+data/raw/watermelon/train__163.jpg,watermelon,1770,500,737,val,13
+data/raw/watermelon/train__166.jpeg,watermelon,1772,387,500,val,13
+data/raw/watermelon/train__174.jpeg,watermelon,1778,500,313,val,13
+data/raw/watermelon/train__176.jpg,watermelon,1780,667,500,val,13
+data/raw/watermelon/train__179.jpg,watermelon,1783,779,500,val,13
+data/raw/watermelon/train__188.jpeg,watermelon,1788,751,500,val,13
+data/raw/watermelon/train__191.jpeg,watermelon,1739,485,363,val,13
+data/raw/watermelon/train__196.jpeg,watermelon,1795,224,329,val,13
+data/raw/watermelon/train__2.jpg,watermelon,1778,480,300,val,13
+data/raw/watermelon/train__24.jpeg,watermelon,1800,500,888,val,13
+data/raw/watermelon/train__3.jpeg,watermelon,1805,750,500,val,13
+data/raw/watermelon/train__32.jpg,watermelon,1807,800,500,val,13
+data/raw/watermelon/train__33.jpg,watermelon,1808,749,500,val,13
+data/raw/watermelon/train__38.jpg,watermelon,1810,468,311,val,13
+data/raw/watermelon/val__148.jpeg,watermelon,1822,500,750,val,13
+data/raw/watermelon/val__58.jpg,watermelon,1842,500,333,val,13
+data/raw/white grape/train__104.jpg,white grape,1850,220,220,test,14
+data/raw/white grape/train__110.jpg,white grape,1851,250,250,test,14
+data/raw/white grape/train__114.jpg,white grape,1854,500,500,test,14
+data/raw/white grape/train__119.jpg,white grape,1856,500,500,test,14
+data/raw/white grape/train__141.jpg,white grape,1870,501,500,test,14
+data/raw/white grape/train__143.jpg,white grape,1871,500,500,test,14
+data/raw/white grape/train__147.jpg,white grape,1873,270,270,test,14
+data/raw/white grape/train__150.jpg,white grape,1875,250,250,test,14
+data/raw/white grape/train__155.jpg,white grape,1873,500,500,test,14
+data/raw/white grape/train__169.jpg,white grape,1887,220,220,test,14
+data/raw/white grape/train__177.jpg,white grape,1892,220,220,test,14
+data/raw/white grape/train__179.jpg,white grape,1893,160,160,test,14
+data/raw/white grape/train__182.jpg,white grape,1896,500,692,test,14
+data/raw/white grape/train__188.jpg,white grape,1898,500,682,test,14
+data/raw/white grape/train__19.jpg,white grape,1899,310,310,test,14
+data/raw/white grape/train__2.jpg,white grape,1903,500,500,test,14
+data/raw/white grape/train__29.jpg,white grape,1910,500,500,test,14
+data/raw/white grape/train__33.jpg,white grape,1913,500,500,test,14
+data/raw/white grape/train__40.jpg,white grape,1921,500,500,test,14
+data/raw/white grape/train__41.jpg,white grape,1922,300,300,test,14
+data/raw/white grape/train__43.jpg,white grape,1924,500,500,test,14
+data/raw/white grape/train__55.jpg,white grape,1934,500,500,test,14
+data/raw/white grape/train__57.jpg,white grape,1936,661,500,test,14
+data/raw/white grape/train__61.jpg,white grape,1940,500,500,test,14
+data/raw/white grape/val__159.jpg,white grape,1955,500,500,test,14
+data/raw/white grape/val__79.jpg,white grape,1873,500,500,test,14
+data/raw/white grape/train__10.jpg,white grape,1848,500,518,train,14
+data/raw/white grape/train__103.jpg,white grape,1849,220,220,train,14
+data/raw/white grape/train__113.jpg,white grape,1853,500,500,train,14
+data/raw/white grape/train__121.jpg,white grape,1858,500,500,train,14
+data/raw/white grape/train__126.jpg,white grape,1860,220,220,train,14
+data/raw/white grape/train__127.jpg,white grape,1861,350,350,train,14
+data/raw/white grape/train__128.jpg,white grape,1862,500,500,train,14
+data/raw/white grape/train__129.jpg,white grape,1863,500,500,train,14
+data/raw/white grape/train__132.jpg,white grape,1864,250,250,train,14
+data/raw/white grape/train__134.jpg,white grape,1865,500,500,train,14
+data/raw/white grape/train__137.jpg,white grape,1866,500,500,train,14
+data/raw/white grape/train__14.jpg,white grape,1868,220,220,train,14
+data/raw/white grape/train__140.jpg,white grape,1869,500,500,train,14
+data/raw/white grape/train__149.png,white grape,1874,500,500,train,14
+data/raw/white grape/train__151.jpg,white grape,1876,500,667,train,14
+data/raw/white grape/train__153.jpg,white grape,1878,250,250,train,14
+data/raw/white grape/train__154.jpg,white grape,1879,160,160,train,14
+data/raw/white grape/train__157.jpg,white grape,1880,500,500,train,14
+data/raw/white grape/train__158.jpg,white grape,1881,640,478,train,14
+data/raw/white grape/train__160.jpg,white grape,1882,500,500,train,14
+data/raw/white grape/train__163.jpg,white grape,1884,500,500,train,14
+data/raw/white grape/train__166.jpg,white grape,1885,220,220,train,14
+data/raw/white grape/train__168.jpg,white grape,1886,500,500,train,14
+data/raw/white grape/train__172.jpg,white grape,1889,500,667,train,14
+data/raw/white grape/train__174.jpg,white grape,1890,160,160,train,14
+data/raw/white grape/train__176.jpg,white grape,1891,220,220,train,14
+data/raw/white grape/train__18.jpeg,white grape,1894,500,524,train,14
+data/raw/white grape/train__181.jpg,white grape,1895,225,300,train,14
+data/raw/white grape/train__183.jpg,white grape,1897,249,249,train,14
+data/raw/white grape/train__195.jpg,white grape,1900,220,220,train,14
+data/raw/white grape/train__198.jpg,white grape,1901,500,500,train,14
+data/raw/white grape/train__199.jpg,white grape,1902,500,500,train,14
+data/raw/white grape/train__21.jpg,white grape,1904,500,650,train,14
+data/raw/white grape/train__23.jpg,white grape,1906,500,500,train,14
+data/raw/white grape/train__25.jpg,white grape,1907,500,500,train,14
+data/raw/white grape/train__27.jpg,white grape,1908,300,200,train,14
+data/raw/white grape/train__30.jpg,white grape,1911,500,500,train,14
+data/raw/white grape/train__31.jpg,white grape,1912,500,500,train,14
+data/raw/white grape/train__34.jpg,white grape,1914,500,500,train,14
+data/raw/white grape/train__35.jpg,white grape,1915,500,500,train,14
+data/raw/white grape/train__39.jpg,white grape,1919,500,500,train,14
+data/raw/white grape/train__46.jpg,white grape,1926,500,500,train,14
+data/raw/white grape/train__47.jpg,white grape,1927,350,350,train,14
+data/raw/white grape/train__48.jpg,white grape,1928,500,500,train,14
+data/raw/white grape/train__49.jpg,white grape,1929,500,500,train,14
+data/raw/white grape/train__5.jpg,white grape,1930,350,350,train,14
+data/raw/white grape/train__50.jpg,white grape,1931,500,1031,train,14
+data/raw/white grape/train__51.jpg,white grape,1932,220,220,train,14
+data/raw/white grape/train__56.jpg,white grape,1935,500,500,train,14
+data/raw/white grape/train__58.jpg,white grape,1937,500,500,train,14
+data/raw/white grape/train__6.jpg,white grape,1938,350,350,train,14
+data/raw/white grape/train__60.jpg,white grape,1939,500,500,train,14
+data/raw/white grape/train__63.jpg,white grape,1941,500,500,train,14
+data/raw/white grape/train__66.jpg,white grape,1943,500,500,train,14
+data/raw/white grape/val__102.jpg,white grape,1945,500,500,train,14
+data/raw/white grape/val__117.jpeg,white grape,1947,500,621,train,14
+data/raw/white grape/val__122.jpg,white grape,1948,500,500,train,14
+data/raw/white grape/val__124.jpg,white grape,1949,160,160,train,14
+data/raw/white grape/val__125.jpg,white grape,1950,500,753,train,14
+data/raw/white grape/val__135.jpg,white grape,1951,500,500,train,14
+data/raw/white grape/val__145.jpg,white grape,1952,270,270,train,14
+data/raw/white grape/val__146.jpg,white grape,1953,160,160,train,14
+data/raw/white grape/val__164.jpg,white grape,1880,500,500,train,14
+data/raw/white grape/val__165.jpg,white grape,1956,220,220,train,14
+data/raw/white grape/val__167.jpg,white grape,1880,500,500,train,14
+data/raw/white grape/val__185.jpg,white grape,1957,600,420,train,14
+data/raw/white grape/val__186.jpg,white grape,1958,500,500,train,14
+data/raw/white grape/val__187.jpg,white grape,1959,500,500,train,14
+data/raw/white grape/val__193.jpg,white grape,1960,500,500,train,14
+data/raw/white grape/val__3.jpg,white grape,1962,713,500,train,14
+data/raw/white grape/val__32.jpg,white grape,1963,500,667,train,14
+data/raw/white grape/val__52.jpg,white grape,1964,220,220,train,14
+data/raw/white grape/val__54.jpg,white grape,1965,500,500,train,14
+data/raw/white grape/val__62.jpg,white grape,1966,500,500,train,14
+data/raw/white grape/val__65.jpg,white grape,1967,160,160,train,14
+data/raw/white grape/val__8.jpg,white grape,1968,500,500,train,14
+data/raw/white grape/val__88.jpg,white grape,1885,300,300,train,14
+data/raw/white grape/train__111.jpg,white grape,1852,220,220,val,14
+data/raw/white grape/train__115.jpg,white grape,1855,500,500,val,14
+data/raw/white grape/train__12.jpg,white grape,1857,500,745,val,14
+data/raw/white grape/train__123.jpg,white grape,1859,500,500,val,14
+data/raw/white grape/train__138.jpg,white grape,1867,270,270,val,14
+data/raw/white grape/train__144.jpg,white grape,1872,500,500,val,14
+data/raw/white grape/train__152.jpeg,white grape,1877,500,500,val,14
+data/raw/white grape/train__162.jpg,white grape,1883,500,500,val,14
+data/raw/white grape/train__17.jpg,white grape,1877,220,220,val,14
+data/raw/white grape/train__170.jpg,white grape,1888,220,220,val,14
+data/raw/white grape/train__171.jpg,white grape,1867,220,220,val,14
+data/raw/white grape/train__22.jpg,white grape,1905,500,639,val,14
+data/raw/white grape/train__28.jpg,white grape,1909,800,400,val,14
+data/raw/white grape/train__36.jpg,white grape,1916,500,500,val,14
+data/raw/white grape/train__37.jpg,white grape,1917,500,500,val,14
+data/raw/white grape/train__38.jpg,white grape,1918,300,300,val,14
+data/raw/white grape/train__4.jpg,white grape,1920,300,300,val,14
+data/raw/white grape/train__42.jpg,white grape,1923,220,220,val,14
+data/raw/white grape/train__44.jpg,white grape,1925,498,500,val,14
+data/raw/white grape/train__53.jpg,white grape,1933,220,220,val,14
+data/raw/white grape/train__64.jpg,white grape,1942,500,500,val,14
+data/raw/white grape/val__101.jpg,white grape,1944,250,250,val,14
+data/raw/white grape/val__105.jpg,white grape,1946,270,270,val,14
+data/raw/white grape/val__15.jpg,white grape,1954,500,500,val,14
+data/raw/white grape/val__191.jpg,white grape,1920,300,300,val,14
+data/raw/white grape/val__200.jpg,white grape,1961,500,500,val,14

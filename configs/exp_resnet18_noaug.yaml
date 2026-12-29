@@ -1,0 +1,9 @@
+extends: exp_resnet18_pretrained.yaml
+experiment_name: resnet18_noaug
+
+# 关闭全部训练集增强，用于对比数据增强的作用
+data:
+  augmentation:
+    rotation_degrees: 0
+    hflip_prob: 0.0
+    color_jitter: [0.0, 0.0, 0.0, 0.0]

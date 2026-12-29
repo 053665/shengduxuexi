@@ -1,0 +1,191 @@
+{
+  "experiment": "resnet18_pretrained",
+  "model": "resnet18",
+  "pretrained": true,
+  "best_epoch": 11,
+  "best_val_acc": 0.888614,
+  "epochs_run": 12,
+  "epochs_configured": 12,
+  "train_time_sec": 406.69,
+  "avg_epoch_sec": 33.891,
+  "history": [
+    {
+      "epoch": 1,
+      "lr": 0.0001,
+      "train_loss": 1.787642,
+      "train_acc": 0.462115,
+      "val_loss": 0.902722,
+      "val_acc": 0.75,
+      "epoch_time": 125.963
+    },
+    {
+      "epoch": 2,
+      "lr": 0.0001,
+      "train_loss": 0.796819,
+      "train_acc": 0.781848,
+      "val_loss": 0.602596,
+      "val_acc": 0.841584,
+      "epoch_time": 24.885
+    },
+    {
+      "epoch": 3,
+      "lr": 0.0001,
+      "train_loss": 0.489777,
+      "train_acc": 0.870108,
+      "val_loss": 0.485678,
+      "val_acc": 0.866337,
+      "epoch_time": 25.313
+    },
+    {
+      "epoch": 4,
+      "lr": 0.0001,
+      "train_loss": 0.365439,
+      "train_acc": 0.909242,
+      "val_loss": 0.478501,
+      "val_acc": 0.84901,
+      "epoch_time": 25.003
+    },
+    {
+      "epoch": 5,
+      "lr": 0.0001,
+      "train_loss": 0.275929,
+      "train_acc": 0.92756,
+      "val_loss": 0.457626,
+      "val_acc": 0.868812,
+      "epoch_time": 25.84
+    },
+    {
+      "epoch": 6,
+      "lr": 0.0001,
+      "train_loss": 0.220367,
+      "train_acc": 0.938385,
+      "val_loss": 0.402351,
+      "val_acc": 0.873762,
+      "epoch_time": 25.727
+    },
+    {
+      "epoch": 7,
+      "lr": 0.0001,
+      "train_loss": 0.157586,
+      "train_acc": 0.961699,
+      "val_loss": 0.404161,
+      "val_acc": 0.888614,
+      "epoch_time": 25.493
+    },
+    {
+      "epoch": 8,
+      "lr": 0.0001,
+      "train_loss": 0.133527,
+      "train_acc": 0.966694,
+      "val_loss": 0.438501,
+      "val_acc": 0.858911,
+      "epoch_time": 25.65
+    },
+    {
+      "epoch": 9,
+      "lr": 0.0001,
+      "train_loss": 0.113135,
+      "train_acc": 0.975021,
+      "val_loss": 0.437201,
+      "val_acc": 0.878713,
+      "epoch_time": 25.344
+    },
+    {
+      "epoch": 10,
+      "lr": 3e-05,
+      "train_loss": 0.084783,
+      "train_acc": 0.98418,
+      "val_loss": 0.399578,
+      "val_acc": 0.888614,
+      "epoch_time": 25.541
+    },
+    {
+      "epoch": 11,
+      "lr": 3e-05,
+      "train_loss": 0.076778,
+      "train_acc": 0.989176,
+      "val_loss": 0.3788,
+      "val_acc": 0.888614,
+      "epoch_time": 25.46
+    },
+    {
+      "epoch": 12,
+      "lr": 3e-05,
+      "train_loss": 0.060431,
+      "train_acc": 0.989176,
+      "val_loss": 0.383796,
+      "val_acc": 0.886139,
+      "epoch_time": 26.153
+    }
+  ],
+  "train_size": 1201,
+  "val_size": 404,
+  "hyperparams": {
+    "optimizer": "adamw",
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "scheduler": "plateau",
+    "epochs": 12,
+    "label_smoothing": 0.0,
+    "early_stop_patience": 4
+  },
+  "batch_size": 32,
+  "image_size": 160,
+  "augmentation": {
+    "rotation_degrees": 15,
+    "crop_padding": 0,
+    "hflip_prob": 0.5,
+    "color_jitter": [
+      0.3,
+      0.3,
+      0.3,
+      0.05
+    ]
+  },
+  "env": {
+    "python": "3.11.9",
+    "torch": "2.16.0+cpu",
+    "torchvision": "0.29.2+cpu",
+    "cuda_available": false,
+    "cuda_version": null,
+    "gpu": null,
+    "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "os": "Windows 10",
+    "cudnn_benchmark": true
+  },
+  "device": "cpu",
+  "model_stats": {
+    "total_params": 11184207,
+    "trainable_params": 11184207,
+    "total_macs": 925294080,
+    "gflops": 1.8506
+  },
+  "pretrained_info": {
+    "missing_keys": [
+      "fc.weight",
+      "fc.bias"
+    ],
+    "unexpected_keys": [],
+    "skipped_shape_mismatch": [
+      "fc.weight",
+      "fc.bias"
+    ]
+  },
+  "class_names": [
+    "apple - green",
+    "apple - red",
+    "banana",
+    "cherry",
+    "grapefruit",
+    "kiwi fruit",
+    "lemon",
+    "mango",
+    "navel orange",
+    "pear",
+    "red grape",
+    "strawberry",
+    "sugar mandarin",
+    "watermelon",
+    "white grape"
+  ]
+}

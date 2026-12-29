@@ -1,0 +1,298 @@
+{
+  "experiment": "baseline_cnn",
+  "model": "small_cnn",
+  "pretrained": false,
+  "best_epoch": 25,
+  "best_val_acc": 0.579208,
+  "epochs_run": 25,
+  "epochs_configured": 25,
+  "train_time_sec": 484.52,
+  "avg_epoch_sec": 19.381,
+  "history": [
+    {
+      "epoch": 1,
+      "lr": 0.001,
+      "train_loss": 2.394433,
+      "train_acc": 0.17652,
+      "val_loss": 2.029762,
+      "val_acc": 0.334158,
+      "epoch_time": 117.606
+    },
+    {
+      "epoch": 2,
+      "lr": 0.001,
+      "train_loss": 2.106023,
+      "train_acc": 0.279767,
+      "val_loss": 1.871872,
+      "val_acc": 0.378713,
+      "epoch_time": 14.069
+    },
+    {
+      "epoch": 3,
+      "lr": 0.001,
+      "train_loss": 2.010543,
+      "train_acc": 0.300583,
+      "val_loss": 1.82914,
+      "val_acc": 0.376238,
+      "epoch_time": 14.565
+    },
+    {
+      "epoch": 4,
+      "lr": 0.001,
+      "train_loss": 1.97198,
+      "train_acc": 0.334721,
+      "val_loss": 1.756139,
+      "val_acc": 0.430693,
+      "epoch_time": 14.688
+    },
+    {
+      "epoch": 5,
+      "lr": 0.001,
+      "train_loss": 1.935257,
+      "train_acc": 0.348876,
+      "val_loss": 1.655603,
+      "val_acc": 0.460396,
+      "epoch_time": 14.855
+    },
+    {
+      "epoch": 6,
+      "lr": 0.001,
+      "train_loss": 1.910159,
+      "train_acc": 0.329725,
+      "val_loss": 1.710696,
+      "val_acc": 0.39604,
+      "epoch_time": 14.796
+    },
+    {
+      "epoch": 7,
+      "lr": 0.001,
+      "train_loss": 1.879499,
+      "train_acc": 0.363863,
+      "val_loss": 1.621378,
+      "val_acc": 0.460396,
+      "epoch_time": 14.75
+    },
+    {
+      "epoch": 8,
+      "lr": 0.001,
+      "train_loss": 1.862804,
+      "train_acc": 0.378851,
+      "val_loss": 1.591708,
+      "val_acc": 0.482673,
+      "epoch_time": 15.014
+    },
+    {
+      "epoch": 9,
+      "lr": 0.001,
+      "train_loss": 1.815033,
+      "train_acc": 0.35637,
+      "val_loss": 1.612547,
+      "val_acc": 0.467822,
+      "epoch_time": 15.023
+    },
+    {
+      "epoch": 10,
+      "lr": 0.001,
+      "train_loss": 1.837732,
+      "train_acc": 0.382182,
+      "val_loss": 1.537556,
+      "val_acc": 0.522277,
+      "epoch_time": 14.913
+    },
+    {
+      "epoch": 11,
+      "lr": 0.001,
+      "train_loss": 1.771647,
+      "train_acc": 0.399667,
+      "val_loss": 1.489334,
+      "val_acc": 0.519802,
+      "epoch_time": 15.075
+    },
+    {
+      "epoch": 12,
+      "lr": 0.001,
+      "train_loss": 1.767057,
+      "train_acc": 0.382182,
+      "val_loss": 1.501562,
+      "val_acc": 0.485149,
+      "epoch_time": 15.119
+    },
+    {
+      "epoch": 13,
+      "lr": 0.001,
+      "train_loss": 1.74479,
+      "train_acc": 0.413822,
+      "val_loss": 1.526013,
+      "val_acc": 0.492574,
+      "epoch_time": 18.131
+    },
+    {
+      "epoch": 14,
+      "lr": 0.001,
+      "train_loss": 1.768337,
+      "train_acc": 0.4005,
+      "val_loss": 1.525302,
+      "val_acc": 0.492574,
+      "epoch_time": 15.955
+    },
+    {
+      "epoch": 15,
+      "lr": 0.0003,
+      "train_loss": 1.697056,
+      "train_acc": 0.428809,
+      "val_loss": 1.411078,
+      "val_acc": 0.542079,
+      "epoch_time": 15.217
+    },
+    {
+      "epoch": 16,
+      "lr": 0.0003,
+      "train_loss": 1.656537,
+      "train_acc": 0.459617,
+      "val_loss": 1.406106,
+      "val_acc": 0.566832,
+      "epoch_time": 15.13
+    },
+    {
+      "epoch": 17,
+      "lr": 0.0003,
+      "train_loss": 1.670968,
+      "train_acc": 0.415487,
+      "val_loss": 1.398222,
+      "val_acc": 0.569307,
+      "epoch_time": 15.206
+    },
+    {
+      "epoch": 18,
+      "lr": 0.0003,
+      "train_loss": 1.621305,
+      "train_acc": 0.452123,
+      "val_loss": 1.389734,
+      "val_acc": 0.542079,
+      "epoch_time": 15.314
+    },
+    {
+      "epoch": 19,
+      "lr": 0.0003,
+      "train_loss": 1.62019,
+      "train_acc": 0.439634,
+      "val_loss": 1.376293,
+      "val_acc": 0.561881,
+      "epoch_time": 15.385
+    },
+    {
+      "epoch": 20,
+      "lr": 0.0003,
+      "train_loss": 1.594784,
+      "train_acc": 0.464613,
+      "val_loss": 1.381161,
+      "val_acc": 0.55198,
+      "epoch_time": 15.58
+    },
+    {
+      "epoch": 21,
+      "lr": 0.0003,
+      "train_loss": 1.655759,
+      "train_acc": 0.439634,
+      "val_loss": 1.394118,
+      "val_acc": 0.542079,
+      "epoch_time": 15.586
+    },
+    {
+      "epoch": 22,
+      "lr": 0.0003,
+      "train_loss": 1.62171,
+      "train_acc": 0.455454,
+      "val_loss": 1.364881,
+      "val_acc": 0.569307,
+      "epoch_time": 15.449
+    },
+    {
+      "epoch": 23,
+      "lr": 0.0003,
+      "train_loss": 1.63958,
+      "train_acc": 0.437968,
+      "val_loss": 1.370336,
+      "val_acc": 0.554455,
+      "epoch_time": 15.606
+    },
+    {
+      "epoch": 24,
+      "lr": 0.0003,
+      "train_loss": 1.599796,
+      "train_acc": 0.467943,
+      "val_loss": 1.361843,
+      "val_acc": 0.55198,
+      "epoch_time": 15.511
+    },
+    {
+      "epoch": 25,
+      "lr": 0.0003,
+      "train_loss": 1.595509,
+      "train_acc": 0.467111,
+      "val_loss": 1.357713,
+      "val_acc": 0.579208,
+      "epoch_time": 15.921
+    }
+  ],
+  "train_size": 1201,
+  "val_size": 404,
+  "hyperparams": {
+    "optimizer": "adamw",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "scheduler": "plateau",
+    "epochs": 25,
+    "label_smoothing": 0.0,
+    "early_stop_patience": 6
+  },
+  "batch_size": 32,
+  "image_size": 160,
+  "augmentation": {
+    "rotation_degrees": 15,
+    "crop_padding": 0,
+    "hflip_prob": 0.5,
+    "color_jitter": [
+      0.3,
+      0.3,
+      0.3,
+      0.05
+    ]
+  },
+  "env": {
+    "python": "3.11.9",
+    "torch": "2.16.0+cpu",
+    "torchvision": "0.29.2+cpu",
+    "cuda_available": false,
+    "cuda_version": null,
+    "gpu": null,
+    "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "os": "Windows 10",
+    "cudnn_benchmark": true
+  },
+  "device": "cpu",
+  "model_stats": {
+    "total_params": 95407,
+    "trainable_params": 95407,
+    "total_macs": 258049920,
+    "gflops": 0.5161
+  },
+  "pretrained_info": null,
+  "class_names": [
+    "apple - green",
+    "apple - red",
+    "banana",
+    "cherry",
+    "grapefruit",
+    "kiwi fruit",
+    "lemon",
+    "mango",
+    "navel orange",
+    "pear",
+    "red grape",
+    "strawberry",
+    "sugar mandarin",
+    "watermelon",
+    "white grape"
+  ]
+}

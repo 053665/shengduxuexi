@@ -1,0 +1,116 @@
+{
+  "accuracy": 0.57606,
+  "macro_precision": 0.5951,
+  "macro_recall": 0.5755,
+  "macro_f1": 0.5666,
+  "weighted_precision": 0.5971,
+  "weighted_recall": 0.5761,
+  "weighted_f1": 0.5679,
+  "per_class": [
+    {
+      "class_name": "apple - green",
+      "precision": 0.6667,
+      "recall": 0.8148,
+      "f1": 0.7333,
+      "support": 27
+    },
+    {
+      "class_name": "apple - red",
+      "precision": 0.6667,
+      "recall": 0.7407,
+      "f1": 0.7018,
+      "support": 27
+    },
+    {
+      "class_name": "banana",
+      "precision": 0.3448,
+      "recall": 0.3846,
+      "f1": 0.3636,
+      "support": 26
+    },
+    {
+      "class_name": "cherry",
+      "precision": 0.7333,
+      "recall": 0.8148,
+      "f1": 0.7719,
+      "support": 27
+    },
+    {
+      "class_name": "grapefruit",
+      "precision": 0.4667,
+      "recall": 0.2593,
+      "f1": 0.3333,
+      "support": 27
+    },
+    {
+      "class_name": "kiwi fruit",
+      "precision": 0.6667,
+      "recall": 0.2963,
+      "f1": 0.4103,
+      "support": 27
+    },
+    {
+      "class_name": "lemon",
+      "precision": 0.3889,
+      "recall": 0.5385,
+      "f1": 0.4516,
+      "support": 26
+    },
+    {
+      "class_name": "mango",
+      "precision": 0.5238,
+      "recall": 0.4583,
+      "f1": 0.4889,
+      "support": 24
+    },
+    {
+      "class_name": "navel orange",
+      "precision": 0.4839,
+      "recall": 0.5556,
+      "f1": 0.5172,
+      "support": 27
+    },
+    {
+      "class_name": "pear",
+      "precision": 0.5,
+      "recall": 0.4286,
+      "f1": 0.4615,
+      "support": 28
+    },
+    {
+      "class_name": "red grape",
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1": 0.75,
+      "support": 28
+    },
+    {
+      "class_name": "strawberry",
+      "precision": 0.875,
+      "recall": 0.5185,
+      "f1": 0.6512,
+      "support": 27
+    },
+    {
+      "class_name": "sugar mandarin",
+      "precision": 0.8235,
+      "recall": 0.5185,
+      "f1": 0.6364,
+      "support": 27
+    },
+    {
+      "class_name": "watermelon",
+      "precision": 0.5161,
+      "recall": 0.5926,
+      "f1": 0.5517,
+      "support": 27
+    },
+    {
+      "class_name": "white grape",
+      "precision": 0.5208,
+      "recall": 0.9615,
+      "f1": 0.6757,
+      "support": 26
+    }
+  ]
+}

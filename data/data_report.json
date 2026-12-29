@@ -1,0 +1,128 @@
+{
+  "clean_report": {
+    "raw_dir": "C:\\Users\\riloce\\Desktop\\lalas\\fruit-cnn\\data\\raw",
+    "num_classes": 15,
+    "files_total": 2029,
+    "valid_total": 2006,
+    "corrupted": 0,
+    "abnormal_size": 0,
+    "exact_duplicate": 23,
+    "near_duplicate_groups": 1969,
+    "phash_threshold": 6,
+    "unique_sizes": 716,
+    "min_side": 80,
+    "max_side": 1422,
+    "per_class_valid": {
+      "apple - green": 137,
+      "apple - red": 134,
+      "banana": 132,
+      "cherry": 132,
+      "grapefruit": 137,
+      "kiwi fruit": 137,
+      "lemon": 129,
+      "mango": 120,
+      "navel orange": 137,
+      "pear": 137,
+      "red grape": 138,
+      "strawberry": 137,
+      "sugar mandarin": 135,
+      "watermelon": 135,
+      "white grape": 129
+    }
+  },
+  "split_summary": {
+    "total": 2006,
+    "per_split": {
+      "train": 1201,
+      "val": 404,
+      "test": 401
+    },
+    "per_class": {
+      "apple - green": {
+        "train": 82,
+        "val": 28,
+        "test": 27
+      },
+      "apple - red": {
+        "train": 80,
+        "val": 27,
+        "test": 27
+      },
+      "banana": {
+        "train": 79,
+        "val": 27,
+        "test": 26
+      },
+      "cherry": {
+        "train": 79,
+        "val": 26,
+        "test": 27
+      },
+      "grapefruit": {
+        "train": 82,
+        "val": 28,
+        "test": 27
+      },
+      "kiwi fruit": {
+        "train": 82,
+        "val": 28,
+        "test": 27
+      },
+      "lemon": {
+        "train": 77,
+        "val": 26,
+        "test": 26
+      },
+      "mango": {
+        "train": 72,
+        "val": 24,
+        "test": 24
+      },
+      "navel orange": {
+        "train": 82,
+        "val": 28,
+        "test": 27
+      },
+      "pear": {
+        "train": 82,
+        "val": 27,
+        "test": 28
+      },
+      "red grape": {
+        "train": 83,
+        "val": 27,
+        "test": 28
+      },
+      "strawberry": {
+        "train": 82,
+        "val": 28,
+        "test": 27
+      },
+      "sugar mandarin": {
+        "train": 81,
+        "val": 27,
+        "test": 27
+      },
+      "watermelon": {
+        "train": 81,
+        "val": 27,
+        "test": 27
+      },
+      "white grape": {
+        "train": 77,
+        "val": 26,
+        "test": 26
+      }
+    },
+    "ratios": {
+      "train": 0.5987,
+      "val": 0.2014,
+      "test": 0.1999
+    }
+  },
+  "leakage_check": {
+    "duplicated_files_across_splits": 0,
+    "groups_across_splits": 0
+  },
+  "seed": 42
+}

@@ -1,0 +1,125 @@
+{
+  "num_classes": 15,
+  "total_images": 2006,
+  "per_split": {
+    "train": 1201,
+    "val": 404,
+    "test": 401
+  },
+  "per_class": {
+    "apple - green": {
+      "test": 27,
+      "train": 82,
+      "val": 28
+    },
+    "apple - red": {
+      "test": 27,
+      "train": 80,
+      "val": 27
+    },
+    "banana": {
+      "test": 26,
+      "train": 79,
+      "val": 27
+    },
+    "cherry": {
+      "test": 27,
+      "train": 79,
+      "val": 26
+    },
+    "grapefruit": {
+      "test": 27,
+      "train": 82,
+      "val": 28
+    },
+    "kiwi fruit": {
+      "test": 27,
+      "train": 82,
+      "val": 28
+    },
+    "lemon": {
+      "test": 26,
+      "train": 77,
+      "val": 26
+    },
+    "mango": {
+      "test": 24,
+      "train": 72,
+      "val": 24
+    },
+    "navel orange": {
+      "test": 27,
+      "train": 82,
+      "val": 28
+    },
+    "pear": {
+      "test": 28,
+      "train": 82,
+      "val": 27
+    },
+    "red grape": {
+      "test": 28,
+      "train": 83,
+      "val": 27
+    },
+    "strawberry": {
+      "test": 27,
+      "train": 82,
+      "val": 28
+    },
+    "sugar mandarin": {
+      "test": 27,
+      "train": 81,
+      "val": 27
+    },
+    "watermelon": {
+      "test": 27,
+      "train": 81,
+      "val": 27
+    },
+    "white grape": {
+      "test": 26,
+      "train": 77,
+      "val": 26
+    }
+  },
+  "class_totals": {
+    "apple - green": 137,
+    "apple - red": 134,
+    "banana": 132,
+    "cherry": 132,
+    "grapefruit": 137,
+    "kiwi fruit": 137,
+    "lemon": 129,
+    "mango": 120,
+    "navel orange": 137,
+    "pear": 137,
+    "red grape": 138,
+    "strawberry": 137,
+    "sugar mandarin": 135,
+    "watermelon": 135,
+    "white grape": 129
+  },
+  "class_imbalance": {
+    "max": 138,
+    "min": 120,
+    "ratio": 1.15,
+    "std": 4.82
+  },
+  "image_size": {
+    "width": {
+      "min": 120,
+      "max": 1371,
+      "mean": 541.2,
+      "median": 500.0
+    },
+    "height": {
+      "min": 80,
+      "max": 1422,
+      "mean": 465.2,
+      "median": 500.0
+    },
+    "unique_sizes": 716,
+    "short_side_median": 500.0
+  }
+}

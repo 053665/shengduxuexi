@@ -1,0 +1,43 @@
+experiment_name: resnet18_pretrained
+seed: 42
+data:
+  raw_dir: data/raw
+  split_file: data/splits.csv
+  class_map: data/class_map.json
+  phash_threshold: 6
+  image_size: 160
+  resize_size: 180
+  batch_size: 32
+  num_workers: 4
+  augmentation:
+    rotation_degrees: 15
+    crop_padding: 0
+    hflip_prob: 0.5
+    color_jitter:
+    - 0.3
+    - 0.3
+    - 0.3
+    - 0.05
+model:
+  name: resnet18
+  num_classes: 15
+  dropout: 0.2
+  pretrained: true
+  pretrained_path: weights/resnet18_imagenet.pth
+train:
+  epochs: 12
+  optimizer: adamw
+  lr: 0.0001
+  weight_decay: 0.0001
+  momentum: 0.9
+  scheduler: plateau
+  lr_factor: 0.3
+  lr_patience: 2
+  min_lr: 1.0e-06
+  early_stop_patience: 4
+  amp: true
+  label_smoothing: 0.0
+  grad_clip: 0.0
+  device: auto
+output:
+  dir: outputs

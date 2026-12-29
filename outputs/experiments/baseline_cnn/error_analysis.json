@@ -1,0 +1,318 @@
+{
+  "top_confusions": [
+    {
+      "true": "sugar mandarin",
+      "pred": "navel orange",
+      "count": 10,
+      "rate_of_true": 0.3704
+    },
+    {
+      "true": "kiwi fruit",
+      "pred": "white grape",
+      "count": 9,
+      "rate_of_true": 0.3333
+    },
+    {
+      "true": "grapefruit",
+      "pred": "lemon",
+      "count": 7,
+      "rate_of_true": 0.2593
+    },
+    {
+      "true": "strawberry",
+      "pred": "watermelon",
+      "count": 6,
+      "rate_of_true": 0.2222
+    },
+    {
+      "true": "banana",
+      "pred": "lemon",
+      "count": 5,
+      "rate_of_true": 0.1923
+    },
+    {
+      "true": "kiwi fruit",
+      "pred": "apple - green",
+      "count": 5,
+      "rate_of_true": 0.1852
+    },
+    {
+      "true": "mango",
+      "pred": "banana",
+      "count": 5,
+      "rate_of_true": 0.2083
+    },
+    {
+      "true": "red grape",
+      "pred": "cherry",
+      "count": 5,
+      "rate_of_true": 0.1786
+    }
+  ],
+  "error_samples": [
+    {
+      "index": 351,
+      "path": "data/raw/watermelon/train__126.jpg",
+      "true": "watermelon",
+      "pred": "white grape",
+      "confidence": 0.9013,
+      "top3": [
+        {
+          "class_name": "white grape",
+          "prob": 0.9013
+        },
+        {
+          "class_name": "apple - red",
+          "prob": 0.0184
+        },
+        {
+          "class_name": "grapefruit",
+          "prob": 0.0157
+        }
+      ],
+      "margin": 0.8829
+    },
+    {
+      "index": 12,
+      "path": "data/raw/apple - green/train__165.jpg",
+      "true": "apple - green",
+      "pred": "white grape",
+      "confidence": 0.7222,
+      "top3": [
+        {
+          "class_name": "white grape",
+          "prob": 0.7222
+        },
+        {
+          "class_name": "kiwi fruit",
+          "prob": 0.0652
+        },
+        {
+          "class_name": "apple - green",
+          "prob": 0.0468
+        }
+      ],
+      "margin": 0.657
+    },
+    {
+      "index": 290,
+      "path": "data/raw/red grape/val__194.jpg",
+      "true": "red grape",
+      "pred": "cherry",
+      "confidence": 0.5981,
+      "top3": [
+        {
+          "class_name": "cherry",
+          "prob": 0.5981
+        },
+        {
+          "class_name": "red grape",
+          "prob": 0.291
+        },
+        {
+          "class_name": "kiwi fruit",
+          "prob": 0.0401
+        }
+      ],
+      "margin": 0.3071
+    },
+    {
+      "index": 284,
+      "path": "data/raw/red grape/train__182.jpg",
+      "true": "red grape",
+      "pred": "cherry",
+      "confidence": 0.5969,
+      "top3": [
+        {
+          "class_name": "cherry",
+          "prob": 0.5969
+        },
+        {
+          "class_name": "red grape",
+          "prob": 0.2531
+        },
+        {
+          "class_name": "strawberry",
+          "prob": 0.106
+        }
+      ],
+      "margin": 0.3438
+    },
+    {
+      "index": 200,
+      "path": "data/raw/mango/train__186.jpeg",
+      "true": "mango",
+      "pred": "watermelon",
+      "confidence": 0.5902,
+      "top3": [
+        {
+          "class_name": "watermelon",
+          "prob": 0.5902
+        },
+        {
+          "class_name": "navel orange",
+          "prob": 0.1505
+        },
+        {
+          "class_name": "strawberry",
+          "prob": 0.0392
+        }
+      ],
+      "margin": 0.4397
+    },
+    {
+      "index": 325,
+      "path": "data/raw/sugar mandarin/train__13.jpg",
+      "true": "sugar mandarin",
+      "pred": "navel orange",
+      "confidence": 0.5409,
+      "top3": [
+        {
+          "class_name": "navel orange",
+          "prob": 0.5409
+        },
+        {
+          "class_name": "sugar mandarin",
+          "prob": 0.2595
+        },
+        {
+          "class_name": "watermelon",
+          "prob": 0.0686
+        }
+      ],
+      "margin": 0.2814
+    },
+    {
+      "index": 213,
+      "path": "data/raw/navel orange/train__104.png",
+      "true": "navel orange",
+      "pred": "sugar mandarin",
+      "confidence": 0.5308,
+      "top3": [
+        {
+          "class_name": "sugar mandarin",
+          "prob": 0.5308
+        },
+        {
+          "class_name": "navel orange",
+          "prob": 0.2704
+        },
+        {
+          "class_name": "strawberry",
+          "prob": 0.0393
+        }
+      ],
+      "margin": 0.2604
+    },
+    {
+      "index": 90,
+      "path": "data/raw/cherry/train__155.jpg",
+      "true": "cherry",
+      "pred": "red grape",
+      "confidence": 0.53,
+      "top3": [
+        {
+          "class_name": "red grape",
+          "prob": 0.53
+        },
+        {
+          "class_name": "cherry",
+          "prob": 0.307
+        },
+        {
+          "class_name": "strawberry",
+          "prob": 0.0478
+        }
+      ],
+      "margin": 0.223
+    },
+    {
+      "index": 232,
+      "path": "data/raw/navel orange/train__25.jpg",
+      "true": "navel orange",
+      "pred": "sugar mandarin",
+      "confidence": 0.5289,
+      "top3": [
+        {
+          "class_name": "sugar mandarin",
+          "prob": 0.5289
+        },
+        {
+          "class_name": "navel orange",
+          "prob": 0.3362
+        },
+        {
+          "class_name": "mango",
+          "prob": 0.1067
+        }
+      ],
+      "margin": 0.1927
+    },
+    {
+      "index": 168,
+      "path": "data/raw/lemon/train__161.jpg",
+      "true": "lemon",
+      "pred": "navel orange",
+      "confidence": 0.5229,
+      "top3": [
+        {
+          "class_name": "navel orange",
+          "prob": 0.5229
+        },
+        {
+          "class_name": "sugar mandarin",
+          "prob": 0.2426
+        },
+        {
+          "class_name": "mango",
+          "prob": 0.0807
+        }
+      ],
+      "margin": 0.2804
+    },
+    {
+      "index": 9,
+      "path": "data/raw/apple - green/train__149.png",
+      "true": "apple - green",
+      "pred": "watermelon",
+      "confidence": 0.5143,
+      "top3": [
+        {
+          "class_name": "watermelon",
+          "prob": 0.5143
+        },
+        {
+          "class_name": "apple - green",
+          "prob": 0.1301
+        },
+        {
+          "class_name": "white grape",
+          "prob": 0.0637
+        }
+      ],
+      "margin": 0.3842
+    },
+    {
+      "index": 310,
+      "path": "data/raw/strawberry/train__184.jpg",
+      "true": "strawberry",
+      "pred": "apple - red",
+      "confidence": 0.5132,
+      "top3": [
+        {
+          "class_name": "apple - red",
+          "prob": 0.5132
+        },
+        {
+          "class_name": "watermelon",
+          "prob": 0.2321
+        },
+        {
+          "class_name": "red grape",
+          "prob": 0.1117
+        }
+      ],
+      "margin": 0.2811
+    }
+  ]
+}

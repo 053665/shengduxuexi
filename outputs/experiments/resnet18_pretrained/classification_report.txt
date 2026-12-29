@@ -1,0 +1,21 @@
+                precision    recall  f1-score   support
+
+ apple - green     0.9630    0.9630    0.9630        27
+   apple - red     1.0000    0.8889    0.9412        27
+        banana     0.9231    0.9231    0.9231        26
+        cherry     0.9000    1.0000    0.9474        27
+    grapefruit     0.6957    0.5926    0.6400        27
+    kiwi fruit     0.9200    0.8519    0.8846        27
+         lemon     0.7188    0.8846    0.7931        26
+         mango     0.8077    0.8750    0.8400        24
+  navel orange     0.8462    0.8148    0.8302        27
+          pear     0.8519    0.8214    0.8364        28
+     red grape     0.9643    0.9643    0.9643        28
+    strawberry     0.9259    0.9259    0.9259        27
+sugar mandarin     0.8889    0.8889    0.8889        27
+    watermelon     0.8621    0.9259    0.8929        27
+   white grape     1.0000    0.9231    0.9600        26
+
+      accuracy                         0.8828       401
+     macro avg     0.8845    0.8829    0.8821       401
+  weighted avg     0.8852    0.8828    0.8824       401

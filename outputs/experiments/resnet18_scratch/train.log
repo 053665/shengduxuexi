@@ -1,0 +1,16 @@
+15:56:20 | INFO | 实验 resnet18_scratch | 设备 cpu | 环境 {'python': '3.11.9', 'torch': '2.16.0+cpu', 'torchvision': '0.29.2+cpu', 'cuda_available': False, 'cuda_version': None, 'gpu': None, 'cpu': 'Intel64 Family 6 Model 186 Stepping 2, GenuineIntel', 'os': 'Windows 10', 'cudnn_benchmark': True}
+15:56:20 | INFO | 参数量 11.184 M（可训练 11.184 M），MACs 925.29 M，FLOPs≈1.85 G
+15:56:20 | INFO | 开始训练：模型 ResNet18，设备 cpu，混合精度 False，训练集 1201 张 / 验证集 404 张
+15:59:00 | INFO | Epoch 01/12 | lr 1.00e-03 | 训练 loss 2.3292 acc 0.2132 | 验证 loss 1.8517 acc 0.3589 | 159.9s
+15:59:25 | INFO | Epoch 02/12 | lr 1.00e-03 | 训练 loss 2.0067 acc 0.3172 | 验证 loss 1.7338 acc 0.4059 | 24.6s
+15:59:51 | INFO | Epoch 03/12 | lr 1.00e-03 | 训练 loss 1.8882 acc 0.3397 | 验证 loss 1.6908 acc 0.4109 | 25.6s
+16:00:17 | INFO | Epoch 04/12 | lr 1.00e-03 | 训练 loss 1.8935 acc 0.3381 | 验证 loss 1.7183 acc 0.3837 | 26.0s
+16:00:42 | INFO | Epoch 05/12 | lr 1.00e-03 | 训练 loss 1.8309 acc 0.3539 | 验证 loss 1.6028 acc 0.4282 | 25.8s
+16:01:09 | INFO | Epoch 06/12 | lr 1.00e-03 | 训练 loss 1.8124 acc 0.3639 | 验证 loss 1.5890 acc 0.4431 | 26.6s
+16:01:36 | INFO | Epoch 07/12 | lr 1.00e-03 | 训练 loss 1.7566 acc 0.4080 | 验证 loss 1.6223 acc 0.4233 | 26.8s
+16:02:03 | INFO | Epoch 08/12 | lr 1.00e-03 | 训练 loss 1.7407 acc 0.3880 | 验证 loss 1.5391 acc 0.4752 | 26.9s
+16:02:29 | INFO | Epoch 09/12 | lr 1.00e-03 | 训练 loss 1.6742 acc 0.4263 | 验证 loss 1.4867 acc 0.4926 | 26.6s
+16:02:57 | INFO | Epoch 10/12 | lr 1.00e-03 | 训练 loss 1.6960 acc 0.4346 | 验证 loss 1.4516 acc 0.4926 | 27.0s
+16:03:23 | INFO | Epoch 11/12 | lr 1.00e-03 | 训练 loss 1.6602 acc 0.4163 | 验证 loss 1.4928 acc 0.5099 | 26.4s
+16:03:49 | INFO | Epoch 12/12 | lr 1.00e-03 | 训练 loss 1.6226 acc 0.4638 | 验证 loss 1.5758 acc 0.4703 | 26.4s
+16:03:49 | INFO | 训练结束：最优 epoch 11，验证准确率 0.5099，总耗时 449.0s

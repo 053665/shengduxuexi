@@ -1,0 +1,41 @@
+{
+  "model": "SmallCNN",
+  "input_size": 160,
+  "total_params": 95407,
+  "trainable_params": 95407,
+  "total_macs": 258049920,
+  "gflops": 0.5161,
+  "table": [
+    {
+      "stage": "卷积块1：Conv3×3/1 3→32 + BN + ReLU + MaxPool2×2",
+      "output_shape": "32×80×80",
+      "params": 928,
+      "macs": 22118400
+    },
+    {
+      "stage": "卷积块2：Conv3×3/1 32→64 + BN + ReLU + MaxPool2×2",
+      "output_shape": "64×40×40",
+      "params": 18560,
+      "macs": 117964800
+    },
+    {
+      "stage": "卷积块3：Conv3×3/1 64→128 + BN + ReLU + MaxPool2×2",
+      "output_shape": "128×20×20",
+      "params": 73984,
+      "macs": 117964800
+    },
+    {
+      "stage": "全局平均池化 + Dropout",
+      "output_shape": "128×1×1",
+      "params": 0,
+      "macs": 0
+    },
+    {
+      "stage": "全连接分类头 128→N",
+      "output_shape": "15",
+      "params": 1935,
+      "macs": 1920
+    }
+  ],
+  "input_shape": "3×160×160"
+}

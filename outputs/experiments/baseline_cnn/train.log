@@ -1,0 +1,45 @@
+15:35:11 | INFO | 实验 baseline_cnn | 设备 cpu | 环境 {'python': '3.11.9', 'torch': '2.16.0+cpu', 'torchvision': '0.29.2+cpu', 'cuda_available': False, 'cuda_version': None, 'gpu': None, 'cpu': 'Intel64 Family 6 Model 186 Stepping 2, GenuineIntel', 'os': 'Windows 10', 'cudnn_benchmark': True}
+15:35:11 | INFO | 参数量 0.095 M（可训练 0.095 M），MACs 258.05 M，FLOPs≈0.52 G
+15:35:11 | INFO | 开始训练：模型 SmallCNN，设备 cpu，混合精度 False，训练集 1201 张 / 验证集 404 张
+15:37:08 | INFO | Epoch 01/12 | lr 1.00e-03 | 训练 loss 2.3944 acc 0.1765 | 验证 loss 2.0298 acc 0.3342 | 116.5s
+15:37:21 | INFO | Epoch 02/12 | lr 1.00e-03 | 训练 loss 2.1060 acc 0.2798 | 验证 loss 1.8719 acc 0.3787 | 12.7s
+15:37:34 | INFO | Epoch 03/12 | lr 1.00e-03 | 训练 loss 2.0105 acc 0.3006 | 验证 loss 1.8291 acc 0.3762 | 13.1s
+15:37:47 | INFO | Epoch 04/12 | lr 1.00e-03 | 训练 loss 1.9720 acc 0.3347 | 验证 loss 1.7561 acc 0.4307 | 13.1s
+15:38:00 | INFO | Epoch 05/12 | lr 1.00e-03 | 训练 loss 1.9353 acc 0.3489 | 验证 loss 1.6556 acc 0.4604 | 13.3s
+15:38:13 | INFO | Epoch 06/12 | lr 1.00e-03 | 训练 loss 1.9102 acc 0.3297 | 验证 loss 1.7107 acc 0.3960 | 13.3s
+15:38:27 | INFO | Epoch 07/12 | lr 1.00e-03 | 训练 loss 1.8795 acc 0.3639 | 验证 loss 1.6214 acc 0.4604 | 13.4s
+15:38:40 | INFO | Epoch 08/12 | lr 1.00e-03 | 训练 loss 1.8628 acc 0.3789 | 验证 loss 1.5917 acc 0.4827 | 13.2s
+15:38:53 | INFO | Epoch 09/12 | lr 1.00e-03 | 训练 loss 1.8150 acc 0.3564 | 验证 loss 1.6125 acc 0.4678 | 13.3s
+15:39:07 | INFO | Epoch 10/12 | lr 1.00e-03 | 训练 loss 1.8377 acc 0.3822 | 验证 loss 1.5376 acc 0.5223 | 13.3s
+15:39:20 | INFO | Epoch 11/12 | lr 1.00e-03 | 训练 loss 1.7716 acc 0.3997 | 验证 loss 1.4893 acc 0.5198 | 13.2s
+15:39:33 | INFO | Epoch 12/12 | lr 1.00e-03 | 训练 loss 1.7671 acc 0.3822 | 验证 loss 1.5016 acc 0.4851 | 13.4s
+15:39:33 | INFO | 训练结束：最优 epoch 10，验证准确率 0.5223，总耗时 262.0s
+16:10:58 | INFO | 实验 baseline_cnn | 设备 cpu | 环境 {'python': '3.11.9', 'torch': '2.16.0+cpu', 'torchvision': '0.29.2+cpu', 'cuda_available': False, 'cuda_version': None, 'gpu': None, 'cpu': 'Intel64 Family 6 Model 186 Stepping 2, GenuineIntel', 'os': 'Windows 10', 'cudnn_benchmark': True}
+16:10:58 | INFO | 参数量 0.095 M（可训练 0.095 M），MACs 258.05 M，FLOPs≈0.52 G
+16:10:58 | INFO | 开始训练：模型 SmallCNN，设备 cpu，混合精度 False，训练集 1201 张 / 验证集 404 张
+16:12:56 | INFO | Epoch 01/25 | lr 1.00e-03 | 训练 loss 2.3944 acc 0.1765 | 验证 loss 2.0298 acc 0.3342 | 117.6s
+16:13:10 | INFO | Epoch 02/25 | lr 1.00e-03 | 训练 loss 2.1060 acc 0.2798 | 验证 loss 1.8719 acc 0.3787 | 14.1s
+16:13:24 | INFO | Epoch 03/25 | lr 1.00e-03 | 训练 loss 2.0105 acc 0.3006 | 验证 loss 1.8291 acc 0.3762 | 14.6s
+16:13:39 | INFO | Epoch 04/25 | lr 1.00e-03 | 训练 loss 1.9720 acc 0.3347 | 验证 loss 1.7561 acc 0.4307 | 14.7s
+16:13:54 | INFO | Epoch 05/25 | lr 1.00e-03 | 训练 loss 1.9353 acc 0.3489 | 验证 loss 1.6556 acc 0.4604 | 14.9s
+16:14:09 | INFO | Epoch 06/25 | lr 1.00e-03 | 训练 loss 1.9102 acc 0.3297 | 验证 loss 1.7107 acc 0.3960 | 14.8s
+16:14:24 | INFO | Epoch 07/25 | lr 1.00e-03 | 训练 loss 1.8795 acc 0.3639 | 验证 loss 1.6214 acc 0.4604 | 14.8s
+16:14:39 | INFO | Epoch 08/25 | lr 1.00e-03 | 训练 loss 1.8628 acc 0.3789 | 验证 loss 1.5917 acc 0.4827 | 15.0s
+16:14:54 | INFO | Epoch 09/25 | lr 1.00e-03 | 训练 loss 1.8150 acc 0.3564 | 验证 loss 1.6125 acc 0.4678 | 15.0s
+16:15:09 | INFO | Epoch 10/25 | lr 1.00e-03 | 训练 loss 1.8377 acc 0.3822 | 验证 loss 1.5376 acc 0.5223 | 14.9s
+16:15:24 | INFO | Epoch 11/25 | lr 1.00e-03 | 训练 loss 1.7716 acc 0.3997 | 验证 loss 1.4893 acc 0.5198 | 15.1s
+16:15:39 | INFO | Epoch 12/25 | lr 1.00e-03 | 训练 loss 1.7671 acc 0.3822 | 验证 loss 1.5016 acc 0.4851 | 15.1s
+16:15:57 | INFO | Epoch 13/25 | lr 1.00e-03 | 训练 loss 1.7448 acc 0.4138 | 验证 loss 1.5260 acc 0.4926 | 18.1s
+16:16:13 | INFO | Epoch 14/25 | lr 1.00e-03 | 训练 loss 1.7683 acc 0.4005 | 验证 loss 1.5253 acc 0.4926 | 16.0s
+16:16:28 | INFO | Epoch 15/25 | lr 3.00e-04 | 训练 loss 1.6971 acc 0.4288 | 验证 loss 1.4111 acc 0.5421 | 15.2s
+16:16:43 | INFO | Epoch 16/25 | lr 3.00e-04 | 训练 loss 1.6565 acc 0.4596 | 验证 loss 1.4061 acc 0.5668 | 15.1s
+16:16:58 | INFO | Epoch 17/25 | lr 3.00e-04 | 训练 loss 1.6710 acc 0.4155 | 验证 loss 1.3982 acc 0.5693 | 15.2s
+16:17:14 | INFO | Epoch 18/25 | lr 3.00e-04 | 训练 loss 1.6213 acc 0.4521 | 验证 loss 1.3897 acc 0.5421 | 15.3s
+16:17:29 | INFO | Epoch 19/25 | lr 3.00e-04 | 训练 loss 1.6202 acc 0.4396 | 验证 loss 1.3763 acc 0.5619 | 15.4s
+16:17:45 | INFO | Epoch 20/25 | lr 3.00e-04 | 训练 loss 1.5948 acc 0.4646 | 验证 loss 1.3812 acc 0.5520 | 15.6s
+16:18:00 | INFO | Epoch 21/25 | lr 3.00e-04 | 训练 loss 1.6558 acc 0.4396 | 验证 loss 1.3941 acc 0.5421 | 15.6s
+16:18:16 | INFO | Epoch 22/25 | lr 3.00e-04 | 训练 loss 1.6217 acc 0.4555 | 验证 loss 1.3649 acc 0.5693 | 15.4s
+16:18:31 | INFO | Epoch 23/25 | lr 3.00e-04 | 训练 loss 1.6396 acc 0.4380 | 验证 loss 1.3703 acc 0.5545 | 15.6s
+16:18:47 | INFO | Epoch 24/25 | lr 3.00e-04 | 训练 loss 1.5998 acc 0.4679 | 验证 loss 1.3618 acc 0.5520 | 15.5s
+16:19:03 | INFO | Epoch 25/25 | lr 3.00e-04 | 训练 loss 1.5955 acc 0.4671 | 验证 loss 1.3577 acc 0.5792 | 15.9s
+16:19:03 | INFO | 训练结束：最优 epoch 25，验证准确率 0.5792，总耗时 484.5s

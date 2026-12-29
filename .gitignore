@@ -1,0 +1,20 @@
+# 原始图像数据（约 2000 张，体积大，按 README 的下载步骤获取）
+data/raw/
+
+# 预训练主干权重（44.7 MB，可由 scripts/get_pretrained.py 重新下载）
+weights/
+
+# 训练产物中的大文件（可按 README 的训练命令复现；图表与对比表仍需提交）
+outputs/experiments/**/best.pt
+outputs/experiments/**/last.pt
+outputs/logs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# 系统
+.DS_Store
+Thumbs.db

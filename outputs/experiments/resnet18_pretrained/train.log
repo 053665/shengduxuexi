@@ -1,0 +1,18 @@
+15:40:13 | INFO | 实验 resnet18_pretrained | 设备 cpu | 环境 {'python': '3.11.9', 'torch': '2.16.0+cpu', 'torchvision': '0.29.2+cpu', 'cuda_available': False, 'cuda_version': None, 'gpu': None, 'cpu': 'Intel64 Family 6 Model 186 Stepping 2, GenuineIntel', 'os': 'Windows 10', 'cudnn_benchmark': True}
+15:42:07 | INFO | 实验 resnet18_pretrained | 设备 cpu | 环境 {'python': '3.11.9', 'torch': '2.16.0+cpu', 'torchvision': '0.29.2+cpu', 'cuda_available': False, 'cuda_version': None, 'gpu': None, 'cpu': 'Intel64 Family 6 Model 186 Stepping 2, GenuineIntel', 'os': 'Windows 10', 'cudnn_benchmark': True}
+15:42:08 | INFO | 预训练权重加载结果: {'missing_keys': ['fc.weight', 'fc.bias'], 'unexpected_keys': [], 'skipped_shape_mismatch': ['fc.weight', 'fc.bias']}
+15:42:08 | INFO | 参数量 11.184 M（可训练 11.184 M），MACs 925.29 M，FLOPs≈1.85 G
+15:42:08 | INFO | 开始训练：模型 ResNet18，设备 cpu，混合精度 False，训练集 1201 张 / 验证集 404 张
+15:44:14 | INFO | Epoch 01/12 | lr 1.00e-04 | 训练 loss 1.7876 acc 0.4621 | 验证 loss 0.9027 acc 0.7500 | 126.0s
+15:44:38 | INFO | Epoch 02/12 | lr 1.00e-04 | 训练 loss 0.7968 acc 0.7818 | 验证 loss 0.6026 acc 0.8416 | 24.9s
+15:45:04 | INFO | Epoch 03/12 | lr 1.00e-04 | 训练 loss 0.4898 acc 0.8701 | 验证 loss 0.4857 acc 0.8663 | 25.3s
+15:45:29 | INFO | Epoch 04/12 | lr 1.00e-04 | 训练 loss 0.3654 acc 0.9092 | 验证 loss 0.4785 acc 0.8490 | 25.0s
+15:45:55 | INFO | Epoch 05/12 | lr 1.00e-04 | 训练 loss 0.2759 acc 0.9276 | 验证 loss 0.4576 acc 0.8688 | 25.8s
+15:46:20 | INFO | Epoch 06/12 | lr 1.00e-04 | 训练 loss 0.2204 acc 0.9384 | 验证 loss 0.4024 acc 0.8738 | 25.7s
+15:46:46 | INFO | Epoch 07/12 | lr 1.00e-04 | 训练 loss 0.1576 acc 0.9617 | 验证 loss 0.4042 acc 0.8886 | 25.5s
+15:47:12 | INFO | Epoch 08/12 | lr 1.00e-04 | 训练 loss 0.1335 acc 0.9667 | 验证 loss 0.4385 acc 0.8589 | 25.7s
+15:47:37 | INFO | Epoch 09/12 | lr 1.00e-04 | 训练 loss 0.1131 acc 0.9750 | 验证 loss 0.4372 acc 0.8787 | 25.3s
+15:48:03 | INFO | Epoch 10/12 | lr 3.00e-05 | 训练 loss 0.0848 acc 0.9842 | 验证 loss 0.3996 acc 0.8886 | 25.5s
+15:48:28 | INFO | Epoch 11/12 | lr 3.00e-05 | 训练 loss 0.0768 acc 0.9892 | 验证 loss 0.3788 acc 0.8886 | 25.5s
+15:48:54 | INFO | Epoch 12/12 | lr 3.00e-05 | 训练 loss 0.0604 acc 0.9892 | 验证 loss 0.3838 acc 0.8861 | 26.2s
+15:48:54 | INFO | 训练结束：最优 epoch 11，验证准确率 0.8886，总耗时 406.7s

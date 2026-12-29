@@ -1,0 +1,11 @@
+# 实测可运行的依赖版本（Windows 10 / Python 3.11.9 / CPU）
+# GPU 环境可把 torch、torchvision 换成对应的 CUDA 版本（如 +cu121），其余依赖不变
+torch==2.16.0
+torchvision==0.29.2
+numpy==1.23.5
+pandas==1.5.3
+pillow==12.2.0
+matplotlib==3.7.1
+scikit-learn==1.2.2
+pyyaml==6.0.3
+python-docx>=1.1.0

@@ -218,9 +218,6 @@ git remote add origin https://github.com/053665/shengduxuexi.git
 git push -u origin main
 ```
 
-首次推送会弹出浏览器要求登录 GitHub 授权；若授权失败，可生成具备 `repo` 权限的 Personal access token，把远端写成 `https://<token>@github.com/053665/shengduxuexi.git` 再推送（token 属敏感信息，不要写入仓库文件）。
-
-推送完成后，把本文件首部与报告封面表的仓库地址替换为真实链接；`best.pt` 作为 Releases 附件上传并在上面"提交物说明"中补充下载链接。
 
 ## 9. 引用与许可
 

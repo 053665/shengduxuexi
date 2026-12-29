@@ -204,21 +204,21 @@ CSV 字段：`image_path, status, predicted_class, confidence, top1_class, top1_
 
 ## 8. 上传到 GitHub
 
-`.gitignore` 已排除原始图像、权重、日志缓存，可直接提交。首次推送（本机需先安装 Git：<https://git-scm.com/download/win>）：
+`.gitignore` 已排除原始图像（`data/raw/`）、权重（`best.pt`/`last.pt`）与缓存，本地仓库已初始化并完成首次提交：
+
+```text
+commit af586d7  feat: 水果图像分类课程设计（数据可追溯 + 测试集隔离 + 5 组对比实验）
+123 files changed，工作区干净，分支 main
+```
+
+剩余只需关联远端并推送（先在 GitHub 网页新建空仓库 `fruit-cnn`，Public，不勾选 Add README/.gitignore/license）：
 
 ```bash
-git config --global user.name  "你的名字"
-git config --global user.email "你的邮箱"
-
-git init
-git add .
-git commit -m "feat: 水果图像分类课程设计（数据可追溯 + 测试集隔离 + 5 组对比实验）"
-git branch -M main
-
-# 先在 GitHub 网页新建空仓库 fruit-cnn（不要勾选 Initialize with README）
 git remote add origin https://github.com/<你的账号>/fruit-cnn.git
 git push -u origin main
 ```
+
+首次推送会弹出浏览器要求登录 GitHub 授权；若授权失败，可生成具备 `repo` 权限的 Personal access token，把远端写成 `https://<token>@github.com/<账号>/fruit-cnn.git` 再推送（token 属敏感信息，不要写入仓库文件）。
 
 推送完成后，把本文件首部与报告封面表的仓库地址替换为真实链接；`best.pt` 作为 Releases 附件上传并在上面"提交物说明"中补充下载链接。
 

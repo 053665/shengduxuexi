@@ -1,6 +1,6 @@
 # 基于卷积神经网络的水果图像分类系统
 
-本仓库是《深度学习》课程设计（三人小组）的完整实现，包含数据采集与清洗、6:2:2 划分、预处理与数据增强、两种卷积神经网络（自建小型 CNN 与手写 ResNet18）、训练与对比实验、指标评估与误差分析、可视化、推理程序与课程设计报告生成。
+本仓库是《深度学习》课程设计的完整实现，包含数据采集与清洗、6:2:2 划分、预处理与数据增强、两种卷积神经网络（自建小型 CNN 与手写 ResNet18）、训练与对比实验、指标评估与误差分析、可视化、推理程序与课程设计报告生成。
 
 - 任务：15 类水果图像分类
 - 数据：2006 张有效图像（15 类，每类 120~138 张）
@@ -227,4 +227,4 @@ git push -u origin main
 - 数据集：`Ve11ichor/fruit30`，Hugging Face Datasets，Apache-2.0 License。
 - ResNet：He K, Zhang X, Ren S, et al. Deep Residual Learning for Image Recognition. CVPR, 2016.
 - ImageNet 预训练权重：`https://download.pytorch.org/models/resnet18-f37072fd.pth`（PyTorch 官方发布，BSD-3-Clause）。
-- 本项目代码仅用于课程学习，遵守数据集许可，不用于商业用途。
+-

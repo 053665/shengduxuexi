@@ -7,7 +7,7 @@
 - 划分：训练 1201 / 验证 404 / 测试 401（6:2:2）
 - 最优模型：ResNet18（ImageNet 预训练微调），**测试集准确率 88.28%，Macro-F1 0.8840**
 - 运行环境：Windows 10 + Python 3.11.9 + PyTorch 2.16.0（CPU，ResNet18 单张推理 8.2 ms）
-- GitHub 仓库地址：`https://github.com/<你的账号>/fruit-cnn`（提交前替换为真实地址）
+- GitHub 仓库地址：https://github.com/053665/shengduxuexi
 
 ---
 
@@ -211,14 +211,14 @@ commit af586d7  feat: 水果图像分类课程设计（数据可追溯 + 测试�
 123 files changed，工作区干净，分支 main
 ```
 
-剩余只需关联远端并推送（先在 GitHub 网页新建空仓库 `fruit-cnn`，Public，不勾选 Add README/.gitignore/license）：
+剩余只需关联远端并推送（仓库已在 GitHub 创建：<https://github.com/053665/shengduxuexi>）：
 
 ```bash
-git remote add origin https://github.com/<你的账号>/fruit-cnn.git
+git remote add origin https://github.com/053665/shengduxuexi.git
 git push -u origin main
 ```
 
-首次推送会弹出浏览器要求登录 GitHub 授权；若授权失败，可生成具备 `repo` 权限的 Personal access token，把远端写成 `https://<token>@github.com/<账号>/fruit-cnn.git` 再推送（token 属敏感信息，不要写入仓库文件）。
+首次推送会弹出浏览器要求登录 GitHub 授权；若授权失败，可生成具备 `repo` 权限的 Personal access token，把远端写成 `https://<token>@github.com/053665/shengduxuexi.git` 再推送（token 属敏感信息，不要写入仓库文件）。
 
 推送完成后，把本文件首部与报告封面表的仓库地址替换为真实链接；`best.pt` 作为 Releases 附件上传并在上面"提交物说明"中补充下载链接。
 
